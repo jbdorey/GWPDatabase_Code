@@ -13,7 +13,7 @@
   ##### 0.1 Working directory ####
 # Choose the path to the root folder in which all other folders can be found
   # James' path
-RootPath <- "/Users/jamesdorey/Desktop/Uni/My_papers/NutDatabase/NutDatabase_Code"
+RootPath <- "/Users/jamesdorey/Desktop/Uni/My_papers/GWP_foods/GWPDatabase_Code"
   # Cass' path
 RootPath <- normalizePath("C:/Users/cassandran/Documents/GitHub/NutDatabase_Code")
 
@@ -49,13 +49,14 @@ base::lapply(X = c(list.of.packages),
              character.only = TRUE)
 
 #### 1.0 Read data ####
-  ##### 1.1 Nut database ####
+  ##### 1.1 Database ####
   # Let's read in the excel spreadsheet foudn at the path below
-newNutDB_all <- readxl::read_xlsx(path = "dataR/AUSNUT 2023 - Food details - New Nut Database 2026.xlsx",
+newDB_all <- readxl::read_xlsx(path = "dataR/AUSNUT 2023 - GWP mapping.xlsx",
                                 # Read in the sheet called "NEW NUT DB 2026"
-                              sheet = "NEW NUT DB 2026", 
+                              sheet = "GWP_AUSNUT2023 database_Liz", 
                                 # Skip the first four rows to get the column headers correct
-                              skip = 4, 
+                              skip = 0, 
+                              na = c("", "NA"),
                                 # Ask R to "guess" the type of data in each column across all 3800 rows
                               guess_max = 3800) %>%
     # Let's take the original column names and start to simpify them to make our lives easier
@@ -63,26 +64,23 @@ newNutDB_all <- readxl::read_xlsx(path = "dataR/AUSNUT 2023 - Food details - New
               # Let's first replace the spaces here with underscores (which R prefers to read)
              stringr::str_replace_all(" ", "_") %>%
               # Remove all special characters that are ? OR ( OR ) OR % OR /
-             stringr::str_remove_all("\\?|\\(|\\)|\\%|\\/") %>%
+             stringr::str_remove_all("\\?|\\(|\\)|\\%|\\/|\\*|\\,") %>%
               # Replace all hyphens with underscores
              stringr::str_replace_all("-", "_") %>% 
               # Remove the underscores that occur at the END ($) of a string
-             stringr::str_remove("_$") %>% 
+             stringr::str_remove_all("_$|^_") %>% 
               # Replace double underscores with single ones 
-             stringr::str_replace_all("__","_")) %>%
-  # If Contains_Nuts_YN is empty: i) 2011-13 nut content data greater than 0, copied
-  # nut content = Y, OR ii) 2011-13 content = 0, nut content = N
-   dplyr::mutate(Contains_Nuts_YN = dplyr::if_else(is.na(Contains_Nuts_YN),
-                                                  dplyr::if_else(!Nut_Content_of_AUSNUT_2011_13_food > 0,
-                                                                 "N","Y"),
-                                                  Contains_Nuts_YN)) %>% 
+             stringr::str_replace_all("__","_")) %>% 
  #If Nut_Content is empty, copied nut content from 2011-13. If Nut_Content is
   # non-numeric, deleted (n = 1). 
-   dplyr::mutate(Nut_Content = dplyr::if_else(is.na(Nut_Content),
-                                             Nut_Content_of_AUSNUT_2011_13_food,
-                                             Nut_Content %>% as.numeric()))
+   dplyr::rename(GWP_pg = GWP_Value_per_Gram) %>%
+    # Make a new column to label recipes
+  dplyr::mutate(Derivation= dplyr::if_else(is.na(GWP_pg),
+                                           "Recipe", "Ingredient")) %>% 
+  # Remove those that aren't ready to be run yet 
+  dplyr::filter(!Matched %in% c("COOKED", "UNSURE", "NO MATCH", "YES"))
   # For the sake of the functions, remove all of ther non-recipe rows
-newNutDB <- newNutDB_all %>%    
+newDB <- newDB_all %>%    
     # ONLY select the rows that are recipes
   dplyr::filter(Derivation == "Recipe")
 
@@ -90,32 +88,41 @@ newNutDB <- newNutDB_all %>%
   # Read in the recipes database from ABS website
   # Please pop in the link to where it was downloaded from 
   # https://www.foodstandards.gov.au/science-data/food-nutrient-databases/ausnut/data-files
-recipeDB <- readxl::read_xlsx(path = "dataR/AUSNUT 2023 - Food nutrient recipes.xlsx",
-                                # Read in the sheet called "Food nutrient recipes"
-                              sheet = "Food nutrient recipes", 
+recipeDB <- readxl::read_xlsx(path = "dataR/AUSNUT 2023 - GWP mapping.xlsx",
+                                # Read in the sheet called "Recipe file"
+                              sheet = "Recipe file", 
                                 # Skip the first four rows to get the column headers correct
-                              skip = 2, 
+                              skip = 0, 
+                              na = c("", "NA"),
                                 # Ask R to "guess" the type of data in each column across all 3800 rows
-                              guess_max = 10000) %>%
+                              guess_max = 20000) %>%
   # Let's take the original column names and start to simpify them to make our lives easier
   setNames(object = ., colnames(.) %>% 
              # Let's first replace the spaces here with underscores (which R prefers to read)
              stringr::str_replace_all(" ", "_") %>%
              # Remove all special characters that are ? OR ( OR ) OR % OR /
-             stringr::str_remove_all("\\?|\\(|\\)|\\/|\\%") %>%
+             stringr::str_remove_all("\\?|\\(|\\)|\\/|\\%|\\*|\\,") %>%
              # Remove the underscores that occur at the END ($) of a string
              stringr::str_remove("_$") %>% 
              # Replace double underscores with single ones 
              stringr::str_replace_all("__","_")) %>%
-  dplyr::left_join(., y = newNutDB_all %>%
-                     dplyr::select(Survey_ID, Nut_Content),
-                   by = c("Ingredient_survey_ID" = "Survey_ID"))
+  # Remove foods that don't match the database yet
+  dplyr::filter(!Ingredient_survey_ID == "Not AUSNUT food") %>%
+  dplyr::mutate(Ingredient_survey_ID = as.numeric(Ingredient_survey_ID)) %>% 
+  # Remove the empty numbered column 
+  dplyr::select(!tidyselect::starts_with("...")) %>% 
+  # Rename the ingredient GWP with weight change
+  dplyr::rename(GWP_wwc_Recipe = `Ingredient_GWP_per_gram_including_nested_recipes_with_weight_change`) %>% 
+  dplyr::left_join(., y = newDB_all %>%
+                     dplyr::select(AUSNUT_2023_Survey_ID, GWP_pg) %>%
+                     dplyr::filter(complete.cases(GWP_pg)),
+                   by = c("Ingredient_survey_ID" = "AUSNUT_2023_Survey_ID"))
 
 #### 2.0 Extract Ingredients ####
   ##### 2.1 Prepare data ####
-# For this example, lets take one Survey_ID at a time and try to figure out the content 
+# For this example, lets take one AUSNUT_2023_Survey_ID at a time and try to figure out the content 
   # Come back to "22202005"
-testSurvey <- newNutDB %>%
+testSurvey <- newDB %>%
   dplyr::group_by(dplyr::row_number()) %>%
   dplyr::group_split()
   
@@ -124,8 +131,8 @@ ingredientSearcher <- function(
     dataIn = testSurvey[[445]],
     recipeDB_in = recipeDB
 ){
-  Overall_SurveyID <- dataIn$Survey_ID
-  Overall_FoodName <- dataIn$Food_name_2023
+  Overall_SurveyID <- dataIn$AUSNUT_2023_Survey_ID
+  Overall_FoodName <- dataIn$AUSNUT_2023_Food_name
   # First of all, let's look to find the Ingredient_survey_ID 
   surveyID_db <- recipeDB_in %>% 
       # Take out the rows that match only the Survey_IDs for our first recipe
@@ -142,7 +149,7 @@ ingredientSearcher <- function(
     recipeFound <- recipeDB_in %>% 
       # Take out the rows that match only the Survey_IDs for our first recipe
       dplyr::filter(Survey_ID == nestedDataIn$Ingredient_survey_ID) %>%
-      dplyr::mutate(totalWeight = Ingredient_Weight_g %>% sum(.),
+      dplyr::mutate(totalWeight = Ingredient_Weight_g %>% sum(., na.rm = TRUE),
                     proportionWeight = (Ingredient_Weight_g/totalWeight),
                     correctedWeight = proportionWeight*productWeight,
                     .before = Ingredient_Weight_g)  %>%
@@ -209,8 +216,8 @@ completedIngredients <- completedIngredients %>%
   dplyr::mutate(correctedWeight = dplyr::if_else(
     is.na(correctedWeight), Ingredient_Weight_g, correctedWeight)
     ) %>%
-    # Add in the OVERALL Survey_ID from the top-level
-  dplyr::mutate(OVERALL_Survey_ID = dataIn$Survey_ID) %>%
+    # Add in the OVERALL AUSNUT_2023_Survey_ID from the top-level
+  dplyr::mutate(OVERALL_Survey_ID = dataIn$AUSNUT_2023_Survey_ID) %>%
   dplyr::relocate(OVERALL_Survey_ID, .before = 1) %>%
   # Add in the OVERALL survey name from the top-level
   dplyr::mutate(Overall_FoodName = Overall_FoodName) %>%
@@ -218,7 +225,7 @@ completedIngredients <- completedIngredients %>%
     # OVERWRITE the correctedWeight data with the Ingredient_Weight_g coumn
   dplyr::mutate(Ingredient_Weight_g = correctedWeight) %>% 
   dplyr::select(!tidyselect::any_of(c("final", "dplyr::row_number()", "correctedWeight", 
-                                      "totalWeight", "proportionWeight")))
+                                      "totalWeight","proportionWeight")))
 
 # Return the final object from the ingredientSearcher function
 return(completedIngredients)
@@ -228,51 +235,39 @@ return(completedIngredients)
   ##### 2.3 Run function ####
   # Extract all of the ingredients into a dingle object called "extractedData"
 extractedData <- parallel::mclapply(
-  X = testSurvey,
+  X = testSurvey[936],
   FUN = ingredientSearcher,
     # ON PC you will need to set mc.cores to = 1
-  mc.cores = 14) %>% 
+  mc.cores = 14) 
   dplyr::bind_rows()
+  
+  tibbleTEST <- lapply(X = extractedData, FUN = is_tibble)
+extractedTEMP <- extractedData[unlist(tibbleTEST)] %>%
+  dplyr::bind_rows()
+
+##### 2.4 Calculate values ####
+extractedTEMP <- extractedTEMP %>%
+  dplyr::mutate(GWP)
+
+# Find the problem ones 
+problemthings
+
 
 # Save this version of the data as a .csv fiel to start
 readr::write_excel_csv(extractedData, "outputsR/2.3_extractedData.csv")
 
-#### 3.0 Find nuts ####
-  ##### 3.1 Find Survey IDs ####
-nutIDs <- extractedData %>%
-  dplyr::filter(stringr::str_detect(Ingredient_food_name, "^Nut\\,")) %>%
-  dplyr::select(Ingredient_survey_ID, Ingredient_food_name, Nut_Content) %>%
-  unique()
 
-  ##### 3.2 Calculate proportions ####
-calculatedNutContents <- extractedData %>% 
+#### 3.0 Statistics ####
+TEST <- extractedTEMP %>%
   dplyr::group_by(OVERALL_Survey_ID) %>%
-    # Produce a proportion of nuts using ingredient weight and nut content — for those without recipes
-  dplyr::mutate(nutWeight_noRecipe = Ingredient_Weight_g*Nut_Content,
-                nutProp_noRecipe = sum(nutWeight_noRecipe)/sum(Ingredient_Weight_g)) %>%
-  # Join in the nut ingredient proportion (almost all == 1)
-  dplyr::left_join(., nutIDs %>% 
-                     dplyr::select(Ingredient_survey_ID, Nut_Content) %>%
-                     dplyr::rename(nutIngredient_prop = Nut_Content),
-                   by = "Ingredient_survey_ID") %>%
-    # produce a proportion of nuts using ingredient weight and nut ingredients 12511009
-  dplyr::mutate(nutIngredient_prop = dplyr::if_else(is.na(nutIngredient_prop),
-                                                      0, nutIngredient_prop),
-                nutWeight_withRecipe = Ingredient_Weight_g*nutIngredient_prop,
-                nutProp_withRecipe = sum(nutWeight_withRecipe)/sum(Ingredient_Weight_g)) %>%
-    # We tested both methods and found that the former was better. Remove the latter's columns,
-    # But keep in the calculations in case they need to be check again with new data
-  dplyr::select(!tidyselect::any_of(c("nutIngredient_prop", "nutWeight_withRecipe",
-                                     "nutProp_withRecipe" )))
+  dplyr::mutate(gwp_summed = sum(as.numeric(GWP_pg), na.rm = TRUE)) %>%
+  dplyr::distinct(OVERALL_Survey_ID, .keep_all = TRUE) %>% 
+  dplyr::select(OVERALL_Survey_ID, Overall_FoodName, gwp_summed)
 
-  # Save these data 
-readr::write_excel_csv(calculatedNutContents, file = "outputsR/calculatedNutContents.csv")
-  
 
-  ##### 3.3 Return proportions ####
-# We want to now 
-TEST <- calculatedNutContents %>% 
-  dplyr::distinct(OVERALL_Survey_ID, nutProp_noRecipe)
+
+
+
 
 
 
