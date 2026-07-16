@@ -1,13 +1,13 @@
 # This code was written in order to: 
-  # Calculate nut content of recipes that contain recipes within; this is for foods reported in the
+  # Calculate GWP* of recipes that contain recipes within; this is for foods reported in the
   # most-recent Australia nhealth survey
 # This code was written by: 
-  # Dr Cassandra Nikodijevic, Lecturer in Nutrition and Dietetics at the University of Wollongong and
+  # Dr Elizabeth Neale, Senior Lecturer in Nutrition and Dietetics at the University of Wollongong and
   # Dr James B. Dorey, Lecturer in Biological Sciences at the University of Wollongong 
 # This code was written starting: 
-  # 2026-04-24
+  # 2026-07-15
 # For help or queries please contact: 
-  # cassandran@uow.edu.au
+  # elizan@uow.edu.au
 
 #### 0.0 Script preparation ####
   ##### 0.1 Working directory ####
