@@ -1,6 +1,6 @@
 # This code was written in order to: 
   # Calculate GWP* of recipes that contain recipes within; this is for foods reported in the
-  # most-recent Australia nhealth survey
+  # most-recent Australia health survey
 # This code was written by: 
   # Dr Elizabeth Neale, Senior Lecturer in Nutrition and Dietetics at the University of Wollongong and
   # Dr James B. Dorey, Lecturer in Biological Sciences at the University of Wollongong 
