@@ -237,11 +237,11 @@ completedIngredients <- completedIngredients %>%
            # What happens if there is no recipe? We output a line in the data to identify the problem foods
            completedIngredients <- recipeDB_in %>%
              dplyr::filter(!dplyr::row_number() > 0) %>%
-             dplyr::mutate(OVERALL_Survey_ID = NA_character_, 
+             dplyr::mutate(OVERALL_Survey_ID = NA_integer_, 
                            Overall_FoodName = NA_character_, 
                            .after = 1) %>% 
              dplyr::bind_rows(dplyr::tibble(
-               OVERALL_Survey_ID = Overall_SurveyID %>% as.character(),
+               OVERALL_Survey_ID = Overall_SurveyID,
                Overall_FoodName = Overall_FoodName
              )) %>%
              # Add a warning column for failed foods
@@ -257,10 +257,10 @@ return(completedIngredients)
   ##### 2.3 Run function ####
   # Extract all of the ingredients into a dingle object called "extractedData"
 extractedData <- parallel::mclapply(
-  X = testSurvey[280],
+  X = testSurvey[200:300],
   FUN = ingredientSearcher,
     # ON PC you will need to set mc.cores to = 1
-  mc.cores = 14)
+  mc.cores = 14) %>% 
   dplyr::bind_rows()
   
   tibbleTEST <- lapply(X = extractedData, FUN = is_tibble)
