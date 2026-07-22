@@ -78,8 +78,9 @@ newDB_all <- readxl::read_xlsx(path = "dataR/AUSNUT 2023 - GWP mapping.xlsx",
   dplyr::mutate(Derivation= dplyr::if_else(is.na(GWP_pg),
                                            "Recipe", "Ingredient")) %>% 
   # Remove those that aren't ready to be run yet 
-  dplyr::filter(!Matched %in% c("COOKED", "UNSURE", "NO MATCH", "YES"))
-  # For the sake of the functions, remove all of ther non-recipe rows
+  dplyr::filter(!Matched %in% c("COOKED", "UNSURE", "NO MATCH", "YES")) %>%
+  dplyr::select(!tidyselect::starts_with("..."))
+  # For the sake of the functions, remove all of the non-recipe rows
 newDB <- newDB_all %>%    
     # ONLY select the rows that are recipes
   dplyr::filter(Derivation == "Recipe")
@@ -140,7 +141,11 @@ ingredientSearcher <- function(
       # Group them by row and split them into a list
     dplyr::group_by(dplyr::row_number()) %>%
     dplyr::group_split()
+  
+    # Test if there was a recipe found at all
+  recipeFoundTest <- nrow(surveyID_db %>% dplyr::bind_rows()) > 0
     
+  
     # Make  function to keep searching until it runs out of nested recipes
   nestedSearcher <- function(nestedDataIn = surveyID_db[[3]]){
     # Take the over-arching weight of the initial product
@@ -211,11 +216,11 @@ ingredientSearcher <- function(
       dplyr::group_split()
   } # END while(length(incompleteIngredients) > 0)
   
+         if(recipeFoundTest){
   # For ingredients that reached their final level right away
 completedIngredients <- completedIngredients %>%
   dplyr::mutate(correctedWeight = dplyr::if_else(
-    is.na(correctedWeight), Ingredient_Weight_g, correctedWeight)
-    ) %>%
+    is.na(correctedWeight), Ingredient_Weight_g, correctedWeight)) %>%
     # Add in the OVERALL AUSNUT_2023_Survey_ID from the top-level
   dplyr::mutate(OVERALL_Survey_ID = dataIn$AUSNUT_2023_Survey_ID) %>%
   dplyr::relocate(OVERALL_Survey_ID, .before = 1) %>%
@@ -224,8 +229,25 @@ completedIngredients <- completedIngredients %>%
   dplyr::relocate(Overall_FoodName, .after = 1) %>%
     # OVERWRITE the correctedWeight data with the Ingredient_Weight_g coumn
   dplyr::mutate(Ingredient_Weight_g = correctedWeight) %>% 
-  dplyr::select(!tidyselect::any_of(c("final", "dplyr::row_number()", "correctedWeight", 
-                                      "totalWeight","proportionWeight")))
+  dplyr::select(!tidyselect::any_of(c("final", "dplyr::row_number()",# "correctedWeight", 
+                                      "totalWeight","proportionWeight"))) %>%
+  # Add a warning column for failed foods
+  dplyr::mutate(recipeFoundTest = recipeFoundTest)
+         }else{ 
+           # What happens if there is no recipe? We output a line in the data to identify the problem foods
+           completedIngredients <- recipeDB_in %>%
+             dplyr::filter(!dplyr::row_number() > 0) %>%
+             dplyr::mutate(OVERALL_Survey_ID = NA_character_, 
+                           Overall_FoodName = NA_character_, 
+                           .after = 1) %>% 
+             dplyr::bind_rows(dplyr::tibble(
+               OVERALL_Survey_ID = Overall_SurveyID %>% as.character(),
+               Overall_FoodName = Overall_FoodName
+             )) %>%
+             # Add a warning column for failed foods
+             dplyr::mutate(recipeFoundTest = recipeFoundTest)
+             
+}
 
 # Return the final object from the ingredientSearcher function
 return(completedIngredients)
@@ -235,10 +257,10 @@ return(completedIngredients)
   ##### 2.3 Run function ####
   # Extract all of the ingredients into a dingle object called "extractedData"
 extractedData <- parallel::mclapply(
-  X = testSurvey[936],
+  X = testSurvey[280],
   FUN = ingredientSearcher,
     # ON PC you will need to set mc.cores to = 1
-  mc.cores = 14) 
+  mc.cores = 14)
   dplyr::bind_rows()
   
   tibbleTEST <- lapply(X = extractedData, FUN = is_tibble)
