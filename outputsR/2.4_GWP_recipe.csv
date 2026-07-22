@@ -1,0 +1,2174 @@
+﻿"OVERALL_Survey_ID","Overall_FoodName","recipeGWP"
+11101001,"Tea, black",1.8972451724137934e-5
+11101002,"Tea, black, decaffeinated",1.8972451724137934e-5
+11101003,"Tea, green",1.8972451724137934e-5
+11101004,"Tea, chai",1.8972451724137934e-5
+11101005,"Chai latte, made with chai mix powder & water",4.737416145698892e-4
+11102001,"Chai latte, made with chai mix powder & cow's milk",0.0014658416409669651
+11102002,"Chai latte, made with chai mix powder & dairy milk alternative",5.855601420997591e-4
+11103001,"Ice tea, commercial",6.053328944881655e-5
+11103002,"Ice tea, commercial, intense sweetened or diet",3.3004977927623616e-5
+11103003,"Ice tea, homemade",5.9146018627919126e-5
+11104001,"Tea, herbal",1.8972451724137934e-5
+11104002,"Tea, fruit infusions",1.8972451724137934e-5
+11105004,"Chai latte mix, with milk solids & sugar",0.0033132687709892246
+11201001,"Coffee, black, from instant coffee powder",1.5067005848580015e-4
+11201002,"Coffee, espresso",4.870885e-7
+11201003,"Coffee, long black, single shot",4.870885e-7
+11201004,"Coffee, long black, double shot",4.870885e-7
+11201005,"Coffee, black, Turkish, with sugar",3.944523322742956e-5
+11202001,"Coffee, flat white/cappuccino/latte, single shot & regular fat cow's milk",0.00099053164899407355
+11202002,"Coffee, flat white/cappuccino/latte, single shot & reduced fat cow's milk",8.435494469782674e-4
+11202003,"Coffee, flat white/cappuccino/latte, single shot & skim cow's milk",6.947044381578892e-4
+11202004,"Coffee, flat white/cappuccino/latte, single shot & cow's milk",9.318726601566299e-4
+11202005,"Coffee, flat white/cappuccino/latte, double shot & cow's milk",7.040351464351812e-4
+11202006,"Coffee, flat white/cappuccino/latte, single shot & cereal based milk (rice/oat)",5.00330245296348e-5
+11202007,"Coffee, flat white/cappuccino/latte, single shot & legume based milk (soy)",9.78423160087458e-5
+11202008,"Coffee, flat white/cappuccino/latte, single shot & nut based milk (almond/coconut)",1.327686691731667e-4
+11202009,"Coffee, flat white/cappuccino/latte, single shot & dairy milk alternative",1.0546255510030754e-4
+11202010,"Coffee, flat white/cappuccino/latte, double shot & dairy milk alternative",7.978323383980969e-5
+11202011,"Coffee, macchiato, single shot & cow's milk",1.9339542696609807e-4
+11202012,"Coffee, macchiato, single shot & dairy milk alternative",2.2229579964141365e-5
+11202013,"Coffee, mocha, single shot & cow's milk",0.001060298761260227
+11202014,"Coffee, mocha, single shot & dairy milk alternative",2.7963091294133966e-4
+11202015,"Coffee, not further defined",4.553830172921997e-4
+11203001,"Coffee, black, from instant coffee powder, decaffeinated",1.5067005848580015e-4
+11203002,"Coffee, espresso, decaffeinated",4.870885e-7
+11203003,"Coffee, long black, single shot, decaffeinated",4.870885e-7
+11204001,"Coffee, flat white/cappuccino/latte, single shot & cow's milk, decaffeinated",9.318726601566299e-4
+11204002,"Coffee, flat white/cappuccino/latte, single shot & dairy milk alternative, decaffeinated",1.0546255510030754e-4
+11204003,"Coffee, macchiato, single shot & cow's milk, decaffeinated",1.9339542696609807e-4
+11204004,"Coffee, macchiato, single shot & dairy milk alternative, decaffeinated",2.2229579964141365e-5
+11204005,"Coffee, mocha, single shot & cow's milk, decaffeinated",0.001060298761260227
+11204006,"Coffee, mocha, single shot & dairy milk alternative, decaffeinated",2.7963091294133966e-4
+11206001,"Coffee substitute, made from cereal based powder & water",4.870885e-7
+11206002,"Coffee substitute, made from vegetable based powder & cow's milk",0.0011174114572083918
+11206003,"Coffee substitute, made from vegetable based powder & dairy milk alternative",1.4938431753071203e-4
+11208001,"Coffee, made from coffee mix with milk powder & water",7.335285362000131e-4
+11208002,"Coffee, made from coffee mix with dairy milk alternative powder & water",8.661354984474578e-4
+11208003,"Coffee, made from coffee mix without added sugar & water",8.548414867815597e-4
+11208004,"Coffee, made from decaffeinated coffee mix with milk powder & water",7.335285362000131e-4
+11208005,"Coffee, made from decaffeinated coffee mix with dairy milk alternative powder & water",8.661354984474578e-4
+11208006,"Coffee, made from coffee & milk concentrate & water",2.687823579209171e-4
+11209001,"Coffee mix powder, with beverage whitener & sugar",0.009530025908600172
+11209002,"Coffee mix powder, with beverage whitener & sugar, decaffeinated",0.009530025908600172
+11209003,"Coffee mix powder, with beverage whitener & intense sweetener",0.010492737727468228
+11209004,"Coffee mix powder, with beverage whitener & intense sweetener, decaffeinated",0.010492737727468228
+11209005,"Coffee & milk concentrate",0.0026834397827091706
+11301005,"Juice, apple & blackcurrant, commercial",5.634771838760081e-4
+11301006,"Juice, apple & mango, commercial",5.831495774650825e-4
+11301007,"Juice, apple & other fruits",6.518560090130692e-4
+11301009,"Juice, fruit blend, commercial",7.176278157396296e-4
+11301010,"Juice, fruit blend, home squeezed",7.055613834918428e-4
+11301019,"Juice, orange & mango, commercial",7.021612244080936e-4
+11301026,"Juice, tropical, commercial",9.768292564697409e-4
+11301027,"Juice, tropical, sparkling, commercial",9.768292564697409e-4
+11301029,"Smoothie, made with fruit juice & added fruit",0.00113078134722081
+11301030,"Smoothie, made with fruit juice & added fruit & nuts or seeds",0.0013444154543749694
+11302007,"Juice, vegetable blend, commercial",4.22053775729632e-4
+11302008,"Juice, vegetable blend, home squeezed",4.22053775729632e-4
+11303001,"Juice, fruit & vegetable blend, commercial",5.698407957346308e-4
+11303002,"Juice, fruit & vegetable blend, home squeezed",5.638075796107374e-4
+11303003,"Juice, green",3.5089151118970015e-4
+11304001,"Juice, fruit blend, commercial, added vitamins & minerals",7.176278157396296e-4
+11304002,"Juice, fruit & vegetable blend, commercial, added vitamins & minerals",5.698407957346308e-4
+11401001,"Fruit drink, apple, commercial",2.237783040868597e-4
+11401002,"Fruit drink, apple & blackcurrant, commercial",2.0084218829852427e-4
+11401003,"Fruit drink, apple & mango, commercial",2.2597170694076704e-4
+11401004,"Fruit drink, apricot, commercial",2.518256920803006e-4
+11401005,"Fruit drink, berry, commercial",3.458589397909806e-4
+11401006,"Fruit drink, blackcurrant, commercial",6.949273846933002e-5
+11401007,"Fruit drink, blackcurrant, commercial, intense sweetened",4.870885e-7
+11401008,"Fruit drink, cranberry, commercial",3.530661965655551e-4
+11401009,"Fruit drink, cranberry, commercial, intense sweetened",2.896466835697335e-4
+11401010,"Fruit drink, guava, commercial",2.715352492435563e-4
+11401011,"Fruit drink, lemon or lime, commercial",1.5935551476300395e-4
+11401012,"Fruit drink, mango, commercial",2.3004517854904904e-4
+11401013,"Fruit drink, orange, commercial",2.093002436893871e-4
+11401014,"Fruit drink, orange & mango, commercial",3.0558402378255526e-4
+11401015,"Fruit drink, pineapple, commercial",6.911925767244821e-4
+11401016,"Fruit drink, tropical, commercial",2.9141979952716925e-4
+11501001,"Cordial, blackcurrant juice, recommended dilution",1.701814045235094e-4
+11501002,"Cordial, fruit juice/flavours, recommended dilution",1.390917797143672e-4
+11501003,"Cordial, non-fruit flavours, recommended dilution",6.608076696415912e-5
+11502001,"Cordial, blackcurrant juice, intense sweetened or diet, recommended dilution",1.3923873844414348e-4
+11502002,"Cordial, fruit juice/flavours, intense sweetened or diet, recommended dilution",8.251379920227305e-5
+11502003,"Cordial, non-fruit flavours, intense sweetened or diet, recommended dilution",4.9057695724151387e-5
+11601009,"Soft drink, with added dairy",6.984536789410921e-4
+11603004,"Spider, with cola & ice cream",6.03675778094454e-4
+11901001,"Beverage, chocolate flavour, made with Milo powder & cow's milk",0.0013432616414911342
+11901002,"Beverage, chocolate flavour, made with Milo powder & dairy milk alternative",4.0715108001140627e-4
+11901003,"Beverage, chocolate flavour, made with Ovaltine powder & cow's milk",0.0013432616414911342
+11901004,"Beverage, chocolate flavour, made with Ovaltine powder & dairy milk alternative",4.0715108001140627e-4
+11903001,"Beverage, chocolate flavour, made with cocoa powder & cow's milk",0.0011608636924660752
+11903002,"Beverage, chocolate flavour, made with drinking chocolate & water",2.2734409768104333e-4
+11903003,"Beverage, chocolate flavour, made with drinking chocolate & cow's milk",0.0013000751578123146
+11903004,"Beverage, chocolate flavour, made with drinking chocolate & dairy milk alternative",3.427856243534074e-4
+11906001,"Drink, probiotic, added milk solids & sugar",5.41422274752828e-4
+11906002,"Drink, probiotic, added milk solids & sugar, intense sweetened",4.845139804733332e-4
+12101003,"Barley, pearl, cooked",7.045508656432845e-5
+12101006,"Buckwheat groats, cooked",1.3473456028060505e-4
+12101008,"Bulgur (burghul, burgaul), cooked",2.6058438984269026e-4
+12101010,"Cornmeal (polenta), cooked",1.4893515165479291e-4
+12101012,"Couscous, cooked",1.8485592666904927e-4
+12101014,"Millet, cooked",1.9025043206957707e-4
+12101017,"Oats, rolled, with added fibre, uncooked",7.307963529071836e-4
+12101022,"Quinoa, cooked",1.7629724504240229e-4
+12101025,"Sago, cooked",9.988693513168323e-5
+12101030,"Grains & pasta, for homemade soup recipes",1.2150130116906918e-4
+12102003,"Rice, white, cooked",-9.136071435032969e-4
+12102004,"Rice, white, purchased par-cooked or instant, cooked",-8.909446538579983e-4
+12102005,"Rice, white, cooked with coconut milk",-4.137902119618306e-6
+12102007,"Rice, brown, cooked",-7.994062505653847e-4
+12102008,"Rice, brown, purchased par-cooked or instant, cooked",-7.778857698494653e-4
+12102009,"Rice, with grains, purchased par-cooked or instant, cooked",-6.350192719007253e-4
+12102010,"Rice, flavoured, instant dry mix",-6.95102697448753e-4
+12102011,"Rice, flavoured, made from dry mix",-6.951026974487529e-4
+12102012,"Rice, flavoured, purchased par-cooked or instant, cooked",-6.951026974487529e-4
+12102013,"Rice, red, cooked",-7.994062505653847e-4
+12102015,"Rice, wild, cooked",-8.565066970343408e-4
+12102016,"Rice paper wrapper, soaked in water",-4.096650576714836e-4
+12102017,"Rice, cooked, for making sushi",-7.71609271923705e-4
+12103001,"Custard powder, dry mix, commercial",4.951787293332544e-4
+12103005,"Flour, gluten free mix",1.3065835717798212e-4
+12103015,"Semolina, cooked",1.259007749289463e-4
+12103017,"Tapioca, cooked",1.5256240119418893e-5
+12201002,"Bagel, from white flour, commercial, toasted",6.398747982110974e-4
+12201003,"Breadcrumbs, white",6.515965460814176e-4
+12201004,"Bread, croutons",7.431459026161364e-4
+12201005,"Bread, damper, white, commercial",4.1460869748354516e-4
+12201006,"Bread, damper, white, commercial, toasted",4.1460869748354516e-4
+12201007,"Bread, damper, white, homemade",4.1460869748354516e-4
+12201008,"Bread, damper, white, homemade, toasted",4.1460869748354516e-4
+12201010,"Bread, focaccia, plain, commercial, toasted",6.398747982110974e-4
+12201012,"Bread, white, commercial, toasted",6.398747982110974e-4
+12201015,"Bread, white, Italian-style, commercial, toasted",6.398747982110974e-4
+12201017,"Bread, white, homemade, toasted",2.9783996593373246e-4
+12201018,"Bread, spelt, commercial",3.0210101461599e-4
+12201019,"Bread, spelt, commercial, toasted",3.0210101461599e-4
+12201021,"Bread, organic, commercial, toasted",6.500853418649104e-4
+12201022,"Bread, pizza base, commercial, uncooked",3.3527582508406574e-4
+12201023,"Bread, pizza base, homemade, uncooked",3.2305523944254336e-4
+12201024,"Bread, pizza base, fast food style, thick base, uncooked",3.3527582508406574e-4
+12201025,"Bread, pumpkin",3.4559026363431805e-4
+12201027,"Bread, sour dough, commercial, toasted",6.398747982110974e-4
+12201029,"Bread, Turkish, plain, commercial, toasted",6.398747982110974e-4
+12201032,"Bread, commercial, not further defined",6.231037216054727e-4
+12201033,"Bread, homemade, not further defined",3.087274440660192e-4
+12201034,"Bread, homemade, not further defined, toasted",3.087274440660192e-4
+12202001,"Bread, corn",0.0012694780844709611
+12202003,"Bread, mixed grain, commercial, toasted",6.500853418649104e-4
+12202005,"Bread, mixed grain, homemade, toasted",3.3503330862667303e-4
+12202007,"Bread, with hemp seeds",3.407839979103595e-4
+12203002,"Bread, wholemeal, commercial, toasted",6.602958855187234e-4
+12203004,"Bread, wholemeal, homemade, toasted",3.1545650087819936e-4
+12204001,"Bread, rye, dark, commercial",2.0768390287221266e-4
+12204002,"Bread, rye, dark, commercial, toasted",2.076839028722127e-4
+12204003,"Bread, rye, light, commercial",2.0768390287221266e-4
+12204004,"Bread, rye, light, commercial, toasted",2.076839028722127e-4
+12204005,"Bread, rye, added grains, commercial",2.0768390287221266e-4
+12204006,"Bread, rye, added grains, commercial, toasted",2.076839028722127e-4
+12204007,"Bread, rye, homemade",2.0768390287221266e-4
+12204008,"Bread, rye, homemade, toasted",2.076839028722127e-4
+12204009,"Bread, pumpernickel, commercial",2.0768390287221266e-4
+12205001,"Bread, gluten free, commercial",7.944416862492675e-4
+12205002,"Bread, gluten free, commercial, toasted",7.944416862492676e-4
+12205003,"Bread, gluten free, homemade",7.944416862492675e-4
+12205004,"Bread, gluten free, homemade, toasted",7.944416862492676e-4
+12205005,"Bread, gluten free, with added grains, commercial",8.396285884312409e-4
+12205006,"Bread, gluten free, with added grains, commercial, toasted",8.396285884312409e-4
+12206001,"Bread, damper, from Jackaroo flour, homemade",6.956455705012705e-4
+12206003,"Bread, white, commercial, added fibre, toasted",6.398747982110974e-4
+12206005,"Bread, white, commercial, added fibre & vitamins B1, B3, B6 & E, Fe & Zn, toasted",6.398747982110974e-4
+12206007,"Bread, white, commercial, added omega-3 polyunsaturates, toasted",6.398747982110974e-4
+12206009,"Bread, white Jackaroo flour, commercial, added vitamins B1 & folate & Fe, toasted",6.398747982110974e-4
+12206011,"Bread, wholemeal, commercial, added fibre & vitamins B1, B3, B6 & E, Fe & Zn, toasted",6.602958855187234e-4
+12301002,"Muffin, English style, white, commercial, toasted",6.398747982110974e-4
+12301003,"Muffin, English style, white, commercial, added dried fruit, toasted",7.876282869679971e-4
+12301005,"Muffin, English style, wholemeal, commercial, toasted",6.351538932672188e-4
+12301007,"Muffin, English style, gluten free, commercial, toasted",1.7711948426964605e-4
+12302001,"Bread, flat, chapatti",2.7562260131333983e-4
+12302002,"Bread, flat, injera",8.205412231208908e-5
+12302003,"Bread, flat, naan",4.4085409469623666e-4
+12302004,"Bread, flat (pita or Lebanese), white, commercial",3.073572063800319e-4
+12302005,"Bread, flat (pita or Lebanese), wholemeal, commercial",3.5508593530138316e-4
+12302006,"Bread, flat, roti",4.38936518584873e-4
+12302007,"Bread, flat wrap, white, commercial",3.950038841767199e-4
+12302008,"Bread, flat wrap, white, low carbohydrate, commercial",6.176772910066986e-4
+12302009,"Bread, flat wrap, flavoured, commercial",3.950038841767199e-4
+12302010,"Bread, flat wrap, high fibre, commercial",3.6239490866230364e-4
+12302011,"Bread, flat wrap, reduced fat, commercial",3.328648011491806e-4
+12302012,"Bread, flat wrap, reduced salt, commercial",4.0100936964680716e-4
+12302013,"Bread, flat, tortilla, white, commercial",3.8932548884508387e-4
+12302014,"Bread, flat wrap or tortilla, wholemeal, commercial",3.6239490866230364e-4
+12302015,"Bread, flat wrap or tortilla, commercial, not further defined",3.7271861531723956e-4
+12303001,"Bread, flat wrap or tortilla, corn, commercial",4.218941382932907e-4
+12303002,"Bread, flat wrap or tortilla, mixed grain, commercial",4.075445117207875e-4
+12303003,"Bread, flat wrap or tortilla, rice, commercial",-3.467631073300299e-4
+12303004,"Bread, flat wrap or tortilla, rye, commercial",2.9093931807655645e-4
+12303005,"Bread, flat, gluten free, commercial",1.6745141951812086e-4
+12304001,"Bread or bread roll, topped/mixed with cheese",0.0017673502398884533
+12304002,"Bread or bread roll, topped/mixed with cheese & bacon",0.0025549308020121034
+12304003,"Bread or bread roll, topped/mixed with cheese & vegemite",0.001990496421053763
+12304004,"Bread or bread roll, topped/mixed with cheese & vegetables",0.0016234981649186147
+12304005,"Bread or bread roll, topped/mixed with cheese, meat & vegetables",0.0012794903438892158
+12304006,"Bread or bread roll, topped/mixed with olives",6.580942915666811e-4
+12305001,"Bagel, fruit, commercial",6.648309425510614e-4
+12305002,"Bagel, fruit, commercial, toasted",6.648309425510614e-4
+12305003,"Bread, brioche",0.002424187324230496
+12305004,"Bread, commercial, added dried fruit",7.021672946515812e-4
+12305005,"Bread, commercial, added dried fruit, toasted",7.021672946515812e-4
+12305006,"Bread, homemade, added dried fruit",7.021672946515812e-4
+12305007,"Bread, homemade, added dried fruit, toasted",7.021672946515812e-4
+12305008,"Bun, sweet, chocolate or chocolate chips, uniced",0.0013047794868533999
+12305009,"Bun, sweet, sticky cinnamon, iced",7.347980464628706e-4
+12305010,"Bun, sweet, with custard, iced",8.258072609561525e-4
+12305011,"Bun, sweet, with sultanas, uniced",5.224593661229169e-4
+12305012,"Bun, sweet, with sultanas, iced",6.529534292465632e-4
+12305013,"Bun, sweet, with fruit (other than sultanas), uniced",5.538242211477514e-4
+12305014,"Bun, sweet, with fruit (other than sultanas), iced",6.175030099583328e-4
+12305015,"Bun, sweet, with fruit (other than sultanas) & nuts, iced",8.219872161998921e-4
+12305016,"Bun, sweet, with mock cream & jam, uniced",0.0017334042279016566
+12305017,"Bun, sweet, without fruit, uniced",3.260278414992862e-4
+12305018,"Panettone",7.341790994840853e-4
+12305019,"Pizza, sweet",5.839916609956378e-4
+12306001,"Bread, flat, paratha",0.0012367638490134556
+12306002,"Bread, garlic or herb, commercial, cooked",0.0011754686704732464
+12306003,"Bread, garlic or herb, homemade, cooked",0.0011754686704732464
+12306004,"French toast, plain",0.0012853857049539461
+12401001,"Noodle, wheat, Asian style, cooked",7.960302892248657e-4
+12401002,"Noodle, wheat with egg, boiled, drained",7.960302892248657e-4
+12401004,"Pasta, white, plain, boiled, no added salt",7.960302892248657e-4
+12401006,"Pasta, white, plain, fresh, boiled, no added salt",7.960302892248657e-4
+12401008,"Pasta, egg, plain, boiled, no added salt",8.211377342817642e-4
+12401010,"Pasta, spinach, plain, boiled, no added salt",7.960302892248657e-4
+12401012,"Pasta, wholemeal, plain, boiled, no added salt",7.960302892248657e-4
+12401013,"Pasta, unfilled, for pasta recipes",7.730224225398389e-4
+12401014,"Infant pasta, added Fe, all grain types, cooked",7.960302892248657e-4
+12402002,"Noodle, wheat, instant, unflavoured, boiled, drained",7.960302892248657e-4
+12402003,"Noodle, wheat, instant, unflavoured, boiled, undrained",2.9907408201881327e-4
+12402005,"Noodle, wheat, instant, flavoured, boiled, drained",7.960302892248657e-4
+12402006,"Noodle, wheat, instant, flavoured, boiled, undrained",2.9907408201881327e-4
+12402007,"Noodle, wheat, instant, low fat, boiled, drained",7.960302892248657e-4
+12402008,"Noodle, wheat, instant, low fat, boiled, undrained",2.9907408201881327e-4
+12403002,"Noodle, buckwheat or soba, boiled, drained",7.960302892248657e-4
+12403004,"Noodle, rice stick, boiled, drained",-4.096650576714836e-4
+12403009,"Noodles, boiled, for use in mixed dish recipes",4.519211597185002e-4
+12403010,"Noodles & pasta, boiled, for use in mixed dishes",5.799617660464502e-4
+12404001,"Pasta, filled with meat, commercial, cooked without added sauce",0.002571680621588167
+12404002,"Pasta, filled with vegetables, commercial, cooked without added sauce",6.216991687632311e-4
+12404003,"Pasta, gluten free, filled with spinach & ricotta, commercial, cooked without added sauce",0.001998930573645995
+12502006,"Breakfast cereal, corn, flakes, nuts, added vitamins B2, B3, B6, E, folate, Fe & Zn",0
+12504001,"Breakfast cereal, rice, flakes, gluten free, fruit & nut, added vitamins & minerals",0
+12508001,"Breakfast cereal, wheat bran, flakes, honey & almond, added vitamins B2, B3, B6 & folate, Fe & Zn",0
+12508004,"Breakfast cereal, whole wheat, flakes, dried fruit & nuts, added vitamins B2, B3, B6, E & folate, Ca, Fe & Zn",0
+12509003,"Muesli, toasted, unfortified",6.996064689787004e-4
+12509004,"Breakfast cereal, with hemp seeds",0.0017870962298937093
+12511002,"Breakfast cereal, mixed grain, flakes, nuts, unfortified",9.243747584670384e-4
+12511003,"Breakfast cereal, mixed grain, flakes, dried fruit & nuts, unfortified",0
+12511004,"Granola, commercial",0.0010114650746336222
+12511005,"Muesli, bircher",0.0010266380481447543
+12511008,"Muesli, commercial, untoasted or natural, dried fruit & nuts",8.565161498437773e-4
+12511009,"Muesli, commercial, untoasted or natural, nuts & seeds",0.0010064289029682511
+12511010,"Muesli, homemade, untoasted or natural, dried fruit, nuts & seeds",0.0011928837637087387
+12511012,"Muesli, commercial, toasted, nuts",9.009695403045309e-4
+12511014,"Muesli, homemade, toasted",0.0012893707711504516
+12511015,"Muesli or granola, no added sugar",0.0010114650746336222
+12512008,"Breakfast cereal, mixed grain, flakes, dried fruit & nuts, added vitamins B1, B2, B3, B6, E & folate, Ca, Fe & Zn",0
+12512009,"Breakfast cereal, mixed grain, flakes, dried fruit & nuts, added vitamins B2, B3, B6 & folate, Fe & Zn",0
+12512010,"Breakfast cereal, mixed grain, flakes, dried fruit & nuts, added vitamins & minerals",0
+12512011,"Breakfast cereal, mixed grain, flakes, nuts, added vitamins & minerals",0
+12512013,"Muesli, commercial, toasted, dried fruit & nuts, added vitamins B2, B3, E & folate & Ca",0
+12513001,"Muesli or granola, gluten free",0
+12514004,"Muesli or granola, nuts & seeds only (paleo)",0.002091813773484321
+12601001,"Oats, rolled, with added grains, uncooked",6.652130914400327e-4
+12601002,"Oats, rolled, mixed with dried fruit or flavours, uncooked",7.266445936259377e-4
+12601003,"Oats, rolled, mixed with sugar & nuts uncooked",7.950514063876738e-4
+12601004,"Porridge, rolled oats, made with water",1.4590095386074361e-4
+12601005,"Porridge, rolled oats, made with cow's milk",0.0010527875301492616
+12601006,"Porridge, rolled oats, made with cow's milk & water",6.047844532821916e-4
+12601007,"Porridge, rolled oats, made with dairy milk alternative",2.449682278351488e-4
+12601008,"Porridge, rolled oats, made with dairy milk alternative & water",1.9608632975672146e-4
+12601009,"Porridge, oats with added fibre, made with water",1.6024224008907143e-4
+12601010,"Porridge, oats with added fibre, made with cow's milk",0.0010667790289086059
+12601011,"Porridge, oats with added fibre, made with dairy milk alternative",2.5895972659449297e-4
+12601012,"Porridge, oats with mixed grains, made with water",1.4589590164313217e-4
+12601013,"Porridge, oats with mixed grains, made with cow's milk",0.00105278260115647
+12601014,"Porridge, oats with mixed grains, made with dairy milk alternative",2.449632988423571e-4
+12601015,"Porridge, oats mixed with dried fruit or flavours, made with water",1.5933404274629887e-4
+12601016,"Porridge, oats mixed with dried fruit or flavours, made with cow's milk",0.001065892982720535
+12601017,"Porridge, oats mixed with dried fruit or flavours, made with dairy milk alternative",2.580736804064222e-4
+12601018,"Porridge, oats mixed with sugar & nuts, made with water",1.7429803303792865e-4
+12601019,"Porridge, oats mixed with sugar & nuts, made with cow's milk",0.0010804919976391983
+12601020,"Porridge, oats mixed with sugar & nuts, made with dairy milk alternative",2.726726953250854e-4
+12602001,"Oats, brown rice, with added dry fruit, uncooked",-2.7966429327322027e-4
+12602002,"Oats, rolled, gluten free, uncooked",1.252283039055149e-4
+12602003,"Porridge, brown rice, with added dried fruit, made with cow's milk",8.511319397847392e-4
+12602004,"Porridge, gluten free, made with water",2.4630549546228693e-5
+12602005,"Porridge, gluten free, made with cow's milk",9.626770491596207e-4
+12602006,"Porridge, gluten free, made with dairy milk alternative",1.2986170954505828e-4
+12602007,"Porridge, rice (congee), made with water",-8.449672898783486e-5
+13101003,"Biscuit, sweet, chocolate flavoured, commercial",0.0017304290369897907
+13101004,"Biscuit, sweet, chocolate flavoured, homemade",0.0017304290369897907
+13101006,"Biscuit, sweet, gingerbread, homemade, uniced",0.0017176996954454378
+13101012,"Biscuit, sweet, shortbread style, commercial",0.0023941221061294605
+13101013,"Biscuit, sweet, shortbread style, homemade",0.0023941221061294605
+13101017,"Cookie dough, raw",0.0017217781734520292
+13102001,"Biscuit, sweet, biscotti, commercial",9.622806807333151e-4
+13102002,"Biscuit, sweet, breakfast, commercial",0.0015551728277206783
+13102003,"Biscuit, sweet, fruit-filled, commercial",0.0011564713925741113
+13102004,"Biscuit, sweet, gluten free, with dried fruit, commercial",0.001697243285396496
+13102005,"Biscuit, sweet, macaroon (coconut based), commercial",0.0015193964202327597
+13102006,"Biscuit, sweet, with dried fruit, commercial",9.687377289326532e-4
+13102007,"Biscuit, sweet, with nuts, commercial",0.0018137158405558398
+13102008,"Biscuit, sweet, with nuts, homemade",0.0019573776693033195
+13102009,"Breakfast pastry, sweet filling, commercial",7.141002047402917e-4
+13103001,"Biscuit, sweet, with jam, commercial",0.0019423943326970484
+13103002,"Biscuit, sweet, with jam, homemade",0.0019423943326970484
+13103003,"Biscuit, sweet, with marshmallow, commercial",0.0025864462196448813
+13103004,"Biscuit, sweet, plain, with icing, commercial",8.718455727539892e-4
+13103005,"Biscuit, sweet, sandwich, syrup wafer, commercial",0.001918569595123037
+13104001,"Biscuit, sweet, macaron (almond based), filled",0.0025044746261268618
+13105002,"Biscuit, sweet, chocolate chip, commercial",0.0022267718201860747
+13105003,"Biscuit, sweet, chocolate chip, homemade",0.0022267718201860747
+13105004,"Biscuit, sweet, gluten free, chocolate flavour, chips or coating, commercial",0.0021856328789929317
+13106001,"Biscuit, sweet, rice cake, sweet coating",0.0021516339652878857
+13201008,"Biscuit, savoury, wheat, plain, not further defined",8.053132732925285e-4
+13201011,"Biscuit, savoury, wheat, Salada style, with nuts or seeds",9.703786442637807e-4
+13201015,"Biscuit, savoury, wheat, with nuts or seeds",0.001150843089598461
+13201020,"Biscuit, savoury, shortbread style, cheese flavour",0.004247997753206025
+13203007,"Biscuit, savoury, rice cracker, added grains or seeds",-1.9673695234993414e-4
+13205001,"Biscuit, savoury, from nuts & seeds (without grains/flour)",0.0011571951661928533
+13301001,"Cake, black forest",0.002172152407686755
+13301002,"Cake, chocolate, commercial, uniced",0.0014610888683305014
+13301004,"Cake, chocolate, homemade, uniced",0.0014942114582008068
+13301005,"Cake, chocolate, homemade, iced",0.0014759036870600412
+13301006,"Cake, chocolate, homemade, filled with cream",0.001953291868154339
+13301007,"Cake, chocolate, flourless",0.0028736062884608888
+13301008,"Cake, mud, caramel or white chocolate, iced",0.0017632522869905868
+13301009,"Cake, mud, dark chocolate, commercial, iced",0.004396815432436196
+13301010,"Cake, mud, dark chocolate, homemade, uniced",0.004430684153322672
+13301011,"Cake, mud, dark chocolate, homemade, iced",0.004396815432436196
+13302001,"Cake or bread, banana, commercial",0.0013371112088018762
+13302002,"Cake or bread, banana, homemade, uniced",0.0013371112088018762
+13302003,"Cake or bread, banana, homemade, iced",0.0013463081412496251
+13302004,"Cake, carrot, commercial, uniced",0.001470557461124432
+13302005,"Cake, carrot, commercial, iced",0.001798541132599489
+13302006,"Cake, carrot, homemade, uniced",0.0014523418534421488
+13302007,"Cake, carrot, homemade, iced",0.0017839487693700863
+13302008,"Cake, citrus, commercial, uniced",0.0015656193651916708
+13302009,"Cake, citrus, homemade",0.0015656193651916708
+13302010,"Cake, coffee",0.001574392037777671
+13302011,"Cake, custard filled",0.0014829550496942064
+13302012,"Cake, date",0.001555104534142445
+13302013,"Cake, ginger",0.0018123447940090415
+13302014,"Cake, gluten free",0.0015130895990789204
+13302015,"Cake, friand, commercial",0.0018223593607159044
+13302016,"Cake, friand, homemade",0.002451195171188894
+13302018,"Cake, fruit, homemade, uniced",0.00168022948436743
+13302019,"Cake, fruit, homemade, iced",0.0015843620429871316
+13302021,"Cake, lamington, filled with jam &/or cream",0.0016028393987747567
+13302022,"Cake, nuts or nut meal",0.0019360330032014623
+13302023,"Cake, orange, flourless",0.0010177195511330548
+13302028,"Cake, sponge, filled with cream &/or jam",0.001753751855234446
+13302029,"Cake, sponge, filled with cream &/or jam & fruit",0.002031993371051403
+13302030,"Cake, sponge, unfilled, uniced",0.0014473944475914
+13302031,"Cake, sponge, unfilled, iced",0.001523395557544996
+13302032,"Cake, tea cake, commercial, uniced",0.0016750881600504895
+13302033,"Cake, tea cake, homemade, uniced",0.0015601790324656943
+13302034,"Cake, vegetable based (other than carrot), uniced",7.734949408918105e-4
+13302035,"Cake, with dried fruit, commercial",0.0013763796131478928
+13302036,"Cake, with fresh fruit (other than banana)",0.0014553804041683167
+13302037,"Cake, non-chocolate flavour, cream filling",0.0016629649163685599
+13302040,"Cake batter, uncooked",0.001600277415414271
+13303001,"Muffin, cake-style, apple",8.165462499504911e-4
+13303002,"Muffin, cake-style, banana",8.326068107726195e-4
+13303004,"Muffin, cake-style, bran",9.583756930489326e-4
+13303005,"Muffin, cake-style, chocolate or choc-chip",0.0012028128794253823
+13303006,"Muffin, cake-style, citrus",8.64635990745887e-4
+13303007,"Muffin, cake-style, fresh fruit (other than banana)",8.421728864485955e-4
+13303008,"Muffin, cake-style, gluten free",0.0011894464310680045
+13303009,"Muffin, cake-style, nuts",0.001111811528305428
+13303010,"Muffin, cake-style, raspberry & white chocolate",0.0012795100661033374
+13303011,"Muffin, cake-style, savoury",0.0010721213002895908
+13304001,"Brownie, commercial",0.0021525421252428434
+13304002,"Brownie, homemade",0.0021525421252428434
+13304003,"Slice, caramel, commercial",0.002407977225242945
+13304004,"Slice, caramel, homemade",0.002940573125477142
+13304005,"Slice, chocolate, commercial, iced",0.0014902093587948401
+13304006,"Slice, chocolate, homemade, iced",0.002129871179076577
+13304007,"Slice, coconut, with jam",0.001759704567102902
+13304008,"Slice, fruit",0.0017707937372078823
+13304009,"Slice, lemon, commercial",0.001241962633739152
+13304010,"Slice, lemon, homemade",0.002387317738022506
+13304011,"Slice, oat or muesli",0.0020712808904828177
+13304012,"Slice, vanilla, commercial, iced",0.001431860051323496
+13304013,"Slice, vanilla, homemade, iced",0.0018476432058710916
+13304014,"Slice, sweet, other",0.0027758575547973193
+13304015,"Confectionery, rum ball (rumball)",0.0018925430678754874
+13305001,"Rockcake",0.0017458388711244176
+13305002,"Scone, cheese",0.0015832697581715986
+13305003,"Scone, chocolate or chocolate chips, commercial",0.001545667900938091
+13305004,"Scone, dried fruit, commercial",0.001203896791854197
+13305005,"Scone, dried fruit, homemade",0.0012328468582541044
+13305006,"Scone, plain, commercial",0.0011156535174017262
+13305007,"Scone, plain, homemade",0.0011156535174017262
+13305008,"Scone, plain, topped with jam & cream",0.001953782400443023
+13305009,"Scone, pumpkin, homemade",9.100468846950946e-4
+13305010,"Scone, savoury",0.0013112381962596573
+13306001,"Dumpling, sweet, soaked in syrup",0.0026948516387074674
+13306002,"Pudding, chocolate, homemade",0.001368232710155308
+13306003,"Pudding, plum, canned, commercial",0.0017756591832929574
+13306004,"Pudding, plum, steamed or boiled, homemade",0.0017756591832929574
+13306005,"Pudding, sticky date, commercial",0.0017142991923136282
+13306006,"Pudding, sticky date, homemade",0.0016566482839740842
+13401002,"Cannoli, unfilled",0.0013415233121422993
+13401003,"Pastry, choux, commercial, baked, unfilled",0.0018666690586430282
+13401005,"Pastry, choux, homemade, baked, unfilled",0.0018666690586430282
+13401007,"Pastry, filo (fillo), commercial, baked",0.0011521811299953942
+13401009,"Pastry, puff, butter, commercial, baked",0.0011521811299953942
+13401011,"Pastry, puff, vegetable oil, commercial, baked",0.0011521811299953942
+13401014,"Pastry, shortcrust, commercial, baked",0.0011521811299953942
+13401015,"Pastry, shortcrust, homemade, baked",0.0011521811299953942
+13402001,"Baklava",0.0024325523623734
+13402002,"Croissant, almond",0.0025757956135949627
+13402003,"Pastry, escargot",0.0023982620170758515
+13402008,"Pie, sweet, apple & berry, purchased frozen, baked",0.0010103395341575622
+13402009,"Pie, sweet, fruit (other than apple)",8.228610570982947e-4
+13402010,"Pie, sweet, fruit mince",0.0013565323738338488
+13402011,"Pie, sweet, pecan",0.002128118239936066
+13402013,"Strudel, apple",6.673962060246848e-4
+13402014,"Tart, jam",0.001544219144951947
+13402015,"Tarte tatin, any type",9.44420326848881e-4
+13402016,"Turnover, apple",8.104958185920581e-4
+13403001,"Cake, moon, commercial",0.0012677341876639447
+13403002,"Cannoli, with ricotta & cream cheese filling",0.003112696229611974
+13403003,"Croissant, chocolate filled",0.002876373778830836
+13403005,"Eclair or profiterole, filled, commercial, chocolate icing",0.002498134167658236
+13403006,"Eclair or profiterole, filled, homemade, chocolate icing",0.0025762063385977607
+13403007,"Pie, sweet, lemon meringue",0.0011126869097516931
+13403008,"Pie, sweet, pumpkin",0.0017614432414774853
+13403009,"Tart, almond frangipane",0.0024403495091816015
+13403010,"Tart, citrus",0.0018966702525796007
+13403011,"Tart, caramel",0.0024098507163287726
+13403012,"Tart, chocolate",0.002877069296631127
+13403013,"Tart, coconut",0.0015123899596743997
+13403014,"Tart, custard",0.0016730724895474992
+13404001,"Quiche, fish or seafood",0.0028517961165185723
+13404004,"Quiche, meat & vegetable",0.0028163476824989322
+13404005,"Quiche, mixed vegetables",0.002059306528950148
+13404006,"Quiche, spinach",0.002272287150934226
+13405001,"Dim sim, vegetable & meat filling, purchased frozen, microwaved or steamed",0.002023866365782992
+13405002,"Dumpling, savoury, meat, steamed, boiled or microwaved",0.002023866365782992
+13405003,"Dumpling, savoury, seafood, steamed, boiled or microwaved",0.0017113121444404975
+13405004,"Dumpling, savoury, vegetable, steamed, boiled or microwaved",4.880153638246985e-4
+13405005,"Pasty, filled with vegetables",6.388921940202082e-4
+13405007,"Pastry, filled with spinach & cheese",0.0023631374214109217
+13405008,"Pie, savoury, chicken & vegetable, commercial",0.0015091683738635857
+13405009,"Pie, savoury, chicken & vegetable, homemade",0.0015091683738635857
+13405010,"Pie, savoury, fish or seafood",0.001950461151454404
+13405013,"Pie, savoury, meat & vegetable filling, homemade",0.0022626168210099166
+13405014,"Pie, savoury, meat & kidney",0.005671265019901074
+13405015,"Pie, savoury, meat filling, topped with potato, commercial",0.0031585462619801497
+13405016,"Pie, savoury, vegetable, homemade",9.234490134350753e-4
+13405017,"Pie, savoury, without pastry, meat filling, topped with potato, homemade",0.0020429269365991763
+13405018,"Pie, steak & kidney, canned",0.005671265019901074
+13405019,"Sausage roll, commercial",0.0060318465430688065
+13405020,"Sausage roll, homemade",0.0060318465430688065
+13405021,"Spring roll, meat &/or vegetable, purchased frozen, baked",0.0042680721026582946
+13405022,"Rice paper roll, chicken & vegetable filling, fresh",7.598635938476394e-4
+13405023,"Rice paper roll, prawn & vegetable filling, fresh",0.0017878805789502453
+13405024,"Rice paper roll, vegetable filling, fresh",2.9553200767013676e-4
+13406001,"Chiko roll, takeaway style, deep fried",0.0012893390402057504
+13406002,"Curry puff, beef & vegetable, deep fried",0.005443740255596847
+13406003,"Dim sim, vegetable &/or meat filling, takeaway style, deep fried",0.0019902089143490087
+13406004,"Dumpling, savoury, meat, fried",0.0019902089143490087
+13406005,"Dumpling, savoury, seafood, fried",0.001703453928525735
+13406006,"Dumpling, savoury, vegetable, fried",5.329884056068177e-4
+13406007,"Prawn toast, white bread, fried",0.004455734732359329
+13406008,"Samosa, meat & vegetable, deep fried",0.0018328036847833898
+13406009,"Samosa, vegetable, deep fried",8.06076521246679e-4
+13406010,"Spring roll, meat & vegetable, takeaway, deep fried",0.004217692191134611
+13406011,"Spring roll, vegetable filling, takeaway, deep fried",4.3828544769690115e-4
+13501001,"Pizza, cheese, homemade",0.002283550560570731
+13501002,"Pizza, chicken, homemade",0.0016806822895018127
+13501003,"Pizza, ham/bacon, homemade",0.002273863019526883
+13501004,"Pizza, meat (e.g. meat lovers, pepperoni), homemade",0.0029500624340415248
+13501005,"Pizza, meat & vegetable (e.g. supreme), homemade",0.0025229169343963576
+13501006,"Pizza, prawn/seafood, homemade",0.0025457331534986787
+13501007,"Pizza, vegetable, homemade",0.0013393808060434545
+13501008,"Pizza, vegetable, gluten free, homemade",0.0015137870462092794
+13501009,"Pizza, vegan, homemade",4.621611314049809e-4
+13502001,"Pizza, cheese, takeaway",0.002767851808738581
+13502002,"Pizza, cheese, takeaway, thin base",0.002767851808738581
+13502003,"Pizza, cheese, purchased frozen",0.002139257674329204
+13502004,"Pizza, chicken, takeaway",0.0017669911258879746
+13502005,"Pizza, chicken, takeaway, thin base",0.00198578861852907
+13502006,"Pizza, ham/bacon, takeaway",0.002476953218300272
+13502007,"Pizza, ham/bacon, takeaway, thin base",0.0026896623805096
+13502008,"Pizza, ham/bacon, purchased frozen",0.0026896623805096
+13502009,"Pizza, meat (e.g. meat lovers, pepperoni), takeaway",0.0029500624340415248
+13502010,"Pizza, meat (e.g. meat lovers, pepperoni), takeaway, thin base",0.0034193671928051494
+13502011,"Pizza, meat (e.g. meat lovers, pepperoni), purchased frozen",0.003090591041854383
+13502012,"Pizza, meat & vegetable (e.g. supreme), takeaway",0.0028012825312659067
+13502013,"Pizza, meat & vegetable (e.g. supreme), takeaway, thin base",0.0030462037421522983
+13502014,"Pizza, meat & vegetable (e.g. supreme), purchased frozen",0.0030462037421522983
+13502015,"Pizza, prawn/seafood, takeaway",0.0025457331534986787
+13502016,"Pizza, prawn/seafood, takeaway, thin base",0.0029076862891469356
+13502017,"Pizza, vegetable, takeaway",0.0014234603600528446
+13502018,"Pizza, vegetable, takeaway, thin base",0.0015315377117097891
+13502019,"Pizza, vegetable, purchased frozen",0.001527200693898274
+13502020,"Pizza, vegetable, gluten free, commercial",0.0015137870462092794
+13502021,"Pizza, vegan, commercial",4.6423129650438475e-4
+13503001,"Kebab wrap, meat, with salad, homemade",0.0023015333517624244
+13503002,"Kebab wrap, chicken, with salad, homemade",0.0012419316100704193
+13503003,"Kebab wrap, falafel, with salad, homemade",4.841614835016308e-4
+13503004,"Sandwich or roll, canned spaghetti, toasted",7.696339770285234e-4
+13503005,"Sandwich or roll, cheese",0.002361347966905145
+13503006,"Sandwich or roll, cheese, toasted",0.002361347966905145
+13503007,"Sandwich or roll, cheese & salad",0.0017103564105546587
+13503008,"Sandwich or roll, chicken",0.0015953114924433236
+13503009,"Sandwich or roll, chicken & salad",0.0012446925120640437
+13503010,"Sandwich or roll, egg",0.0012177917979032233
+13503011,"Sandwich or roll, ham",0.002061071736329415
+13503012,"Sandwich or roll, ham & cheese",0.0028904159653975517
+13503013,"Sandwich or roll, ham & cheese, toasted",0.0028904159653975517
+13503014,"Sandwich or roll, ham, cheese & tomato",0.0024402050937779958
+13503015,"Sandwich or roll, ham, cheese & tomato, toasted",0.0024402050937779958
+13503016,"Sandwich or roll, ham & salad",0.0015326235173821145
+13503017,"Sandwich or roll, honey",0.0011801800970392446
+13503018,"Sandwich or roll, jam",9.47463727635536e-4
+13503019,"Sandwich or roll, peanut butter",0.001086058423192282
+13503020,"Sandwich or roll, peanut butter & jam",0.0010241898190035473
+13503021,"Sandwich or roll, roast meat",0.003508433926300607
+13503022,"Sandwich or roll, roast meat & salad",0.002731664636064317
+13503023,"Sandwich or roll, salad",6.856539049796302e-4
+13503024,"Sandwich or roll, salami & cheese",0.002603032110684238
+13503025,"Sandwich or roll, tuna",0.002173875638426192
+13503026,"Sandwich or roll, tuna & salad",0.0017121777991442623
+13503027,"Sandwich or roll, vegemite",9.92766268367185e-4
+13503028,"Sandwich or roll, vegemite & cheese",0.002359374770894583
+13503029,"Sandwick, steak, homemade",0.007725594915561167
+13503030,"Wrap, salad, homemade",9.024860110705673e-4
+13504001,"Bread, Italian style, toasted, with tomato, basil & onion (bruschetta)",7.664969779738041e-4
+13504002,"Croissant, with cheese",0.0034904171296246656
+13504003,"Croissant, with ham & cheese",0.0037668647090834833
+13504004,"Filled bread roll, chicken & mayonnaise, fast food chain",0.001347052164316053
+13504005,"Filled bread roll, asian-style, pork, mayonnaise, pate & vegetables",0.0017003058847050911
+13504006,"Hot dog, bread roll, frankfurt",0.0018538238325901926
+13504007,"Hot dog, bread roll, frankfurt & cheese",0.002768163734480049
+13504008,"Hot dog, bread roll, vegetarian frankfurt",4.543639262394747e-4
+13504009,"Kebab wrap, meat, with salad, takeaway",0.0023015333517624244
+13504010,"Kebab wrap, meat, with salad & cheese, takeaway",0.0025897678058800153
+13504011,"Kebab wrap, chicken, with salad, takeaway",0.0012419316100704193
+13504012,"Kebab wrap, chicken, with salad & cheese, takeaway",0.00160698149898171
+13504013,"Kebab wrap, falafel, with salad, takeaway",4.841614835016308e-4
+13504014,"Sandwich, steak, takeaway",0.007697701378465882
+13504015,"Wrap, salad, takeaway",9.274597017360888e-4
+13505001,"Bacon burger, homemade",0.0012319984847104868
+13505002,"Chicken burger, homemade",0.0011673639461125883
+13505003,"Fish burger, homemade",0.0011219817870076676
+13505004,"Hamburger, beef patty & cheese, homemade",0.005337552626302336
+13505005,"Hamburger, beef patty & salad, homemade",0.003763300676370156
+13505006,"Hamburger, beef patty, bacon & salad, homemade",0.0037532392767156255
+13505007,"Hamburger, beef patty, cheese & salad, homemade",0.003829434326534808
+13505008,"Hamburger, lamb/goat patty or fillet",4.389226805935386e-4
+13505009,"Vegetable or lentil burger, vegetable patty, with salad, homemade",5.759633623342396e-4
+13506001,"Bacon & egg roll",0.0017474280160895727
+13506002,"Bacon burger, takeaway",0.0012319984847104868
+13506003,"Breakfast burger, with bacon, beef sausage patty, egg, cheese, hash brown & sauce, fast food chain",0.003985329841526248
+13506004,"Chicken burger, chicken breast, with salad, fast food chain",0.0013598465902555123
+13506005,"Chicken burger, chicken breast, with bacon, cheese & salad, fast food chain",0.002066868340311497
+13506006,"Chicken burger, chicken breast, with cheese & salad, fast food chain",0.002193785804406143
+13506007,"Chicken burger, crumbed chicken breast, with salad, fast food chain",0.001323028261184717
+13506008,"Chicken burger, crumbed chicken breast, with bacon, cheese & salad, fast food chain",0.0018215021824524503
+13506009,"Chicken burger, crumbed chicken breast, with cheese & salad, fast food chain",0.001832223778693974
+13506010,"Chicken burger, takeaway",0.0012861888126559262
+13506011,"Fish burger, with cheese, fast food chain",0.0017241132497892622
+13506012,"Fish burger, takeaway",0.0011176798854018863
+13506013,"Hamburger, beef patty, with pickles, fast food chain",0.004765591044681715
+13506014,"Hamburger, beef patty, with bacon, cheese & salad, fast food chain",0.004497592754496303
+13506015,"Hamburger, beef patty, with cheese, onion & pickles, fast food chain",0.004604477251443966
+13506016,"Hamburger, beef patty, with cheese & lettuce, fast food chain",0.004603872726419648
+13506017,"Hamburger, beef patty, with cheese, lettuce, onion, pickles & tomato, fast food chain",0.0040209882422832625
+13506018,"Hamburger, beef patty, with cheese/bacon/egg & salad, fast food chain",0.0040668134787815785
+13506019,"Hamburger, beef patty, with lettuce, onion, pickles & tomato, fast food chain",0.0036417153805990967
+13506020,"Hamburger, plain, from takeaway",0.0040961066721540975
+13506021,"Hamburger, with cheese, takeaway",0.0054954928027538055
+13506022,"Hamburger, with the lot, takeaway",0.003586399003328524
+13506023,"Hamburger, pork patty or fillet",0.0013313993976439048
+13506024,"Vegetable burger, vegetable patty & salad, fast food chain",0.0011237622885459481
+13506025,"Vegetable burger, soy based patty, with salad, fast food chain",6.841955909686842e-4
+13506026,"Vegetable or lentil burger, vegetable patty, with salad, takeaway",5.759633623342396e-4
+13506027,"Vegan burger, vegetable patty, with non-dairy cheese & salad, fast food chain",6.078257504603375e-4
+13506028,"Muffin, English style, bacon, with cheese & egg, fast food chain",0.0017043366824431075
+13506029,"Muffin, English style, beef sausage patty, with cheese & egg, fast food chain",0.004527903612359098
+13506030,"Muffin, English-style, vegetable patty, non-dairy cheese, with salad & sauce, fast food chain",6.406702621818093e-4
+13507001,"Breakfast wrap, with bacon or sausage, egg, cheese & sauce, fast food chain",0.002621458592095651
+13507002,"Chicken wrap, chicken breast, with salad, fast food chain",0.0015178127443216535
+13507003,"Chicken wrap, crumbed chicken breast, with salad, fast food chain",0.0016418228617954087
+13507004,"Burrito bowl",0.0016698962650764238
+13507005,"Nachos, with cheese & salsa",0.0022881336580765537
+13507006,"Nachos, with meat",0.009952046584326659
+13507007,"Nachos, with beans",0.0015009332972802437
+13507008,"Mexican wrap, beans",7.646700427253469e-4
+13507009,"Mexican wrap, meat",0.0038211577303126445
+13507010,"Mexican wrap, chicken",0.0015383209021308049
+13507011,"Mexican wrap, fish/seafood",0.001793731648442506
+13507012,"Mexican wrap, meat alternative",0.0010398346033058422
+13507013,"Taco, hard shell, beans",0.0012434809073099814
+13507014,"Taco, hard shell, beef",0.007428842025911585
+13507015,"Taco, hard shell, chicken",0.0021843098289443083
+13507016,"Taco, soft, beans",8.968490890364799e-4
+13507017,"Taco, soft, beef",0.0064673217392345545
+13507018,"Taco, soft, chicken",0.0017441499460096013
+13507019,"Taco, soft, fish",0.0020238752789541775
+13508001,"Cannelloni, homemade, spinach & cheese filling, tomato based sauce",0.0029251757251483722
+13508002,"Cannelloni, homemade, spinach & cheese filling, tomato based sauce, with added meat",0.00394806759416729
+13508003,"Lasagne (Lasagna), beef, homemade",0.00402969037820668
+13508004,"Lasagne (Lasagna), vegetable",0.001389883422269934
+13508005,"Macaroni & cheese, homemade",0.0014609733136035003
+13508007,"Pasta in cream based sauce, made from dry mix",6.595165129986846e-4
+13508009,"Pasta in tomato based sauce, made from dry mix",1.9498557932252683e-4
+13508010,"Pasta dish, homemade, bolognese sauce",0.0035895563399536284
+13508011,"Pasta dish, homemade, vegan bolognese sauce",7.483235918596233e-4
+13508012,"Pasta dish, homemade, carbonara sauce",0.0019985026210773233
+13508013,"Pasta dish, homemade, dairy based sauce",0.0016276682975264467
+13508014,"Pasta dish, homemade, dairy based sauce, added chicken",0.001697591932905121
+13508015,"Pasta dish, homemade, dairy based sauce, added fish/seafood",0.0022852777524128374
+13508016,"Pasta dish, homemade, dairy based sauce, added meat",0.002988862693834209
+13508017,"Pasta dish, homemade, dairy based sauce, added processed meat",0.0017512264104230127
+13508018,"Pasta dish, homemade, dairy based sauce, added vegetables",0.0014868036689751167
+13508019,"Pasta dish, homemade, tomato based sauce",7.778378216536789e-4
+13508020,"Pasta dish, homemade, tomato based sauce, added chicken",0.001019298231520455
+13508021,"Pasta dish, homemade, tomato based sauce, added fish/seafood",0.0016289052172792885
+13508022,"Pasta dish, homemade, tomato based sauce, added meat",0.002358734824786365
+13508023,"Pasta dish, homemade, tomato based sauce, added processed meat",0.0010255739004870743
+13508024,"Pasta dish, homemade, tomato based sauce, added vegetables",7.463706883951892e-4
+13508025,"Pasta dish, oil based sauce",0.0013129314021143616
+13508026,"Pasta dish, oil based sauce, added chicken",0.0014224720498699289
+13508027,"Pasta dish, oil based sauce, added fish/seafood",0.002148328358609334
+13508028,"Pasta dish, oil based sauce, added meat",0.003017332859110457
+13508029,"Pasta dish, oil based sauce, added processed meat",0.001465581557107538
+13508030,"Pasta dish, oil based sauce, added vegetables",0.0011480326627807155
+13508031,"Salad, noodle, with chicken, vegetables & nuts, no added dressing",0.001251920504442226
+13508032,"Salad, noodle, with vegetables, no added dressing",3.132574577457295e-4
+13508033,"Salad, pasta, with vegetables, added dressing",8.823526107784555e-4
+13509001,"Lasagne (Lasagna), beef, purchased fresh or frozen, cooked",0.00402969037820668
+13509002,"Pasta dish, commercial, bolognese sauce",0.004388480897394182
+13509003,"Pasta dish, commercial, vegan bolognese sauce",5.804054797885678e-4
+13509004,"Pasta dish, commercial, carbonara sauce",0.0023613330498498102
+13509005,"Pasta dish, commercial, dairy based sauce",0.001931960342590639
+13509006,"Pasta dish, commercial, dairy based sauce, added fish/seafood",0.0025416192666829897
+13509007,"Pasta dish, commercial, dairy based sauce, added meat",0.0019538261146686323
+13509008,"Pasta dish, commercial, dairy based sauce, added vegetables",0.0016298229780030583
+13509009,"Pasta dish, commercial, tomato based sauce",8.212290043624825e-4
+13509010,"Pasta dish, commercial, tomato based sauce, added fish/seafood",0.00173873511826368
+13509011,"Pasta dish, commercial, tomato based sauce, added meat",0.002533594552944431
+13509012,"Pasta dish, commercial, tomato based sauce, added processed meat",0.0010861314658696705
+13509013,"Pasta dish, commercial, tomato based sauce, added vegetables",7.802706899691542e-4
+13509014,"Ready meal, beef lasagne, energy controlled portion",0.0030194278389442403
+13509015,"Ready meal, pasta with bolognese sauce",0.002110618057106797
+13509016,"Ready meal, pasta with creamy sauce",0.0023748659849806377
+13509017,"Ready meal, pasta with tomato sauce",0.0010760262460934307
+13509018,"Ready meal, pasta with tomato sauce, added plant based meat",6.927565253829916e-4
+13509019,"Spaghetti in sauce, canned",6.503884207770533e-4
+13509020,"Spaghetti in sauce, canned, reduced salt",6.679796304830546e-4
+13510001,"Paella, with seafood",0.002739692706387982
+13510002,"Paella, without seafood",0.0010499669036375542
+13510003,"Pilaf",-2.1035180904796735e-4
+13510004,"Rice, white, fried with meat & vegetables",4.960396922074481e-4
+13510005,"Rice, white, fried, with vegetables",-2.4437942847196e-4
+13510006,"Rice, brown, fried with meat & vegetables",5.484283099973455e-4
+13510007,"Rice, brown, fried, with vegetables",-1.782353130271062e-4
+13510008,"Risotto, plain",1.8061488875039194e-4
+13510009,"Risotto, bacon/ham & vegetable",0.001178376348297431
+13510010,"Risotto, chicken & vegetable",5.501709695632616e-4
+13510011,"Risotto, meat & vegetable",8.833008763973091e-4
+13510012,"Risotto, seafood",0.0022095131003578472
+13510013,"Risotto, vegetable",2.5097402202762424e-4
+13510014,"Salad, rice, with vegetables, added dressing",1.2440002880690674e-4
+13511001,"Fried rice, commercial",9.040260514896752e-4
+13511002,"Special fried rice, commercial",0.0010475662623259147
+13511003,"Rice bowl, with meat, vegetables & egg",0.0011126355447879275
+13511004,"Ready meal, risotto with meat",5.004660585312051e-4
+13511005,"Ready meal, risotto with vegetables",3.559924817973573e-4
+13512001,"Bao bun, chicken",9.738414794657909e-4
+13512002,"Bao bun, eggplant or other vegetables",5.576152788986082e-4
+13512003,"Bao bun, fish or seafood",0.0015947776645299572
+13512004,"Bao bun, pork",0.0013466350116862489
+13512005,"Bao bun, tofu",4.4377610233677876e-4
+13512006,"Dumpling, savoury, meat & vegetable, purchased frozen, cooked",0.0014266627982430552
+13512007,"Dumpling, savoury, prawn, purchased frozen, cooked",0.0037737398139707965
+13512008,"Dumpling, savoury, vegetable, purchased frozen, cooked",4.774883839123448e-4
+13512009,"Gnocchi, commercial, boiled",2.1355866166414272e-4
+13512010,"Gnocchi, homemade, boiled",2.9876615890719134e-4
+13512011,"Gnocchi, boiled, not further defined",2.379411760899907e-4
+13512012,"Gnocchi dish, bolognese sauce",0.003665280911040486
+13512013,"Gnocchi dish, dairy based sauce",0.0012183871771769563
+13512014,"Gnocchi dish, pesto based sauce",8.299093900125998e-4
+13512015,"Gnocchi dish, tomato based sauce",3.924283059794797e-4
+13512016,"Steamed bun, savoury, plain",5.215282921248906e-4
+13512017,"Steamed bun, savoury, pork",0.0010875315331006908
+13513001,"Sushi, beef",0.002496707324619741
+13513002,"Sushi, california roll",7.904125395573495e-4
+13513003,"Sushi, chicken",-1.8335481058915362e-5
+13513004,"Sushi, fish",2.9634794534928044e-4
+13513005,"Sushi, fried bean curd (inari)",-0.00046604842761636213
+13513006,"Sushi, prawn & other seafood",9.553792773021701e-4
+13513007,"Sushi, salmon",2.234105123862472e-4
+13513008,"Sushi, tuna",1.7868660165568903e-4
+13513009,"Sushi, vegetable",-4.149934569357988e-4
+13513010,"Sushi, nigiri or aburi, fish",6.361735096534066e-4
+13513011,"Sushi, nigiri or aburi, meat",2.1329841356643593e-4
+13513012,"Sushi, nigiri or aburi, prawn & other seafood",0.0016363735096534065
+13513013,"Sushi, nigiri or aburi, salmon",5.068735096534065e-4
+13513014,"Sushi, nigiri or aburi, tuna",5.068735096534065e-4
+13513015,"Sushi, nigiri or aburi, vegetable",-4.189941114963455e-4
+13514001,"Cous cous, with meat",0.005261233182407671
+13514002,"Cous cous, with vegetables",3.6888343870392364e-4
+13514003,"Salad, couscous, added dressing",0.0012110264469979751
+13514004,"Breadcrumbs for coating food, uncooked",5.168362193323071e-4
+13601001,"Crepe or pancake, plain, dry mix",9.671558977964704e-4
+13601002,"Crepe or pancake, plain, made from dry mix & water",4.4929760710193267e-4
+13601003,"Crepe or pancake, plain, commercial",0.0011588741817758071
+13601004,"Crepe or pancake, plain, homemade",0.0011588741817758071
+13601005,"Crepe or pancake, added fruit, homemade",0.0010218701444992461
+13601006,"Crepe or pancake, buckwheat flour",0.0012399048025139756
+13601007,"Crepe or pancake, gluten free",0.0010759573009039422
+13601008,"Crepe or pancake, rice based",5.736734195425404e-5
+13601009,"Crepe or pancake, with butter & syrup, fast food chain",0.0016930071566168957
+13601010,"Crepe or pancake, savoury",0.002170374902945834
+13601011,"Pikelet, plain, commercial",0.0011588741817758071
+13601012,"Pikelet, plain, homemade",0.0011588741817758071
+13601013,"Waffle, plain",0.001231306165997839
+13602001,"Pudding, bread & butter, homemade",0.0018628921878866434
+13602002,"Pudding, non-chocolate flavours, homemade",0.0013572298977378838
+13602003,"Pudding, self-saucing, all flavours",9.644059975465293e-4
+13602004,"Fritter, fruit, all types",7.547575973404177e-4
+13602005,"Yorkshire pudding, homemade",0.001073771379577559
+13602006,"Batter for coating food, uncooked",1.3390155348211408e-4
+13602007,"Coating, for purchased frozen fish & seafood",3.071063312919232e-4
+13603004,"Doughnut (donut), jam filled, sugar coated",8.812043981574372e-4
+13603005,"Doughnut (donut), custard or cream filled",0.0012905100161396588
+13604001,"Crumpet, white, commercial, toasted",2.0202289355981517e-4
+13604002,"Crumpet, wholemeal, commercial, toasted",2.3880087752058742e-4
+14102001,"Butter &/or dairy blend, garlic or herb",0.006661438943809203
+14201001,"Dairy blend",0.005965406988200779
+14201002,"Dairy blend, reduced salt",0.005965406988200779
+14202001,"Dairy blend, reduced fat",0.005965406988200779
+14202002,"Dairy blend, reduced fat & salt",0.005965406988200779
+14203001,"Dairy blend, not further defined",0.005965406988200779
+14401011,"Oil, vegetable",0.0017758565247869827
+14503001,"Shortening, blend of animal & vegetable fat (for cakes, muffins, shortbreads & biscuits), commercial",0.004566183933534859
+14601001,"Fat, butter, dairy blend or margarine spread, not further defined",0.0061231976663186595
+14602001,"Oil, for use in baked product recipes & deep fried takeaway foods",0.0016195281825560721
+14602002,"Oil, not further defined",0.0028009373126781367
+14602003,"Fat or oil, not further defined, for use in meat, fish, poultry & mixed dish recipes",0.002902575297042513
+15101003,"Barramundi, baked, roasted, fried, grilled or BBQ'd, no added fat",0.00349
+15101004,"Barramundi, baked, roasted, fried, grilled, BBQ'd or deep fried, added fat",0.003460676205123608
+15101005,"Barramundi, boiled, microwaved, steamed or poached",0.00349
+15101007,"Bassa (basa), baked, roasted, fried, grilled or BBQ'd, no added fat",0.00349
+15101008,"Bassa (basa), baked, roasted, fried, grilled, BBQ'd or deep fried, added fat",0.003460676205123608
+15101009,"Bassa (basa), boiled, microwaved, steamed or poached",0.00349
+15101011,"Blue grenadier (hoki), cooked",0.00349
+15101013,"Bream, cooked",0.00349
+15101015,"Cod or hake, cooked",0.00349
+15101017,"Flathead, cooked",0.00349
+15101019,"Flounder or sole, cooked",0.00349
+15101021,"Grouper, cooked",0.00349
+15101023,"John dory, cooked",0.00349
+15101025,"Kingfish, cooked",0.00349
+15101027,"Ling, cooked",0.00349
+15101029,"Mackerel, cooked",0.00349
+15101031,"Mullet, cooked",0.00349
+15101033,"Orange roughy, cooked",0.00349
+15101037,"Salmon, baked, roasted, fried, grilled or BBQ'd, no added fat",0.00349
+15101038,"Salmon, baked, roasted, fried, grilled, BBQ'd or deep fried, added fat",0.003472406321331458
+15101039,"Salmon, boiled, microwaved, steamed or poached",0.0034870678448493107
+15101042,"Sardine, cooked",0.00349
+15101044,"Shark (flake), cooked",0.00349
+15101046,"Silver perch, cooked",0.00349
+15101048,"Snapper, cooked",0.00349
+15101050,"Swordfish, cooked",0.00349
+15101052,"Trout, cooked",0.00349
+15101054,"Tuna, cooked",0.00349
+15101056,"Whitebait, floured, fried",0.0031911399527409083
+15101058,"Whiting, cooked",0.00349
+15101059,"Fish, sashimi, raw, not further defined",0.003921
+15101061,"Fish, white flesh, baked, roasted, fried, grilled or BBQ'd, no added fat",0.00349
+15101062,"Fish, white flesh, baked, roasted, fried, grilled, BBQ'd or deep fried, added fat",0.0034606762051236084
+15101063,"Fish, white flesh, boiled, microwaved, steamed or poached",0.0034870678448493107
+15102002,"Cod, smoked, cooked",0.00349
+15102003,"Salmon, smoked, sliced",0.00349
+15102004,"Fish (including eel & trout), smoked",0.00349
+15201001,"Crab, flesh, purchased cooked",0
+15201002,"Crab, flesh, cooked, added fat",0.002902575297042513
+15201004,"Lobster or crayfish, flesh, purchased cooked",0.027800000000000002
+15201006,"Moreton bay bug, flesh, cooked",0.027800000000000002
+15201008,"Prawn, banana, aquacultured, flesh, purchased cooked",0.0078
+15201010,"Prawn, black tiger, aquacultured, flesh, purchased cooked",0.0078
+15201014,"Prawn, king or medium, flesh, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0078
+15201015,"Prawn, king or medium, flesh, baked, roasted, fried, grilled, BBQ'd or deep fried, added fat",0.007751108180973309
+15201016,"Prawn, king or medium, flesh, boiled, microwaved, steamed or poached",0.0078
+15201017,"Prawn, school, flesh, boiled, microwaved, steamed or poached",0.0078
+15201018,"Yabby (yabbie), flesh, cooked, no added fat",0.027800000000000002
+15202001,"Mussel, cooked",0.009509999999999998
+15202003,"Octopus, cooked",0.00713
+15202004,"Octopus, marinated, cooked",0.006161336237669468
+15202009,"Oyster, cooked",0.009509999999999998
+15202011,"Scallop, cooked",0.00951
+15202013,"Squid or calamari, cooked",0.00713
+15302002,"Fish, eel, cooked",0.00349
+15303001,"Mixed seafood, contains fish & shellfish, raw",0.005393370777821852
+15303002,"Mixed seafood, contains fish & shellfish, cooked",0.005393370777821852
+15303003,"Mixed seafood, coated, cooked, added fat",0.0042205428837512144
+15303004,"Mixed seafood, cooked, for use in mixed dishes",0.007140961758892504
+15401003,"Mackerel, canned, drained",0.002744412852651714
+15401007,"Salmon, unflavoured, canned in oil",0.003396675291213653
+15401011,"Sardine, canned in oil, undrained",0.003396675291213653
+15401012,"Sardine, canned in tomato sauce, undrained",0.002516458328372644
+15401017,"Tuna, unflavoured, canned in vegetable oil, undrained",0.003371483468337664
+15401019,"Tuna, with legumes or grains, canned",0.0013387404987151635
+15401020,"Tuna, canned, not further defined",0.0034781483468337665
+15402001,"Crab, flesh, canned in brine, undrained",2.1889489516666663e-6
+15501001,"Fish, white flesh, coated, cooked, added fat",0.0029961929690704085
+15501002,"Salmon, coated, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0031926836219332306
+15501003,"Salmon, coated, baked, roasted, fried, grilled, BBQ'd or deep fried, added fat",0.0031842478122872313
+15501004,"Shark (flake), coated, baked, roasted, fried, grilled, BBQ'd or deep fried, added fat",0.002996192969070409
+15502001,"Fish, white flesh, battered, takeaway outlet, deep fried",0.001986745265436281
+15502002,"Fish, white flesh, battered, purchased frozen, cooked",0.001580263798775154
+15502003,"Fish, white flesh, crumbed, takeaway outlet, deep fried",0.0024367768016695887
+15502004,"Fish, white flesh, crumbed, purchased frozen, cooked",0.001580263798775154
+15502005,"Fish finger, crumbed, purchased frozen, raw",0.0022992399732248473
+15502006,"Fish finger, crumbed, purchased frozen, cooked",0.0022992399732248473
+15502007,"Fish patty or cake, purchased frozen, cooked",0.001635119277005829
+15502008,"Fish patty or cake, takeaway outlet, deep fried",0.001635119277005829
+15502009,"Fish patty or cake, fried, added fat",0.001635119277005829
+15502010,"Salmon patty or cake, fried, added fat",0.0016339698648811345
+15502011,"Shark (flake), coated, purchased frozen, cooked",0.001580263798775154
+15502012,"Shark (flake), coated, takeaway outlet, deep fried",0.001986745265436281
+15502013,"Ready meal, fish or seafood, with rice, pasta or noodles",0.0021400451372867563
+15503001,"Crab, flesh, coated, fried or deep fried, added fat",0.0012997287946308355
+15503002,"Jellyfish, coated, cooked, added fat",0.005898549410799596
+15503003,"Lobster or crayfish, flesh, coated, cooked, added fat",0.014060126861956615
+15503004,"Prawn, coated, fried or deep fried, homemade",0.006427034228108874
+15503005,"Scallop, coated, baked, roasted, fried, grilled, BBQ'd or deep fried, added fat",0.00756882609854774
+15503006,"Squid or calamari, coated, baked, roasted, fried, grilled, BBQ'd or deep fried, added fat",0.0057860459708963434
+15504001,"Prawn, coated, purchased frozen, cooked",0.0028448984698372258
+15504002,"Prawn, coated, deep fried, takeaway outlet",0.006427034228108874
+15504003,"Prawn, battered, commercial, with honey & lemon sauce",0.005345132521283699
+15504004,"Salt & peppered squid",0.0051511965391178175
+15504005,"Scallop, coated, deep fried, takeaway outlet",0.00623873312220982
+15504006,"Squid or calamari, coated, purchased frozen, cooked",0.0036895170294106764
+15504007,"Squid or calamari, crumbed, takeaway outlet, deep fried",0.0057860459708963434
+15505002,"Cod, Atlantic, dried, salted",0.00349
+15505004,"Mixed seafood, coated, takeaway outlet, deep fried",0.003973197723633218
+15505006,"Seafood or fish stick (surimi), purchased frozen, cooked",0.00349
+15505007,"Seafood or fish stick (surimi), coated, takeaway outlet, deep fried",0.0024178494177325726
+15601001,"Casserole, homemade, fish, dairy based sauce",0.0020336713939822083
+15601002,"Casserole, homemade, fish, gravy sauce",0.001705466449335972
+15601003,"Casserole, homemade, fish, tomato based sauce",0.0016824896694444288
+15601004,"Curry, homemade, fish",0.0014970768933084556
+15601005,"Curry, homemade, fish, coconut based sauce",0.0016686045443046564
+15601006,"Curry, homemade, fish, tomato based sauce",0.0016455671566960653
+15601007,"Stir-fry, homemade, fish",0.0017345189441115413
+15601008,"Tuna mornay, homemade",0.0018967817104452135
+15602001,"Casserole, commercial, fish, gravy sauce",0.0020967597096221004
+15602002,"Curry, commercial, fish, coconut based sauce",0.0016778737464665859
+15602003,"Curry, commercial, fish, tomato based sauce",0.0016552810597873359
+15602004,"Stir-fry, commercial, fish",0.0017267421719597432
+15602005,"Tuna mornay, commercial",0.001895824924805237
+15603001,"Curry, rice with fish",7.480150949582313e-4
+15605001,"Casserole, homemade, seafood, dairy based sauce",0.003676126952548302
+15605002,"Casserole, homemade, seafood, gravy sauce",0.0039780131738086704
+15605003,"Casserole, homemade, seafood, tomato based sauce",0.003791129696297395
+15605004,"Curry, homemade, seafood",0.003484817297156336
+15605005,"Curry, homemade, seafood, coconut based sauce",0.0036803116782589025
+15605006,"Curry, homemade, seafood, tomato based sauce",0.0036648831154767266
+15605007,"Prawn cocktail",0.004347768023647205
+15605008,"Stir-fry, homemade, crab",6.429308187968983e-4
+15605009,"Stir-fry, homemade, prawn",0.0034103374229248343
+15605010,"Stir-fry, homemade, seafood",0.0024745894595424207
+15606001,"Casserole, commercial, shell fish",0.0038920400469971595
+15606002,"Curry, commercial, seafood, coconut based sauce",0.003653887590501592
+15606003,"Curry, commercial, seafood, tomato based sauce",0.0032555236678174066
+15606004,"Mussel, cooked, in tomato based sauce",0.004431763438828437
+15606005,"Salad, seafood, commercial, creamy dressing",0.0038225352294902616
+15606006,"Stir-fry, commercial, crab",6.389241405262805e-4
+15606007,"Stir-fry, commercial, prawn",0.003246861169793185
+15606008,"Stir-fry, commercial, seafood",0.0024633756645996837
+15606009,"Tandoori prawn",0.004857881602600756
+15607001,"Stir-fry, homemade, seafood with noodles",0.0016654990362991325
+15608001,"Stir-fry, commercial, seafood with noodles",0.0016587709941187898
+15701002,"Fish, flesh & organs, cooked",0.00349
+16101016,"Apple, baked, no added fat",3.0474540414356576e-4
+16101017,"Apple, stewed, sugar sweetened, no added fat",3.367847344630733e-4
+16102007,"Pear, stewed, sugar sweetened, no added fat",3.673354090983464e-4
+16103003,"Quince, peeled, stewed, sugar sweetened, no added fat",3.823738268015006e-4
+16104002,"Pear, canned in pear juice",7.425529697248957e-4
+16104005,"Pear, canned in syrup",7.425529697248957e-4
+16104008,"Pear, canned",6.553863049957917e-4
+16201001,"Acai, frozen",7.912668304158306e-4
+16201003,"Blackberry, frozen",7.912668304158306e-4
+16201005,"Blueberry, frozen",8.894362416107383e-4
+16201008,"Mixed berry, raw",7.079520697191867e-4
+16201009,"Mixed berry, frozen",8.458498380835418e-4
+16201010,"Mixed berry, stewed, sugar sweetened, no added fat",6.442398303464543e-4
+16201013,"Raspberry, frozen",8.120939597315435e-4
+16201015,"Strawberry, frozen",5.741008787103024e-4
+16202002,"Mixed berry, canned in syrup, drained",8.930545366449742e-4
+16401003,"Nectarine, stewed, sugar sweetened, no added fat",4.6224617163192805e-4
+16401006,"Peach, stewed, sugar sweetened, no added fat",4.7080941258154823e-4
+16402001,"Peach, canned in pear juice",8.167400486405012e-4
+16402004,"Peach, canned in syrup",8.167400486405012e-4
+16402007,"Peach, canned, not further defined",7.479433288160634e-4
+16403002,"Apricot, stewed, sugar sweetened, no added fat",4.5404732391420656e-4
+16403004,"Cherry, frozen",4.4358073430714575e-4
+16403006,"Plum, stewed, sugar sweetened, no added fat",4.546148501720953e-4
+16404001,"Apricot, canned in pear juice",8.107199812194213e-4
+16404004,"Apricot, canned in syrup",8.107199812194213e-4
+16501004,"Fig, fresh, baked",4.157147651006711e-4
+16502003,"Banana, frozen",4.1374307692307696e-4
+16502004,"Banana, cooked",4.8611368144697826e-4
+16502007,"Dragon fruit, peeled, frozen",5.916664974136273e-4
+16502013,"Lychee, peeled, frozen",5.916664974136273e-4
+16502015,"Mango, peeled, frozen",6.397799052506909e-4
+16502018,"Passionfruit, pulp, frozen",5.916664974136273e-4
+16502021,"Pineapple, peeled, frozen",7.214765100671141e-4
+16502022,"Pineapple, peeled, stewed, sugar sweetened, no added fat",7.21468597743824e-4
+16502024,"Plantain, peeled, cooked",5.916664974136273e-4
+16503004,"Pineapple, canned in pineapple juice",0.0015370837842926292
+16503007,"Pineapple, canned in syrup",0.001531431031456376
+16601012,"Melon, watermelon, frozen",6.024371627845769e-4
+16601016,"Rhubarb, stalk, stewed, sugar sweetened, no added fat",5.8896797788517e-4
+16701001,"Fruit salad, fresh, commercial",5.861932689101308e-4
+16701002,"Fruit salad, fresh, homemade",4.8825418058050615e-4
+16701003,"Fruit salad, fresh & dried fruit",6.999630685324393e-4
+16701004,"Fruit, fresh, not further defined",4.7256814274781024e-4
+16701005,"Fruit, puree or stewed, not further defined",4.2803330300521155e-4
+16702001,"Fruit salad, canned in fruit juice, drained",6.397504391801459e-4
+16702003,"Fruit salad, canned, not further defined",8.546190110130512e-4
+16802005,"Blueberry, dried, sugar sweetened",8.642027202627446e-4
+16802006,"Cherry, dried",4.4358073430714575e-4
+16802007,"Cranberry, dried, sugar sweetened",8.322402598886192e-4
+16802008,"Cranberry, dried, sugar & intense sweetened",8.536887530344138e-4
+16802011,"Fruit peel, dried",5.169963937533265e-4
+16802013,"Mango, dried",6.560664773920421e-4
+16802014,"Mixed berry, dried",7.079520697191868e-4
+16802015,"Mixed fruit, dried",0.00171187335734624
+16802016,"Peach, dried",4.6190529455630126e-4
+16802017,"Pear, dried",3.4056970713849916e-4
+16802018,"Pineapple, dried",7.214105740396973e-4
+16802020,"Tropical fruit, dried",6.663870284359357e-4
+16803001,"Mixed nuts & dried fruit, with peanuts",0.002066623030398727
+16803002,"Mixed nuts & dried fruit, without peanuts",0.0023008979431119888
+16803003,"Mixed nuts, dried fruit & seeds (trail mix), with peanuts",0.0018196726952928316
+16803004,"Mixed nuts, dried fruit & seeds (trail mix), without peanuts",0.001926413226367791
+16804002,"Lemon, preserved",3.4348382343692445e-4
+16804003,"Plum, salted",0.0023376720688351752
+16901001,"Acai bowl",6.354521689229654e-4
+16901002,"Apple, toffee coated",3.868111854381953e-4
+16901003,"Banana split",0.0021439286874291416
+16901004,"Crumble, apple, baked",8.983516106943257e-4
+16901005,"Crumble, other/mixed fruit, baked",0.0010458631152105275
+16901006,"Strawberry, chocolate coated",0.0018510921946347444
+17101002,"Egg, chicken, whole, baked, no added fat",0.0015133858622791078
+17101003,"Egg, chicken, whole, hard-boiled",0.0015133858622791078
+17101004,"Egg, chicken, whole, fried, no fat added",0.0015133858622791078
+17101005,"Egg, chicken, whole, fried, added fat",0.0015827331434274138
+17101006,"Egg, chicken, whole, poached, no added fat",0.0015133858622791078
+17101008,"Egg, chicken, white (albumen) only, cooked",0.0015133858622791078
+17101010,"Egg, chicken, yolk, cooked",0.0015133858622791078
+17102002,"Egg, duck, whole, cooked",0.0015133858622791078
+17102004,"Egg, emu, whole, cooked",0.0015133858622791078
+17102006,"Egg, quail, whole, cooked",0.0015133858622791078
+17102007,"Egg, whole, preserved",0.0014982464262137006
+17201001,"Egg, chicken, whole, curried",0.00146594197359076
+17201002,"Egg, chicken, whole, hard-boiled, mashed with mayonnaise",0.001487340997568887
+17201003,"Egg, chicken, scrambled, with cow's milk, no fat added",0.0014045750225905817
+17201004,"Egg, chicken, scrambled or omelette, with bacon",0.0020346015341849845
+17201005,"Egg, chicken, scrambled or omelette, with cheese",0.001764431584192851
+17201006,"Egg, chicken, scrambled or omelette, with meat/chicken & vegetables",0.002197270221286409
+17201007,"Egg, chicken, scrambled or omelette, with salmon or tuna",0.0017510062870215943
+17201008,"Egg, chicken, scrambled or omelette, with vegetables",0.001269804093052874
+17201009,"Egg, chicken, yolk, scrambled, with cow's milk",0.0014045750225905817
+17201010,"Egg, chicken, scotch",0.0023220050875468433
+17201011,"Eggs benedict, poached chicken egg, bacon or ham & hollandaise sauce, with bread or English muffin",0.0023861569188479985
+17201012,"Eggs benedict, poached chicken egg, with smoked salmon, spinach & hollandaise sauce, with bread or English muffin",0.0021730266303920387
+17201013,"Frittata, cheese/plain, homemade",0.0018109456229410872
+17201014,"Frittata, cheese & mixed vegetable, homemade",0.0013314500483642441
+17201015,"Frittata, cheese & salmon or tuna, homemade",0.0026716234651201947
+17201016,"Frittata, cheese, bacon & mixed vegetable, homemade",0.0017251460131002326
+17201017,"Frittata, cheese, chicken/meat & mixed vegetable, homemade",0.0017623813842479175
+17201018,"Omelette, chicken egg, no added fat",0.0013783056146202588
+17201019,"Omelette, chicken egg, white only, fried",0.0013783056146202588
+17201020,"Souffle, savoury, all flavours",0.0021502093309113696
+17201021,"Egg, duck, scrambled, with cow's milk",0.001404287733244869
+17202001,"Souffle, sweet, all flavours",0.0010799610987002753
+17202002,"Mousse, chocolate, homemade",0.0036447418180590935
+17202003,"Mousse, strawberry, homemade",0.002505281736023754
+18001006,"Kangaroo, wild caught, meat, cooked",0.0040999999999999995
+18001007,"Kangaroo, wild caught, meat & organs, cooked",0.004905328986416503
+18001010,"Wallaby, meat, cooked",0.0040999999999999995
+18001011,"Meat, wild caught, cooked",0.004074848701519287
+18101002,"Beef, all cuts, separable fat, cooked",0.01667592737088202
+18101003,"Beef, cheek, cooked",0.01667592737088202
+18101005,"Beef, diced, lean, fried, no added fat",0.01667592737088202
+18101007,"Beef, diced/stir-fry strips, lean, cooked",0.01667592737088202
+18101008,"Beef, kebab, marinated, cooked, added fat",0.014776323757799272
+18101013,"Beef, mince, cooked, no added fat",0.01667592737088202
+18101019,"Beef, roast, lean, baked or roasted, added fat",0.016400919289492402
+18101021,"Beef, roast, no fat removed, baked or roasted, added fat",0.016400919289492406
+18101022,"Beef, roast, marinated, raw",0.015051387077409759
+18101023,"Beef, roast, marinated, baked or roasted, no added fat",0.015051387077409759
+18101024,"Beef, rib cutlet or roast, lean, cooked, no added fat",0.01667592737088202
+18101025,"Beef, rib cutlet or roast, lean, cooked, added fat",0.016400919289492402
+18101026,"Beef, rib, marinated, cooked, added fat",0.014776323757799272
+18101034,"Beef, steak, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.01667592737088202
+18101035,"Beef, steak, lean, baked, roasted, fried, grilled or BBQ'd, added fat",0.016400919289492402
+18101036,"Beef, steak, lean, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",0.01667592737088202
+18101038,"Beef, steak, no fat removed, baked, roasted, fried, grilled or BBQ'd, no added fat",0.01667592737088202
+18101039,"Beef, steak, no fat removed, baked, roasted, fried, grilled or BBQ'd, added fat",0.016400919289492406
+18101040,"Beef, steak, no fat removed, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",0.016538425667879133
+18101041,"Beef, steak, marinated, cooked",0.015051387077409759
+18101043,"Beef, stir-fry strips, lean, fried, no added fat",0.01667592737088202
+18101045,"Beef, wagyu, cooked",0.01667592737088202
+18101047,"Veal, all cuts, separable fat, cooked",0.01667592737088202
+18101049,"Veal, cutlet, with bone, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.01667592737088202
+18101051,"Veal, cutlet, with bone, no fat removed, baked, roasted, fried, grilled or BBQ'd, no added fat",0.01667592737088202
+18101053,"Veal, diced/strips, lean, fried, no added fat",0.01667592737088202
+18101055,"Veal, leg roast, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.01667592737088202
+18101057,"Veal, steak, boneless, leg, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.01667592737088202
+18101059,"Veal, steak, boneless, leg, no fat removed, baked, roasted, fried, grilled or BBQ'd, no added fat",0.016675927370882016
+18101061,"Veal, steak/cutlet/chop, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.01667592737088202
+18101063,"Veal, steak/cutlet/chop, no fat removed, baked, roasted, fried, grilled or BBQ'd, no added fat",0.016675927370882016
+18101065,"Veal, stir-fry strips, lean, fried, no added fat",0.01667592737088202
+18102002,"Lamb, all cuts, separable fat, cooked",-0.004796502693021555
+18102004,"Lamb, eye of loin, lean, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",-0.004796502693021555
+18102006,"Lamb, fillet, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",-0.004796502693021555
+18102015,"Lamb, chop, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",-0.004796502693021555
+18102016,"Lamb, chop, lean, baked, roasted, fried, grilled or BBQ'd, added fat",-0.004642777684384184
+18102017,"Lamb, chop, lean, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",-0.004796502693021555
+18102018,"Lamb, chop, lean, coated, cooked, added fat",-0.0032314385567767077
+18102020,"Lamb, chop, no fat removed, baked, roasted, fried, grilled or BBQ'd, no added fat",-0.004796502693021555
+18102021,"Lamb, chop, no fat removed, baked, roasted, fried, grilled or BBQ'd, added fat",-0.004642777684384184
+18102022,"Lamb, chop, no fat removed, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",-0.004796502693021555
+18102023,"Lamb, cutlet or frenched cutlet, with bone, no fat removed, cooked, no added fat",-0.004796502693021555
+18102025,"Lamb, diced or stir-fry strips, cooked",-0.004796502693021555
+18102027,"Lamb, frenched cutlet/rack, lean, cooked",-0.004796502693021555
+18102028,"Lamb, kebab, marinated, cooked, added fat",-0.004120057198334808
+18102030,"Lamb, mince, cooked",-0.004796502693021555
+18102031,"Lamb, rib, cooked",-0.004592560110004464
+18102032,"Lamb, rib, marinated, cooked",-0.004090231262270535
+18102038,"Lamb, roast, lean, baked or roasted, added fat",-0.004642777684384184
+18102040,"Lamb, roast, no fat removed, baked or roasted, added fat",-0.004642777684384184
+18102041,"Lamb, roast, marinated, baked or roasted, no added fat",-0.004273799980103459
+18102043,"Lamb, shank/drumstick, lean, cooked",-0.004796502693021555
+18102047,"Lamb, stir-fry strips, lean, fried, no added fat",-0.004796502693021555
+18102049,"Mutton, all cuts, separable fat, cooked",-0.004796502693021555
+18102051,"Mutton, all cuts, lean, cooked",-0.004796502693021555
+18102053,"Mutton, all cuts, no fat removed, cooked",-0.004796502693021555
+18103009,"Pork, separable fat, all cuts, cooked",0.0037751992152790124
+18103011,"Pork, belly, cooked",0.0037751992152790124
+18103013,"Pork, chop, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0037751992152790124
+18103014,"Pork, chop, lean, baked, roasted, fried, grilled or BBQ'd, added fat",0.0037577758147703797
+18103015,"Pork, chop, lean, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",0.0037751992152790124
+18103017,"Pork, chop, no fat removed, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0037751992152790124
+18103018,"Pork, chop, no fat removed, baked, roasted, fried, grilled or BBQ'd, added fat",0.00375777581477038
+18103019,"Pork, chop, no fat removed, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",0.0037751992152790124
+18103020,"Pork, crackling, roasted, salted",0.0036191608482372935
+18103022,"Pork, diced/stir-fry strips, cooked",0.0037751992152790124
+18103023,"Pork, head, cooked",0.0037751992152790124
+18103024,"Pork, kebab, marinated, cooked, added fat",0.0034232969641713315
+18103026,"Pork, mince, cooked",0.0037751992152790124
+18103027,"Pork, pickled, cooked",0.003733050301738451
+18103032,"Pork, roast, lean, baked or roasted, added fat",0.0037577758147703797
+18103034,"Pork, roast, no fat removed, baked or roasted, added fat",0.00375777581477038
+18103039,"Pork, steak, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0037751992152790124
+18103040,"Pork, steak, lean, baked, roasted, fried, grilled or BBQ'd, added fat",0.0037577758147703797
+18103041,"Pork, steak, lean, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",0.0037751992152790124
+18103043,"Pork, steak, no fat removed, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0037751992152790124
+18103044,"Pork, steak, no fat removed, baked, roasted, fried, grilled or BBQ'd, added fat",0.00375777581477038
+18103045,"Pork, steak, no fat removed, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",0.0037751992152790124
+18103046,"Pork, spare ribs, marinated, cooked, added fat",8.419490480170461e-4
+18103047,"Pork & beef, mince, raw",0.007645417661959914
+18103048,"Pork & beef, mince, cooked",0.010225563293080516
+18201002,"Kangaroo, mince, cooked",0.0040760914069136196
+18201004,"Kangaroo, steak/fillet, cooked",0.0040760914069136196
+18201006,"Kangaroo, tail, cooked",0.0040999999999999995
+18202006,"Buffalo, meat, cooked",0.004898002206698055
+18202008,"Camel, meat, cooked",0.004898002206698055
+18202011,"Goat, meat, cooked",0.0049386559732848695
+18202013,"Rabbit, meat, cooked",0.0049386559732848695
+18202015,"Venison, mince, cooked",0.0049386559732848695
+18202017,"Venison, meat, cooked",0.004898002206698055
+18301002,"Chicken, separable fat, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18301003,"Chicken, separable fat, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",0.0026599150744869705
+18301005,"Chicken, skin, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18301006,"Chicken, skin, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",0.0026599150744869705
+18301007,"Chicken, barbecued, with skin, commercial",0.002648325721496447
+18301008,"Chicken, barbecued, without skin, commercial",0.002648325721496447
+18301010,"Chicken, breast, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18301011,"Chicken, breast, lean, baked, roasted, fried, grilled or BBQ'd, added fat",0.0026647601929357554
+18301012,"Chicken, breast, lean, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",0.0026599150744869705
+18301013,"Chicken, breast, lean, smoked, no added fat",0.002607916772997231
+18301015,"Chicken, breast, lean, skin & fat, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18301017,"Chicken, drumstick, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18301019,"Chicken, drumstick, lean, skin & fat, baked, roasted, fried, grilled or BBQ'd, no added fat",0.00265991507448697
+18301021,"Chicken, mince, cooked",0.0026599150744869705
+18301023,"Chicken, thigh, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18301024,"Chicken, thigh, lean, baked, roasted, fried, grilled or BBQ'd, added fat",0.0026647601929357554
+18301025,"Chicken, thigh, lean, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",0.0026599150744869705
+18301027,"Chicken, thigh, lean, skin & fat, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18301028,"Chicken, thigh, lean, coated, cooked",0.002225953255503823
+18301030,"Chicken, wing, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18301032,"Chicken, wing, lean, skin & fat, baked, roasted, fried, grilled or BBQ'd, no added fat",0.00265991507448697
+18301033,"Chicken, wing, marinated, cooked",0.0023255064787378356
+18301035,"Chicken, whole, lean, skin & fat, baked, roasted, fried, grilled or BBQ'd, added fat",0.002664760192935756
+18301037,"Chicken, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18301038,"Chicken, lean, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",0.0026599150744869705
+18301039,"Chicken, lean, marinated, cooked",0.002503857729804041
+18301040,"Chicken, lean, skin & fat marinated, cooked",0.002503857729804041
+18302002,"Duck, breast, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18302004,"Duck, skin & fat, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18302006,"Duck, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18302007,"Duck, lean, baked, roasted, fried, grilled or BBQ'd, added fat",0.0026647601929357554
+18302009,"Duck, lean, skin & fat, baked, roasted, fried, grilled or BBQ'd, no added fat",0.002659915074486971
+18302010,"Duck, lean, skin & fat, boiled, casseroled, microwaved, poached, steamed or stewed, no added fat",0.0026599150744869705
+18302011,"Duck, marinated, cooked",0.002503857729804041
+18302014,"Turkey, lean, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18302015,"Turkey, lean, baked, roasted, fried, grilled or BBQ'd, added fat",0.0026647601929357554
+18302019,"Turkey, lean, skin & fat, baked, roasted, fried, grilled or BBQ'd, no added fat",0.0026599150744869705
+18302021,"Turkey, mince, cooked",0.0026599150744869705
+18302022,"Duck, smoked",0.0026339159237421007
+18303011,"Pigeon (squab), meat, cooked",0.0026599150744869705
+18303013,"Quail, lean & skin, cooked",0.0026599150744869705
+18303017,"Ostrich, meat, cooked",0.0026647601929357554
+18401002,"Beef, liver, cooked",0.009468859909443354
+18401004,"Chicken, liver, cooked",0.0014287946841719625
+18401006,"Lamb, liver, cooked",-0.0021788251313587578
+18401008,"Veal, liver, cooked",0.009468859909443354
+18402002,"Beef, kidney, cooked",0.009468859909443354
+18402004,"Lamb, kidney, cooked",-0.0021788251313587578
+18403002,"Beef, heart, cooked",0.009468859909443354
+18403004,"Beef, tail, cooked",0.009468859909443354
+18403006,"Beef, tongue, cooked",0.009468859909443354
+18403008,"Beef, tripe, cooked",0.009468859909443354
+18403009,"Chicken, feet, cooked",0
+18403010,"Chicken, heart, cooked",0
+18403011,"Chicken, giblets, cooked",0.0014287946841719625
+18403013,"Lamb, brain, cooked",-0.0021788251313587578
+18403015,"Lamb, heart, cooked",-0.0021788251313587578
+18403016,"Lamb, intestine, cooked",0
+18403018,"Lamb, tongue, cooked",-0.0021788251313587578
+18404002,"Black pudding, cooked",0.0035986905462317346
+18501002,"Sausage, beef, cooked",0.013509597367081152
+18501004,"Sausage, beef, reduced fat, cooked",0.013509597367081152
+18501006,"Sausage, chicken, cooked",0.0021479806043474426
+18501007,"Sausage, kangaroo, cooked",0.002882711197539858
+18501009,"Sausage, lamb, cooked",-0.0036809093361033526
+18501011,"Sausage, pork, cooked",0.003612872828088877
+18501012,"Sausage, cooked, not further defined",0.010749238257196444
+18501013,"Sausage, deep fried, commercial",0.009651177572072863
+18502001,"Frankfurt, cooked",0.003612872828088877
+18502002,"Saveloy, battered, deep fried",0.0020521871055315124
+18601002,"Bacon, middle rasher, lean, cooked",0.004577777608829348
+18601005,"Bacon, middle rasher, no fat removed, cooked",0.004577777608829348
+18601006,"Bacon, shortcut, cooked",0.004577777608829348
+18601007,"Bacon, streaky, cooked",0.004577777608829348
+18602005,"Ham, steak, cooked",0.004577777608829348
+18603001,"Beef, corned, lean, cooked",0.017478505764432356
+18603006,"Sausage, Chinese style, cooked",0.0032660716838896326
+18603008,"Sausage, chorizo, cooked",0.003612872828088877
+18604008,"Processed meat, for use in mixed dishes",0.004386517333360215
+18606002,"Braised steak & onions, canned",0.0033631655185738358
+18606003,"Camp pie, canned",0
+18606009,"Stew, casserole or curry, chicken & vegetable, canned",6.137774641580002e-4
+18606010,"Stew, casserole or curry, meat & vegetables, canned",0.002750364704462123
+18606011,"Vegetables & sausages, canned",0.0017914700558720228
+18606012,"Vegetables & steak, canned",0.003001341515488572
+18607001,"Jerky, beef, all flavours",0.014615599740886583
+18701001,"Casserole, homemade, beef, cream based sauce",0.0072880160135254815
+18701002,"Casserole, homemade, beef, gravy sauce",0.0065195757691076444
+18701003,"Casserole, homemade, beef, tomato based sauce",0.006338440924897928
+18701004,"Casserole, homemade, beef & kidney",0.006908367998283752
+18701005,"Casserole, homemade, beef & mushroom, cream based sauce",0.008868592399013117
+18701006,"Curry, homemade, beef, curry powder base",0.007385548467738364
+18701007,"Curry, homemade, beef, coconut based sauce",0.006594954182094594
+18701008,"Curry, homemade, beef, dairy based sauce",0.006285257757879924
+18701009,"Curry, homemade, beef, tomato based sauce",0.006794622262814226
+18701010,"Stir-fry, homemade, beef",0.008055420710918927
+18701011,"Stir-fry, homemade, beef, satay sauce",0.007302307727231336
+18701012,"Sauce, pasta, beef bolognese, homemade",0.006082841315012228
+18701013,"Sauce, pasta, beef bolognese, homemade using commercial tomato based sauce",0.006650448159759785
+18702001,"Casserole, commercial, beef, cream based sauce",0.007271150205353028
+18702002,"Casserole, commercial, beef, gravy sauce",0.006504896603126579
+18702003,"Casserole, commercial, beef, tomato based sauce",0.006324964334034578
+18702004,"Curry, commercial, beef, coconut based sauce",0.006298260354952391
+18702005,"Curry, commercial, beef, dairy based sauce",0.006002817814124592
+18702006,"Curry, commercial, beef, tomato based sauce",0.006482283914356359
+18702007,"Stir-fry, commercial, beef",0.008055420710918927
+18702008,"Stir-fry, commercial, beef, satay sauce",0.007302307727231336
+18702009,"Stir-fry, commercial, beef, with nuts",0.007773605003921748
+18702010,"Ready meal, roast beef & vegetables",0.0030716824164721598
+18702011,"Ready meal, roast beef & vegetables, energy controlled portion",0.004925431461571003
+18702012,"Sauce, pasta, beef bolognese, commercial",0.002948593232267692
+18703001,"Casserole, beef, with rice or pasta",0.003694616161397286
+18703002,"Curry, homemade, rice with beef",0.004514707155526719
+18703003,"Stir-fry, homemade, beef, with noodles",0.00501391747563537
+18703004,"Stir-fry, homemade, beef, with rice",0.0035707797143413873
+18704001,"Curry, commercial, rice with beef",0.004499571725597752
+18704002,"Stir-fry, commercial, beef, with noodles",0.00501391747563537
+18704003,"Stir-fry, commercial, beef, with rice",0.0044676875818669606
+18704004,"Ready meal, beef & noodles or rice, energy controlled portion",0.0032238929895883274
+18704005,"Ready meal, curry, beef & rice, coconut milk sauce",0.00341506404328013
+18704006,"Ready meal, curry, beef & rice, Indian style",0.003353892686264338
+18705001,"Beef, steak, coated, cooked",0.012540926368247949
+18705002,"Beef, schnitzel, breadcrumb coating, cooked",0.012528856229904855
+18705003,"Meatball or rissole, beef mince, homemade, raw",0.012207403852681608
+18705004,"Meatloaf, homemade, beef",0.009866660311040124
+18705005,"Meatball or rissole, beef mince, homemade, cooked",0.012021617340071806
+18705006,"Veal, schnitzel, breadcrumb coating, cooked",0.012528856229904855
+18705007,"Veal, steak/cutlet/chop, breadcrumb coating, cooked",0.012222651631833063
+18706001,"Meatball or rissole, beef mince, commercial, raw",0.012207403852681608
+18706002,"Meatball or rissole, beef mince, commercial, cooked",0.012207403852681606
+18706003,"Veal, schnitzel, breadcrumb coating, cooked with tomato sauce & cheese (parmigiana)",0.009101171894527856
+18706004,"Ready meal, veal schnitzel with cheese & potato",0.003188912331468195
+18707001,"Casserole, homemade, lamb, dairy based sauce",-0.0010821208842241516
+18707002,"Casserole, homemade, lamb, gravy sauce",-0.0016315083194496963
+18707003,"Casserole, homemade, lamb, tomato based sauce",-0.0013597980270544077
+18707004,"Curry, homemade, lamb, coconut based sauce",-0.0013877250665078457
+18707005,"Curry, homemade, lamb, dairy based sauce",-0.0011193410073484455
+18707006,"Curry, homemade, lamb, tomato based sauce",-0.0014643935077776516
+18707007,"Moussaka",-8.747347202139443e-4
+18707008,"Stir-fry, homemade, lamb",-0.0018860825054502306
+18707009,"Stir-fry, homemade, lamb, satay sauce",-0.0016591842140478172
+18708001,"Casserole, commercial, lamb, gravy sauce",-0.0016276644243910917
+18708002,"Casserole, commercial, lamb, tomato based sauce",-0.001356750449264303
+18708003,"Curry, commercial, lamb, coconut based sauce",-0.0012260115691739525
+18708004,"Curry, commercial, lamb, dairy based sauce",-9.109824657284978e-4
+18708005,"Curry, commercial, lamb, tomato based sauce",-0.00125348037305861
+18708006,"Stir-fry, commercial, lamb",-0.0018860825054502306
+18708007,"Stir-fry, commercial, lamb, satay sauce",-0.0016591842140478172
+18708008,"Tandoori lamb",-0.0016574793421913364
+18708009,"Ready meal, roast lamb & vegetables",-8.163722246625738e-4
+18708010,"Ready meal, roast lamb & vegetables, energy controlled portion",-4.088067741299653e-4
+18709001,"Curry, homemade, rice with lamb",-0.0015856271545560245
+18709002,"Stir-fry, homemade, lamb, with noodles",-9.508492403160427e-4
+18711001,"Meatball or rissole, lamb mince, homemade, raw",-0.003262646625635089
+18711002,"Meatball or rissole, lamb mince, homemade, cooked",-0.00313954762669807
+18713001,"Casserole, homemade, pork",0.0017133059168690922
+18713002,"Curry, homemade, pork",0.0017821026871610143
+18713003,"Stir-fry, homemade, pork",0.002088924609617346
+18714001,"Casserole, commercial, pork",0.0017097571174648893
+18714002,"Curry, commercial, pork",0.0017776454840175932
+18714003,"Stir-fry, commercial, pork",0.002088924609617346
+18714004,"Stir-fry, commercial, fried pork",0.002063861876683171
+18714005,"Ready meal, roast pork & vegetables",0.0011156869470865778
+18715001,"Stir-fry, homemade, pork, with noodles",0.0014341009648587144
+18716001,"Stir-fry, commercial, pork, with noodles",0.0014341009648587144
+18716002,"Ready meal, pork & vegetables with rice",5.250449410083127e-4
+18717001,"Meatball or rissole, pork mince, homemade, raw",0.0029129311180973085
+18717002,"Meatball or rissole, pork mince, homemade, cooked",0.0029127243467562272
+18717003,"Pork, coated, cooked",0.003061822942742341
+18717004,"Pork, schnitzel, breadcrumb coating, cooked",0.0030745853990000907
+18719001,"Casserole, commercial, goat",0.002125981222100665
+18719002,"Casserole, homemade, goat",0.0021304253629093146
+18719003,"Casserole, commercial, kangaroo",0.001817373164671259
+18719004,"Casserole, homemade, kangaroo",0.0018211535034850976
+18719005,"Casserole, commercial, rabbit",0.002125981222100665
+18719006,"Casserole, homemade, rabbit",0.0021304253629093146
+18719007,"Casserole, commercial, venison",0.0020440375359504362
+18719008,"Casserole, homemade, venison",0.0020485565211270378
+18719009,"Curry, commercial, goat",0.0022537562330920036
+18719010,"Curry, homemade, goat",0.00228007457128718
+18719011,"Curry, commercial, kangaroo",0.001942978309440767
+18719012,"Curry, homemade, kangaroo",0.0019482755219220498
+18720001,"Casserole, wild caught meat",0.0010991516422109622
+18720002,"Meatloaf, commercial, all meats",0.005299687104068694
+18720003,"Mixed dish, Chinese-style, not further defined",0.0029829709117116182
+18720004,"Stir-fry, commercial, mince",0.003971516725117306
+18720005,"Stir-fry, homemade, mince",0.003971516725117306
+18720006,"Terrine, all meats",0.003966458587121725
+18720007,"Meat, for use in pasta dishes",0.012505707919129805
+18801001,"Casserole, homemade, sausage",0.0023007634962545504
+18801002,"Curry, homemade, sausage",0.0025712467285008552
+18802001,"Casserole, commercial, sausage",0.002303814485854383
+18802002,"Curry, commercial, sausage",0.0025651788711749278
+18802003,"Ready meal, sausage & vegetables",0.004400740968415154
+18901001,"Casserole, homemade, chicken, cream based sauce",0.001697442006008272
+18901002,"Casserole, homemade, chicken, fruit based sauce",0.00148687781773918
+18901003,"Casserole, homemade, chicken, gravy based sauce",0.0011989998271129145
+18901004,"Casserole, homemade, chicken, tomato based sauce",0.0013134571904050531
+18901005,"Curry, homemade, chicken, coconut milk sauce",0.001384303586255642
+18901006,"Curry, homemade, chicken, curry powder base",0.0015086201095680873
+18901007,"Curry, homemade, chicken, dairy based sauce",0.0019937535992663544
+18901008,"Curry, homemade, chicken, tomato based sauce",0.0012962579686500023
+18901009,"Curry, homemade, duck",0.001384303586255642
+18901010,"Stir-fry, homemade, chicken",0.0016146105040065054
+18901011,"Stir-fry, homemade, chicken, with nuts",0.0016548527505948875
+18901012,"Stir-fry, homemade, chicken, satay sauce",0.0013697913464923868
+18901013,"Stir-fry, homemade, duck",0.0016146105040065054
+18901014,"Stir-fry, homemade, turkey",0.0016169453473398423
+18901015,"Tandoori chicken, homemade",0.0017266739562240307
+18902001,"Casserole, commercial, chicken, gravy sauce",0.0011964114887897457
+18902002,"Casserole, commercial, chicken, cream based sauce",0.001693896159624931
+18902003,"Casserole, commercial, chicken, tomato based sauce",0.0013107666610328924
+18902004,"Chicken, battered, with honey & lemon sauce, commercial",0.0020667361561570283
+18902005,"Curry, commercial, chicken, coconut milk sauce",0.0012961273259705234
+18902006,"Curry, commercial, chicken, dairy based sauce",0.0017038655974056626
+18902007,"Curry, commercial, chicken, tomato based sauce",0.0012911280504106463
+18902008,"Curry, commercial, duck",0.0012961273259705234
+18902009,"Stir-fry, commercial, chicken",0.0016208666118556377
+18902010,"Stir-fry, commercial, chicken, with nuts",0.0016607960223385748
+18902011,"Stir-fry, commercial, chicken, satay sauce",0.0013992072258548396
+18902012,"Stir-fry, commercial, duck",0.0016208666118556377
+18902013,"Stir-fry, commercial, turkey",0.0016231880345790352
+18902014,"Tandoori chicken, commercial",0.0017266739562240307
+18902015,"Ready meal, roast chicken & vegetables",8.672220533443215e-4
+18902016,"Ready meal, roast chicken & vegetables, energy controlled portion",0.0012489763532522798
+18903001,"Casserole, chicken, with rice or pasta",5.94927194995542e-4
+18903002,"Curry, homemade, chicken & rice",5.327470118550966e-4
+18903003,"Curry, chicken with rice or noodles",7.928976051018105e-4
+18903004,"Stir-fry, homemade, chicken, with noodles",0.001149518184932164
+18903005,"Stir-fry, homemade, chicken, with rice",6.032873895549263e-4
+18904001,"Crepe or pancake, savoury, filled with duck & vegetables, with sauce (Peking duck)",0.0012862621327059784
+18904002,"Stir-fry, commercial, chicken, with noodles",0.0011532718569731396
+18904003,"Stir-fry, commercial, chicken, with rice",6.070411743841959e-4
+18904004,"Ready meal, curry, chicken & rice, coconut milk sauce",-2.221733568262802e-5
+18904005,"Ready meal, curry, chicken & rice, energy controlled portion",2.0805331671980965e-4
+18904006,"Ready meal, curry, chicken & rice, Indian style",2.764257716445315e-4
+18905001,"Chicken, breast, breadcrumb coating, cooked",0.0022004630614539987
+18905002,"Chicken, drumstick, coated, cooked",0.0022575613652017538
+18905003,"Chicken, wing, coated, cooked",0.0022575613652017533
+18905004,"Chicken, kiev, homemade, cooked",0.0028202262410273525
+18905005,"Chicken, schnitzel, breadcrumb coating, cooked",0.0021686776650511807
+18905006,"Meatball or rissole, chicken mince, homemade, raw",0.002109412284673647
+18905007,"Meatball or rissole, chicken mince, homemade, cooked",0.0021252491148869017
+18905008,"Meatloaf, homemade, chicken",0.001727280347976796
+18906001,"Chicken, breast, breadcrumb coating, purchased frozen, cooked",0.001601670417831422
+18906002,"Chicken, bite-size pieces, coated, takeaway outlet, fried",0.001531416482522921
+18906003,"Chicken, nugget, purchased frozen, cooked",0.0015872895332400792
+18906004,"Chicken, nugget, takeaway outlet, fried",0.001531416482522921
+18906005,"Chicken, nugget, takeaway outlet, grilled",0.0015240832812549988
+18906006,"Chicken, piece, flesh, skin & fat, coated, takeaway outlet, deep fried",0.0021590851996533093
+18906007,"Chicken, schnitzel, breadcrumb coating, deep fried",0.0021686776650511807
+18906008,"Chicken, schnitzel, breadcrumb coating, topped with tomato sauce & cheese (parmigiana)",0.0020549276238026096
+18906009,"Chicken, kiev, purchased frozen, cooked",0.0021268715898668782
+18906010,"Meatball or rissole, chicken mince, commercial, cooked",0.002168503541929841
+19101006,"Milk, cow, fluid, made with regular fat dry powder & water, standard dilution",0.0015205552237129874
+19103003,"Milk, cow, fluid, made from skim dry powder & water, standard dilution",0.0011405381899097405
+19108001,"Babyccino, from cow's milk",0.0011831680482218701
+19108002,"Milk, cow, fluid, lactose free, not further defined",0.0010885934089415559
+19108003,"Milk, cow, fluid, unflavoured, not further defined",0.0011579371192965886
+19203001,"Yoghurt, flavoured/added fruit, high fat (>5%)",5.984189962685718e-4
+19203002,"Yoghurt, flavoured/added fruit, high fat (>5%), lactose free",5.984189962685718e-4
+19203003,"Yoghurt, flavoured/added fruit, regular fat (4%)",5.984189962685718e-4
+19203004,"Yoghurt, flavoured/added fruit, regular fat (4%), lactose free",5.984189962685718e-4
+19204001,"Yoghurt, flavoured/added fruit, reduced fat (2%)",5.984189962685718e-4
+19204002,"Yoghurt, flavoured/added fruit, reduced fat (2%), lactose free",5.984189962685718e-4
+19204003,"Yoghurt, flavoured/added fruit, reduced fat (~2%), homemade",5.984189962685718e-4
+19204004,"Yoghurt, flavoured/added fruit, reduced fat (2%), with hemp oil",5.454348551578896e-4
+19205001,"Yoghurt, flavoured/added fruit, low fat (<1%), high protein",5.984189962685718e-4
+19206001,"Yoghurt, flavoured/added fruit, regular fat (4%), no added sugar",5.984189962685718e-4
+19206002,"Yoghurt, flavoured/added fruit, reduced fat (2%), no added sugar",5.984189962685718e-4
+19207001,"Yoghurt, flavoured/added fruit, with muesli or nut additions",9.006314684278934e-4
+19208001,"Yoghurt, flavoured/added fruit, regular fat (4%), high protein",5.984189962685718e-4
+19208002,"Yoghurt, flavoured/added fruit, regular fat (4%), no added sugar, added fibre",5.984189962685718e-4
+19208003,"Yoghurt, flavoured/added fruit, reduced fat (2%), added Ca & Vitamin D",5.984189962685718e-4
+19208004,"Yoghurt, flavoured/added fruit, reduced fat (2%), lactose free, added fibre",5.984189962685718e-4
+19208005,"Yoghurt, flavoured/added fruit, low fat (<1%), no added sugar, added fibre",5.98418996268572e-4
+19208006,"Yoghurt, flavoured/added fruit, low fat (<1%), no added sugar, high protein",5.98418996268572e-4
+19301005,"Cream, whipped, aerosol, flavoured",0.0043490416202985336
+19305002,"Cream, imitation or mock (non-dairy)",0.00463425894277227
+19306001,"Cream, dairy, sugar sweetened, whipped",0.004541546320589377
+19401009,"Cheese, fetta (feta), marinated",0.006071681446316872
+19401016,"Cheese, hard, flavoured, lactose free",0.0058740882183174565
+19401025,"Cheese, mozzarella, coated, fried",0.003906289490398132
+19403005,"Cheese, cream, fruit flavoured",0.005034162873547468
+19403006,"Cheese, cream, herb or spice flavoured",0.006095464658825211
+19403007,"Cheese, cottage, flavoured",0.005559029954628306
+19408003,"Fondue, cheese",0.004293055387160815
+19501002,"Ice cream, chocolate, premium or rich (~15% fat), with sweet additions",0.0023053700701973667
+19501008,"Ice cream, vanilla flavour, premium or rich (~15% fat), with sweet additions",0.002290174539634251
+19501011,"Ice cream, with chocolate chips",0.0023815809840580355
+19501012,"Ice cream, with nuts",0.0023278081231856724
+19501013,"Ice cream, with sweet additions",0.002308752494099013
+19501016,"Ice cream, cake, not further defined",0.0022458812328988846
+19503001,"Ice cream, sandwich, vanilla flavour, with chocolate flavour biscuit",0.0020828061645953716
+19503002,"Ice cream, sandwich, vanilla flavour, with chocolate flavour biscuit & chocolate coated",0.002398617296214285
+19503003,"Ice cream, stick, chocolate coated",0.0027447661609141093
+19503004,"Ice cream, stick, chocolate coated with nuts",0.002763814047152737
+19503005,"Ice cream, stick, flavoured, chocolate & biscuit crumb coated",0.0027447661609141093
+19503006,"Ice cream, stick, vanilla flavour, fruit ice confection coated",0.0013773467111676656
+19503007,"Ice cream, stick, vanilla flavour, with caramel sauce, chocolate coated",0.0027447661609141093
+19503008,"Ice cream, cone, with confectionery, chocolate coated",0.002169388275629584
+19503009,"Ice cream, with fruit based ice confection",8.945684861159857e-4
+19503010,"Ice confection, chocolate bar flavours",0.002170070585693632
+19503011,"Mochi, ice cream filled, all flavours",2.939835345804596e-4
+19504001,"Ice cream, sandwich, vanilla flavour, with chocolate flavour biscuit, reduced fat",0.002258994728398162
+19505001,"Yoghurt, frozen, fruit flavoured",5.984189962685718e-4
+19506003,"Ice cream, fried",0.001759131549424147
+19506004,"Ice cream, soft serve, vanilla, with chocolate cream filled biscuit, fast food chain",0.0021917809071527153
+19506005,"Ice cream, cone, soft serve, fast food style",0.0022192881758001646
+19506006,"Sundae, ice cream with topping, fast food chain",0.0028728539893236884
+19506007,"Sundae, vanilla ice cream, with topping",0.002438629879501696
+19601008,"Custard pudding, creme caramel or brulee, vanilla, commercial",0.0036513824486604347
+19601009,"Custard pudding, crème caramel or brulee, flavoured, homemade",0.0036513824486604347
+19701001,"Dairy dessert, children's, chocolate, commercial",0.0024692015577591517
+19701002,"Dairy dessert, children's, non-chocolate flavours, commercial",0.001116353621252573
+19701003,"Dairy dessert, chocolate, commercial",0.0024692015577591517
+19701004,"Dairy dessert, non-chocolate flavours, commercial",0.0016628121936547555
+19701005,"Dairy dessert, chocolate, added vitamins B2, B3, B6, B12, C & D, Ca & Fe, commercial",0.0014358463683800144
+19701006,"Fromais frais (fromage frais), fruit flavoured",5.984189962685718e-4
+19701008,"Panna cotta, dairy, vanilla, homemade",0.0022532529339091734
+19701009,"Pudding, chia",2.892555175946609e-4
+19701010,"Pudding, rice, coconut cream, homemade",2.2007407883078915e-4
+19701011,"Pudding, rice, dairy, commercial",0.001129252130856958
+19701012,"Pudding, rice, dairy, homemade",8.592057152894722e-4
+19702001,"Cake, cheesecake, biscuit base, chocolate or coffee flavoured, commercial",0.0038598313613997302
+19702002,"Cake, cheesecake, biscuit base, fruit flavoured, commercial",0.0034224941795969327
+19702003,"Cake, cheesecake, biscuit base, fruit flavoured, homemade",0.0035174154634026473
+19702004,"Cake, cheesecake, biscuit base, plain, commercial",0.0038598313613997302
+19702005,"Cake, cheesecake, biscuit base, plain, homemade",0.0038598313613997302
+19702006,"Trifle, homemade",0.0015274690537176085
+19702007,"Tiramisu, coffee, homemade",0.0025607083576887862
+19802001,"Beverage, chocolate flavour, Milo ready to drink",9.552211629318897e-4
+19803001,"Bubble tea (boba tea), made with cow's milk & tapioca pearls, all flavours",6.036136950223449e-4
+19803002,"Eggnog (egg nog), made from cow's milk, egg & sugar",0.00212491691959268
+19803003,"Iced chocolate, made with cow's milk",0.0021301516691174236
+19803004,"Iced coffee, made with cow's milk",3.66174199679212e-4
+19803005,"Milkshake, made with regular fat cow's milk",0.0016364113198881459
+19803006,"Milkshake, made with reduced fat cow's milk",0.0014905928019379516
+19803007,"Thickshake, made with cow's milk, all flavours",0.001697375002053398
+19803008,"Thickshake, made with cow's milk, all flavours, fast food chain",0.0020091031280924506
+19804001,"Smoothie, made with cow's milk & added fruit",9.756789951799417e-4
+19804002,"Smoothie, made with cow's milk & added fruit & nuts or seeds",0.0011808338973937327
+20103001,"Oat beverage, unfortified",8.457032337370299e-5
+20103002,"Oat beverage, not further defined",8.457032337370298e-5
+20103003,"Quinoa beverage",5.127556139936435e-5
+20103006,"Cereal beverage, not further defined",6.182967596526212e-5
+20104001,"Oat beverage, added Ca",8.457032337370299e-5
+20105005,"Cashew beverage",2.0946056299832547e-4
+20105006,"Coconut beverage, unfortified",4.670419941001208e-5
+20105007,"Coconut beverage, not further defined",4.670419941001208e-5
+20105008,"Hazelnut beverage",9.132056660756442e-5
+20105009,"Macadamia beverage",8.57177746671754e-5
+20105010,"Nut beverage, not further defined",1.64275952983533e-4
+20106005,"Coconut beverage, added Ca",4.670419941001208e-5
+20107001,"Seed beverage",6.230489272020134e-5
+20107002,"Dairy milk alternative, unflavoured, not further defined",1.309420372848482e-4
+20202001,"Oat beverage, flavoured",1.4200966796358276e-4
+20203002,"Coconut beverage, flavoured",5.86985176636342e-4
+20203003,"Hazelnut beverage, flavoured",1.1889003065137714e-4
+20204001,"Babyccino, from dairy milk alternative",1.6854640093316272e-4
+20205001,"Iced chocolate, made with dairy milk alternative",9.103611549066773e-4
+20205002,"Iced coffee, made with dairy milk alternative",4.1703289710285374e-5
+20205003,"Milkshake, made with dairy milk alternative",4.902462498033375e-4
+20205004,"Smoothie, made with dairy milk alternative & added fruit",4.5525238566765787e-4
+20601004,"Tofu (soy bean curd), flavoured, as purchased",3.1773342459870315e-4
+20601008,"Tofu (soy bean curd), cooked",2.469268757674383e-4
+21101001,"Soup, bacon/ham & vegetable, homemade",9.546009618975682e-4
+21101002,"Soup, beef & vegetable, homemade",0.0030005981351153136
+21101003,"Soup, beef & vegetable, with pasta or grains, homemade",0.0027088852010791905
+21101004,"Soup, chicken & vegetable, homemade",6.302586946037174e-4
+21101005,"Soup, chicken & vegetable, with pasta or grains, homemade",6.014922075204004e-4
+21101006,"Soup, fish, homemade",0.0010775956524105128
+21101007,"Soup, lamb & vegetable, homemade",-6.30744845169342e-4
+21101008,"Soup, minestrone, homemade",4.236178671353078e-4
+21101009,"Soup, pea & ham, homemade",4.1957861293861077e-4
+21101010,"Soup, pork & vegetable, homemade",8.188716845463993e-4
+21102001,"Soup, cream of vegetable, homemade",6.970076940205805e-4
+21102002,"Soup, French onion, homemade",2.794939047725864e-4
+21102003,"Soup, lentil or legume, homemade",1.7556354222800203e-4
+21102004,"Soup, potato, homemade",3.633809511305103e-4
+21102005,"Soup, pumpkin, homemade",3.3176985000407796e-4
+21102006,"Soup, tomato, homemade",3.452039452131612e-4
+21102007,"Soup, vegetable, homemade",2.1714606234454032e-4
+21301001,"Soup, made from dry mix, all flavours",4.870885e-7
+21301002,"Soup, made from dry mix, all flavours, reduced sodium",4.870885e-7
+21301003,"Soup, made from dry mix, all flavours, with pasta/noodles",4.870885e-7
+21401001,"Soup, cream of chicken, condensed, canned",0.001042168478074337
+21401002,"Soup, cream of vegetable, condensed, canned",4.0664069955837715e-4
+21401003,"Soup, tomato, condensed, canned",9.608610173227701e-4
+21501001,"Soup, chicken, ready to eat, canned",5.000842099705057e-4
+21501002,"Soup, meat & vegetable, ready to eat, canned",0
+21501003,"Soup, pea & ham, ready to eat, canned",4.512721322227122e-4
+21502001,"Soup, asian style, ready to eat, commercial",2.686855964056912e-4
+21502002,"Soup, lentil or legume, ready to eat, canned",1.272173845504442e-4
+21502003,"Soup, pumpkin, ready to eat, canned",3.8352180367906297e-4
+21502004,"Soup, tomato, ready to eat, canned",9.608610173227701e-4
+21502005,"Soup, vegetable, ready to eat, canned",2.5009326917185067e-4
+21601001,"Soup, bacon/ham & vegetable, commercial",9.425150376661895e-4
+21601002,"Soup, beef & vegetable, commercial",0.002927279692265545
+21601003,"Soup, broth with meat & noodles",9.275757521578173e-4
+21601004,"Soup, chicken, commercial",7.391098125257441e-4
+21601005,"Soup, crab & corn",5.090427250803225e-4
+21601006,"Soup, fish, commercial",0.0010757951635152027
+21601007,"Soup, hot & sour (tom yum)",0.0011402167307685849
+21601008,"Soup, laksa, beef, chicken or pork, with noodles, made with coconut milk",0.0010809543819942568
+21601009,"Soup, laksa, prawn or seafood, with noodles, made with coconut milk",8.896094423545941e-4
+21601010,"Soup, lamb & vegetable, commercial",-5.953846057801026e-4
+21601011,"Soup, mussel",0.0012809519828438367
+21601012,"Soup, offal",9.918197783729673e-4
+21601013,"Soup, pea & ham, commercial",4.1915852563144304e-4
+21601014,"Soup, pork & vegetable, commercial",8.108478605032604e-4
+21601015,"Soup, seaweed, with meat",0.00407128348243819
+21601016,"Soup, wonton",5.013353315057212e-4
+21602001,"Soup, cream of vegetable, commercial",6.957421087169251e-4
+21602002,"Soup, French onion, commercial",2.789772987772785e-4
+21602003,"Soup, lentil or legume, commercial",1.7516889494471706e-4
+21602004,"Soup, minestrone, commercial",4.229722129239986e-4
+21602005,"Soup, miso",8.206983073193267e-5
+21602006,"Soup, potato, commercial",3.62972616067545e-4
+21602007,"Soup, pumpkin, commercial",3.30908543795344e-4
+21602008,"Soup, tomato, commercial",3.4438985346108204e-4
+21602009,"Soup, vegetable, commercial",2.2076401062249074e-4
+22101002,"Seed, chia, cooked, unsalted",5.221887996989277e-4
+22101009,"Seeds, mixed",0.001304859344346928
+22102002,"Lotus seed, paste",0.0013452341573282301
+22201001,"Nut, peanut, roasted, unsalted",0.0017758565247869827
+22201002,"Nut, peanut, roasted, salted",0.0011085919130818507
+22201003,"Nut, peanut, roasted, coated in honey",0.0010396693740606182
+22202001,"Peanut butter, added sugar & salt",0.0017149220018809312
+22202002,"Peanut butter, added sugar & salt, reduced fat",0.0017149220018809312
+22202003,"Peanut butter, added sugar, no added salt",0.0017384198802037844
+22202004,"Peanut butter, no added sugar or salt",0.0017758565247869829
+22202005,"Peanut butter, added salt & seeds",0.0017315612199418913
+22202006,"Peanut butter, added salt, protein increased",0.0017586979595391127
+22203003,"Coconut, toasted, salted",0.0025674978729975447
+22203009,"Coconut, milk, condensed, sweetened",0.0010316411360606292
+22203011,"Coconut chips or crisps, flavoured",0.0020013386207029956
+22204003,"Nut, almond, roasted, unsalted",0.0029352450233003867
+22204004,"Nut, almond, roasted, salted",0.0028880933405801435
+22204007,"Nut, cashew, roasted, unsalted",0.003446311761368223
+22204008,"Nut, cashew, roasted, salted",0.003411347394277964
+22204009,"Nut, cashew, roasted, coated in honey",0.0026881359003312188
+22204010,"Nut, cashew, roasted, savoury flavoured",0.0027316414938424976
+22204012,"Nut, chestnut, roasted, unsalted",0.0028843897486973123
+22204015,"Nut, macadamia, roasted, salted",0.0028533298830224693
+22204016,"Nut, macadamia, roasted, coated in honey",0.0023962326789786358
+22204020,"Nut, pistachio, roasted, salted",0.00265869028021491
+22204023,"Almond spread, no added sugar or salt",0.0029352450233003867
+22204024,"Almond spread, added sugar & salt",0.0035383782419207326
+22204025,"Almond spread, not further defined",0.002992734735408442
+22204026,"Cashew spread, no added sugar or salt",0.003446311761368223
+22204027,"Cashew spread, added sugar & salt",0.002802396825473825
+22204028,"Cashew spread, not further defined",0.003446311761368223
+22204029,"Chestnut puree, added sugar",0.0014140668287567684
+22204030,"Mixed nut spread, added salt",0.002647855274358118
+22204031,"Mixed nut & seed spread, added salt",0.0025758797406133377
+22205001,"Mixed nuts, almond, cashew & walnut, unsalted",0.003210434596647455
+22205002,"Mixed nuts, cashew & macadamia, salted",0.00332764476758964
+22205003,"Mixed nuts, with peanuts, unsalted",0.0024194100033900776
+22205004,"Mixed nuts, with peanuts, salted",0.0023958159033561767
+22205005,"Mixed nuts, without peanuts, unsalted",0.002907012875715891
+22205006,"Mixed nuts, without peanuts, salted",0.002875028782469
+22205007,"Mixed nuts, savoury flavoured",0.0022032900909800725
+22205008,"Mixed nuts & seeds, almond, linseed & sunflower seed (LSA), unsalted",0.0016266591094695362
+22205009,"Mixed nuts & seeds, with peanuts",0.00214077233862929
+22205010,"Mixed nuts & seeds, without peanut",0.0025064744928736497
+22205011,"Mixed nuts & seeds, savoury flavoured",0.0021213813560645297
+22205012,"Mixed nuts, seeds & chocolate",0.0028501204469666445
+22205013,"Mixed nuts & chocolate",0.003017303045823117
+23101001,"Gravy, made from dry powder & water",6.719432099105705e-5
+23101002,"Gravy, made from reduced salt dry powder & water",6.719432099105705e-5
+23101003,"Gravy, made from pan drippings",6.719432099105705e-5
+23101004,"Gravy, purchased prepared",6.719432099105705e-5
+23102002,"Sauce, apricot",3.418902805883181e-4
+23102008,"Sauce, garlic, commercial",0.0011632801047511377
+23102010,"Sauce, honey soy, commercial",4.305244361594051e-4
+23102011,"Sauce, horseradish, commercial",4.622723401855396e-4
+23102012,"Sauce, HP (brown), commercial",4.793410811767428e-4
+23102013,"Sauce, lemon chicken, commercial",3.185679875290217e-4
+23102014,"Sauce, mint",3.3082611509241264e-4
+23102016,"Sauce, basil pesto, commercial",0.0026445593173590443
+23102017,"Sauce, pasta, cheese or cream based, commercial",0.0030253537828877353
+23102018,"Sauce, pepper, commercial",0.0011577971328976637
+23102020,"Sauce, satay, commercial",9.481918033005227e-4
+23102021,"Sauce, simmer, curry style, commercial",6.374683067661487e-4
+23102024,"Sauce, sweet & sour, commercial",3.2074289095253647e-4
+23102025,"Sauce, sweet chilli (chili), commercial",5.64684913078757e-4
+23102027,"Sauce, teriyaki, commercial",4.415648086366887e-4
+23103001,"Sauce, cheese, homemade",0.0024006228495520687
+23103002,"Sauce, cream based, homemade",0.003652626296011067
+23103003,"Sauce, hollandaise or bearnaise, homemade",0.005463995166030038
+23103004,"Sauce, basil pesto, homemade",0.0026445593173590443
+23103005,"Sauce, pasta, carbonara, homemade",0.0039596304675365455
+23103006,"Sauce, satay, homemade",9.481918033005227e-4
+23103007,"Sauce, white, savoury, homemade",0.0019813249178113864
+23103008,"Sauce, white, savoury, vegan",5.055294586275025e-4
+23103009,"Sauce, wine reduction, homemade",0.0011403183563837638
+23104001,"Sauce, mexican, tomato based, salsa, commercial",4.502678930163739e-4
+23104002,"Sauce, pasta, cream & tomato based, commercial",0.00107659225873436
+23104003,"Sauce, pasta, tomato based, commercial",6.807157628407629e-4
+23104004,"Sauce, pasta, tomato based, with vegetables, commercial",6.287444350191662e-4
+23104005,"Sauce, pasta, tomato based, reduced salt, commercial",6.807157628407629e-4
+23105001,"Sauce, pasta, tomato based, homemade",6.807157628407629e-4
+23105002,"Sauce, tomato, homemade",5.628888449899091e-4
+23106001,"Horseradish, prepared",1.0363407622187104e-4
+23106002,"Paste, curry style",8.482665783008132e-4
+23106003,"Paste, wasabi, commercial",4.522952945799467e-4
+23201001,"Chutney or relish, commercial",5.690798363515788e-4
+23201002,"Chutney or relish, homemade",5.690798363515788e-4
+23202005,"Kim chi (kimchi)",0
+23202006,"Mixed vegetables, pickled, drained",5.509789842903589e-4
+23202007,"Mushroom, pickled",2.3510232632192404e-4
+23202012,"Pickles, mustard, sweet",3.403366595216675e-4
+23301001,"Dijonaise",0.0011713170723604126
+23301002,"Dressing, creamy, regular fat, commercial",0.0010315859264533646
+23301005,"Sauce, cocktail or seafood",0.0010315859264533646
+23301006,"Sauce, tartare (tartar)",8.898402272647469e-4
+23302001,"Dressing, creamy, fat free, commercial",0.0010315859264533646
+23303001,"Dressing, Asian style, with lime juice, chilli & fish sauce",0.00040615213319014713
+23303002,"Dressing, honey mustard, homemade",0.0019096862166875998
+23303003,"Dressing, viniagrette, regular fat, commercial",5.450255503200222e-4
+23303004,"Dressing, sesame based, commercial",5.705698192624637e-4
+23303005,"Dressing, sesame soy, homemade",6.970760627065834e-4
+23303006,"Dressing, vinaigrette, homemade",0.0021378923945161304
+23304001,"Dressing, vinaigrette, fat free, commercial",1.2843687214450131e-4
+23401001,"Stuffing, bread based, commercial",2.77885260128562e-4
+23501001,"Dip, crab, commercial",0.004361883075385233
+23501002,"Dip, cream cheese based, flavoured, commercial",0.004046149791149688
+23501003,"Dip, cucumber & yoghurt, commercial",0.00123707103079474
+23501004,"Dip, salmon, commercial",0.003510577999960946
+23501005,"Dip, sour cream based, commercial",0.003798254877378084
+23502001,"Dip, avocado or guacamole, commercial",0.0035780985363424163
+23502002,"Dip, avocado or guacamole, homemade",5.873027466857881e-4
+23502003,"Dip, beetroot, commercial",0.0017987046063139796
+23502004,"Dip, chilli & nut, commercial",0.0017139066282673941
+23502005,"Dip, eggplant, commercial",8.582352450153902e-4
+23502006,"Dip, olive, commercial",9.970411081621318e-4
+23502007,"Dip, pumpkin/sweet potato or carrot",9.727458549059403e-4
+23502008,"Dip, vegetable",0.001584962393645704
+23503001,"Dip, hummus (hommus), commercial",5.120846028564903e-4
+23503002,"Dip, hummus (hommus), homemade",5.120846028564903e-4
+23504001,"Dip, taramosalata, commercial",0.0017370919929432752
+24101003,"Potato, pale skin, peeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",2.033225424397947e-4
+24101004,"Potato, pale skin, peeled, boiled, microwaved or steamed, drained",2.033225424397947e-4
+24101007,"Potato, red skin, peeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",2.033225424397947e-4
+24101008,"Potato, red skin, peeled, boiled, microwaved or steamed, drained",2.033225424397947e-4
+24101010,"Potato, unpeeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",2.033225424397947e-4
+24101011,"Potato, unpeeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",3.3806718919537166e-4
+24101012,"Potato, unpeeled, boiled, microwaved or steamed, drained",2.033225424397947e-4
+24101014,"Potato, peeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",2.033225424397947e-4
+24101015,"Potato, peeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",3.3806718919537166e-4
+24101016,"Potato, peeled, boiled, microwaved or steamed, drained",2.033225424397947e-4
+24101017,"Potato, skin, baked",2.033225424397947e-4
+24102001,"Potato, dehydrated",2.033225424397947e-4
+24102002,"Potato, purchased frozen, baked",1.9293703259684144e-4
+24102003,"Potato, chips, takeaway outlet, deep fried, monounsaturated oil, unsalted",0.002102162845033536
+24102004,"Potato, chips, takeaway outlet, deep fried, monounsaturated oil, salted",0.00197452766721894
+24102005,"Potato, chips, takeaway outlet, deep fried, blended oil, salted",0.0015220576711463176
+24102006,"Potato, chips, takeaway outlet, deep fried, blended oil, unsalted",0.0016195281825560721
+24102007,"Potato, chips, purchased frozen, baked or roasted, no added fat",0
+24102008,"Potato, chips, purchased frozen, deep fried or fried, fat not further defined",0.0010447302036952779
+24102009,"Potato, chips, purchased frozen, reduced fat, cooked",0
+24102010,"Potato, chips, homemade, deep fried or fried, added fat",3.140079531903655e-4
+24102012,"Potato, gem, nugget or royal, purchased frozen, baked",2.5233442184713036e-4
+24102013,"Potato, gem, nugget or royal, purchased frozen, deep fried or fried",2.9335023466839865e-4
+24102015,"Potato, hash brown, purchased frozen, cooked",2.8588417964634e-4
+24102016,"Potato, hash brown, takeaway outlet, deep fried",3.125570597045347e-4
+24102018,"Potato, wedges, purchased frozen, baked or roasted",2.5659849768935975e-4
+24102019,"Potato, wedges, purchased frozen, deep fried or fried",2.7022779453802684e-4
+24102020,"Potato, wedges, takeaway outlet, deep fried, salted",2.658374778374133e-4
+24102021,"Potato, scallop, deep fried, salted",0.0012729663642102784
+24102023,"Sweet potato, chips, purchased frozen, baked or roasted",2.6194331485195386e-4
+24102024,"Sweet potato, chips, takeaway outlet, deep fried",3.3487483241385034e-4
+24103002,"Potato, mashed, made from dried powder & cow's milk or water",2.785004547314946e-4
+24103003,"Potato, mashed, with cow's milk & butter or dairy blend",7.185257715002576e-4
+24103004,"Potato, mashed, with gravy, fast food chain",1.610888306612818e-5
+24103005,"Potato, filled with cheese &/or sour cream",0.0015556013992983966
+24103006,"Potato, filled with bacon, cheese &/or sour cream",0.0018990305140178232
+24103007,"Potato, filled with meat, cheese &/or sour cream",0.0022605528326910367
+24103008,"Potato, filled with legumes &/or vegetables",2.4278167706641662e-4
+24103009,"Potato bake, made with cheese &/or cream",0.0017626103255202429
+24103010,"Potato bake, made with bacon, cheese &/or cream",0.0019923605710789327
+24103011,"Potato bake, made with mixed vegetables & cream &/or cheese",0.001562544994857988
+24201002,"Bok choy or pak choy, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",7.150225142111398e-4
+24201003,"Bok choy or pak choy, boiled, microwaved or steamed, drained",6.000838926174496e-4
+24201005,"Brussels sprout, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",7.150225142111398e-4
+24201006,"Brussels sprout, boiled, microwaved or steamed, drained",6.000838926174496e-4
+24201008,"Cabbage, Chinese (wombok), cooked",6.000838926174496e-4
+24201010,"Cabbage, Chinese flowering/choy sum, cooked",7.150225142111398e-4
+24201012,"Cabbage, mustard, cooked",6.000838926174496e-4
+24201014,"Cabbage, red, cooked",6.000838926174496e-4
+24201016,"Cabbage, white, cooked",6.000838926174496e-4
+24201018,"Cabbage, cooked",6.000838926174496e-4
+24201020,"Kale, cooked",6.000838926174496e-4
+24201022,"Kohlrabi, cooked",6.000838926174496e-4
+24202002,"Broccoli, fresh, boiled, microwaved or steamed, drained",8.001118568232661e-4
+24202003,"Broccoli, purchased frozen, boiled, microwaved or steamed, drained",8.001118568232661e-4
+24202004,"Broccoli, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",9.050652344148186e-4
+24202006,"Broccoli, chinese (gai lan), cooked",8.001118568232661e-4
+24202007,"Broccoli & cauliflower rice, raw",8.001118568232661e-4
+24202008,"Broccoli & cauliflower rice, cooked",8.001118568232661e-4
+24202010,"Broccolini, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",9.050652344148186e-4
+24202011,"Broccolini, boiled, microwaved or steamed, drained",8.001118568232661e-4
+24202013,"Cauliflower, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",8.001118568232661e-4
+24202014,"Cauliflower, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",9.050652344148186e-4
+24202015,"Cauliflower, boiled, microwaved or steamed, drained",8.001118568232661e-4
+24202017,"Cauliflower, purple, cooked",8.001118568232661e-4
+24202019,"Cauliflower rice, cooked",8.001118568232661e-4
+24301002,"Carrot, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",2.4938551381504403e-4
+24301003,"Carrot, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",3.8183073203585836e-4
+24301004,"Carrot, boiled, microwaved or steamed, drained",2.4938551381504403e-4
+24301006,"Carrot, baby, canned in brine, drained, cooked",0
+24301008,"Carrot, purple, cooked",2.4938551381504403e-4
+24301010,"Carrot, yellow, cooked",2.4938551381504403e-4
+24302002,"Beetroot, purple, peeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",4.6218306907059285e-4
+24302003,"Beetroot, purple, peeled, boiled, microwaved or steamed, drained",3.3395973154362417e-4
+24302004,"Beetroot, purple, cooked, pre-packaged",3.3395973154362417e-4
+24302009,"Cassava, peeled, cooked",4.372460161771855e-4
+24302011,"Celeriac, peeled, cooked",4.372460161771855e-4
+24302013,"Chicory, cooked",4.372460161771855e-4
+24302015,"Ginger, peeled, cooked",8.988490646865629e-4
+24302017,"Parsnip, peeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",4.372460161771855e-4
+24302018,"Parsnip, peeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",5.603133808468833e-4
+24302019,"Parsnip, peeled, boiled, microwaved or steamed, drained",4.372460161771855e-4
+24302022,"Swede, peeled, cooked",3.128527260387602e-4
+24302025,"Sweet potato, orange flesh, peeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",2.033225424397947e-4
+24302026,"Sweet potato, orange flesh, peeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",3.3806718919537166e-4
+24302027,"Sweet potato, orange flesh, peeled, boiled, microwaved or steamed, drained",2.033225424397947e-4
+24302028,"Sweet potato, orange flesh, mashed, added fat",3.9134464779044375e-4
+24302030,"Sweet potato, white flesh, peeled, cooked",3.3806718919537166e-4
+24302033,"Taro, peeled, cooked",4.372460161771855e-4
+24302035,"Turnip, white, peeled, cooked",4.372460161771855e-4
+24401007,"Lettuce, cooked",5.074995206136146e-4
+24401008,"Mixed leafy greens, packaged, spinach & kale",6.403057319064031e-4
+24401009,"Mixed leafy greens, packaged, spinach & rocket",7.006384908398331e-4
+24401010,"Mixed leafy greens, packaged, all types",6.161479144532835e-4
+24401013,"Rocket, cooked",7.006384908398331e-4
+24401015,"Silverbeet, cooked",7.006384908398331e-4
+24401019,"Spinach, fresh, boiled, microwaved or steamed, drained",7.006384908398331e-4
+24401020,"Spinach, purchased frozen, boiled, microwaved or steamed, drained",7.006384908398331e-4
+24401022,"Spinach, water, cooked",7.006384908398331e-4
+24401025,"Watercress, cooked",6.040690057267238e-4
+24402002,"Artichoke, globe, cooked",6.13008776458441e-4
+24402007,"Asparagus, green, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",0.001057099410577762
+24402008,"Asparagus, green, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",9.601342281879195e-4
+24402009,"Asparagus, green, boiled, microwaved or steamed, drained",9.601342281879195e-4
+24402014,"Celery, cooked",3.9750498476314675e-4
+24403014,"Herbs, fresh, paste",6.261238276918736e-4
+24501002,"Pea, green, cooked, no added fat",5.700796979865772e-4
+24501003,"Pea, green, cooked, added fat",6.86516106180588e-4
+24501004,"Pea, green, canned, drained, cooked",0
+24501006,"Snow pea, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",4.560637583892617e-4
+24501007,"Snow pea, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",5.781917556644908e-4
+24501008,"Snow pea, boiled, microwaved or steamed, drained",4.560637583892617e-4
+24501010,"Sugar snap pea, cooked",4.560637583892617e-4
+24502002,"Bean, broad, cooked",3.720520134228188e-4
+24502005,"Bean, green, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",4.983738131789456e-4
+24502006,"Bean, green, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",3.720520134228188e-4
+24502007,"Bean, green, boiled, microwaved or steamed, drained",3.720520134228188e-4
+24502010,"Bean, red, fresh, boiled, microwaved or steamed, drained",3.720520134228188e-4
+24503003,"Sprout, bean, cooked",4.660651565995526e-4
+24601007,"Tomato, cooked, added fat",6.148181708310181e-4
+24701002,"Pumpkin, peeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",3.000419463087248e-4
+24701003,"Pumpkin, peeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",4.299584339056212e-4
+24701004,"Pumpkin, peeled, boiled, microwaved or steamed, drained",3.000419463087248e-4
+24701006,"Pumpkin, unpeeled, cooked, added fat",4.299584339056212e-4
+24702002,"Squash, button or scallopini, cooked",2.122401978099611e-4
+24702004,"Zucchini, green skin, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",2.168045031392076e-4
+24702005,"Zucchini, green skin, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",3.5087614065957407e-4
+24702006,"Zucchini, green skin, boiled, microwaved or steamed, drained",2.168045031392076e-4
+24702008,"Zucchini, golden, cooked",2.168045031392076e-4
+24703002,"Mushroom, common, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",2.592362416107383e-4
+24703003,"Mushroom, common, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",3.911897189840707e-4
+24703004,"Mushroom, common, boiled, microwaved or steamed, drained",2.592362416107383e-4
+24703006,"Mushroom, dried",2.592362416107383e-4
+24703007,"Mushroom, prepared from dried",2.592362416107383e-4
+24703009,"Mushroom, oriental, cooked",2.592362416107383e-4
+24704002,"Corn, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",8.678136293236964e-4
+24704003,"Corn, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",9.693873858683716e-4
+24704004,"Corn, boiled, microwaved or steamed, drained",8.678136293236964e-4
+24705002,"Avocado, cooked",6.042365771812082e-4
+24705007,"Capsicum, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",7.921107382550336e-4
+24705008,"Capsicum, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",8.974635256066716e-4
+24705009,"Capsicum, boiled, microwaved or steamed, drained",7.921107382550336e-4
+24705014,"Chilli (chili), cooked",7.921107382550334e-4
+24705016,"Choko, peeled, cooked",5.413360029059712e-4
+24705021,"Cucumber, cooked",2.2766069328167165e-4
+24705023,"Eggplant, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",5.41336002905971e-4
+24705024,"Eggplant, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",6.592072745204161e-4
+24705025,"Eggplant, boiled, microwaved or steamed, drained",5.41336002905971e-4
+24705027,"Melon, bitter, cooked",5.413360029059712e-4
+24705030,"Okra, cooked",6.592072745204163e-4
+24801002,"Fennel, cooked",8.229721955896452e-4
+24802002,"Garlic, peeled, cooked",6.593692892374868e-4
+24802004,"Leek, cooked",4.3169890636370983e-4
+24802009,"Onion, mature, peeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",2.0402852348993289e-4
+24802010,"Onion, mature, peeled, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",3.3873792820785523e-4
+24802011,"Onion, mature, peeled, boiled, microwaved or steamed, drained",2.0402852348993289e-4
+24802013,"Onion, spring, cooked",2.0402852348993289e-4
+24802015,"Shallot, peeled, cooked",2.0402852348993289e-4
+24803001,"Mixed vegetables, Asian greens, raw",6.000838926174496e-4
+24803002,"Mixed vegetables, Asian greens, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",6.000838926174495e-4
+24803003,"Mixed vegetables, Asian greens, baked, roasted, fried, stir-fried, grilled or BBQ'd, added fat",7.150225142111398e-4
+24803004,"Mixed vegetables, Asian greens, boiled, microwaved or steamed, drained",6.000838926174495e-4
+24803005,"Mixed vegetables, raw",3.317470197689159e-4
+24803006,"Mixed vegetables, carrot, pumpkin or sweet potato, cooked, no added fat",4.5535690742564533e-4
+24803007,"Mixed vegetables, carrot, pumpkin or sweet potato, cooked, added fat",5.77520190163949e-4
+24803008,"Mixed vegetables, carrot, corn & peas/beans, cooked",4.71644657900824e-4
+24803009,"Mixed vegetables, peas & corn, cooked",7.189466636551367e-4
+24803010,"Mixed vegetables, with grains, purchased frozen, cooked",1.1390913150659578e-4
+24803011,"Mixed vegetables, canned",9.31329572209007e-4
+24803012,"Mixed vegetables, for use in casserole & curry recipes",4.1477225169927556e-4
+24803013,"Mixed vegetables, for use in all other curry recipes",4.147819597055664e-4
+24803014,"Mixed vegetables, for use in homemade soup recipes",3.598715916988684e-4
+24803015,"Mixed vegetables, for use in oil based pasta dishes",4.186113981895382e-4
+24803016,"Mixed vegetables, for use in pasta dishes",5.454375362566108e-4
+24803017,"Mixed vegetables, for use in quiche recipes",4.508149110300435e-4
+24803018,"Mixed vegetables, for use in stir fry recipes",5.452965348693308e-4
+24901001,"Casserole, homemade, vegetable, gravy sauce",3.731719612458511e-4
+24901002,"Casserole, homemade, vegetable, tomato based sauce",5.266102118570941e-4
+24901003,"Curry, homemade, vegetable, curry powder",5.277141896616395e-4
+24901004,"Curry, homemade, vegetable, coconut based sauce",5.913815924778332e-4
+24901005,"Curry, homemade, vegetable, dairy based sauce",0.0013751796108371404
+24901006,"Curry, homemade, vegetable, tomato based sauce",5.369476191551476e-4
+24901007,"Stir-fry, homemade, vegetable",5.616164883156349e-4
+24901008,"Stir-fry, homemade, vegetable with noodles",5.177372995924264e-4
+24901009,"Stir-fry, homemade, vegetable with rice",-2.848718316569319e-5
+24901010,"Stir-fry, homemade, vegetables & legumes",5.108750514046797e-4
+24902001,"Casserole, commercial, vegetable, gravy sauce",3.725165654611132e-4
+24902002,"Casserole, commercial, vegetable, tomato based sauce",5.2566879406799e-4
+24902003,"Curry, commercial, vegetable, coconut based sauce",5.891841947931961e-4
+24902004,"Curry, commercial, vegetable, dairy based sauce",8.137479335811039e-4
+24902005,"Curry, commercial, vegetable, tomato based sauce",5.350965201860442e-4
+24902006,"Curry, potato & pea (aloo muttar)",0.0010628971154016094
+24902007,"Curry, spinach (palak paneer)",8.137479335811039e-4
+24902008,"Stir-fry, commercial, vegetable",6.134883239938775e-4
+24902009,"Stir-fry, commercial, vegetable, with noodles",5.488584617012723e-4
+24902010,"Stir-fry, commercial, vegetables & legumes",5.084787741984521e-4
+24902011,"Mixed vegetables, with sauce, purchased frozen, cooked",0.0018724499608541501
+24902012,"Ready meal, vegetables with rice/pasta/noodles",3.214099534448858e-4
+24903001,"Cabbage roll, all fillings",0.0018190701697438556
+24903002,"Capsicum, stuffed",0.0014836756535379272
+24903003,"Mushroom, stuffed",0.0016921738153008908
+24903004,"Pepper, stuffed, marinated",0.002795126790031437
+24903005,"Tomato, stuffed",0.0012391252680424756
+24903006,"Vine leaf, stuffed",3.1283356298267046e-5
+24903007,"Vegetables, stuffed",0.0013398649290126555
+24904001,"Fritter, corn, fried or deep-fried",0.0016552043869861055
+24904002,"Fritter, vegetable, fried or deep fried",8.766004292794451e-4
+24904003,"Fritter, zucchini, fried or deep-fried",0.0013458837144363278
+24904004,"Onion ring, breadcrumb coating, fried or deep-fried",6.184090052855557e-4
+24904005,"Mixed vegetables, coated, deep-fried, Indian restaurant (Pakora)",5.753659948459405e-4
+24904006,"Zucchini slice, with bacon",0.0017345054684414155
+24904007,"Zucchini slice, without bacon",0.0013859060318881606
+24905001,"Salad, Asian style, made with cabbage, carrot, onion, fresh herbs, peanuts & poached chicken, no added dressing",0.001462401856182544
+24905002,"Salad, beetroot, no added dressing",0.0020358783417589277
+24905003,"Salad, broccoli, no added dressing",7.121525822652579e-4
+24905004,"Salad, caprese, made with tomato, basil & mozzarella cheese, no added dressing",0.002928694338533456
+24905005,"Salad, carrot, no added dressing",3.835971202928621e-4
+24905006,"Salad, coleslaw, commercial, added dressing",6.334592026432219e-4
+24905007,"Salad, coleslaw, homemade, added dressing",5.953721053402682e-4
+24905008,"Salad, coleslaw, no added dressing",5.250650717851615e-4
+24905009,"Salad, cucumber, no added dressing",3.1743176995863295e-4
+24905010,"Salad, fennel, no added dressing",6.535075592356885e-4
+24905011,"Salad, garden, no added dressing",4.686060160656743e-4
+24905012,"Salad, garden, added cheese, no added dressing",0.0016299647452882582
+24905013,"Salad, garden, added cheese & fruit, no added dressing",0.0013283124581700495
+24905014,"Salad, garden, added cheese & nuts &/or seeds, no added dressing",0.0020375486273084445
+24905015,"Salad, garden, added fruit, no added dressing",4.4939577689591376e-4
+24905016,"Salad, garden, added grains, no added dressing",4.0223388308640245e-4
+24905017,"Salad, garden, added nuts &/or seeds, no added dressing",6.723928637464718e-4
+24905018,"Salad, garden, added tofu, no added dressing",3.8646547538287267e-4
+24905019,"Salad, greek, no added dressing",0.0010939584622847297
+24905020,"Salad, green bean, no added dressing",3.7383742192226293e-4
+24905021,"Salad, potato, commercial, added dressing",8.231955741032228e-4
+24905022,"Salad, potato, homemade, added dressing",7.349339649179748e-4
+24905023,"Salad, roast vegetable, no added dressing",4.991525104600265e-4
+24905024,"Salad, tabbouleh (tabouli), commercial, added dressing",6.102884694660204e-4
+24905025,"Salad, tabbouleh, homemade, added dresssing",7.531188837981438e-4
+24905026,"Salad, waldorf, added dressing",7.942042546098139e-4
+24906001,"Poke bowl, with fish, vegetables & grains",6.056232083298651e-4
+24906002,"Salad, caesar, made with lettuce, bacon, parmesan, croutons & egg, no added dressing",0.0018874527592782821
+24906003,"Salad, chicken caesar, made with lettuce, bacon, parmesan, croutons, egg & chicken, no added dressing",0.0021081562779093357
+24906004,"Salad, garden, added bacon, no added dressing",0.001290440334618409
+24906005,"Salad, garden, added bacon & cheese, no added dressing",0.0023669317753204936
+24906006,"Salad, garden, added meat, no added dressing",0.0033770715055087453
+24906007,"Salad, garden, added cheese & meat, no added dressing",0.0031574446258730653
+24906008,"Salad, garden, added cheese & egg, no added dressing",0.001838925937054242
+24906009,"Salad, garden, added chicken, no added dressing",0.0013451296394341927
+24906010,"Salad, garden, added chicken & cheese, no added dressing",0.0018874571541783172
+24906011,"Salad, garden, added egg, no added dressing",6.77561985308361e-4
+24906012,"Salad, garden, added salmon or tuna, no added dressing",0.0016738504770909212
+24906013,"Salad, garden, added seafood, no added dressing",0.003137545318533957
+24906014,"Salad, thai beef, made with lettuce, onion, cucumber, herbs and chilli, no added dressing",0.008387331368214318
+25102011,"Bean, refried, canned",1.455497814192324e-4
+25201003,"Baked beans, canned in tomato sauce",0
+25201004,"Baked beans, canned in tomato sauce, reduced salt",0
+25201005,"Baked beans, canned in tomato sauce, no added sugar",0
+25201006,"Baked beans, canned in tomato sauce, with sausages",0.0035489094874849854
+25201007,"Bean, paste, sweet",3.3539808993926365e-4
+25202001,"Casserole, homemade, with tofu",4.787702883134116e-4
+25202002,"Casserole, homemade, vegetable & legumes",5.6788116198208e-4
+25202003,"Curry, homemade, with tofu",3.86008116945616e-4
+25202004,"Curry, homemade, chickpea/legumes",4.710174648311383e-4
+25202005,"Curry, homemade, lentils (dhal)",3.3875607400284363e-4
+25202006,"Stir-fry, homemade, with tofu",4.50082126230031e-4
+25202007,"Stir-fry, homemade, with tofu & noodles",4.508177606639398e-4
+25202008,"Legumes/lentils with rice/noodles, homemade",1.8658130407789693e-4
+25202009,"Rissole or patty, vegetable or lentil, homemade, cooked",3.93912542985572e-4
+25202010,"Salad, chickpea, with vegetables, no added dressing",4.262625623195238e-4
+25202011,"Salad, legume/bean, with vegetables, added dressing",3.496981629130175e-4
+25203001,"Casserole, commercial, with tofu",4.780469980820453e-4
+25203002,"Casserole, commercial, vegetable & legumes",5.664793871176532e-4
+25203003,"Curry, commercial, with tofu",4.21385630500584e-4
+25203004,"Curry, commercial, chickpea/legumes",4.691145163329945e-4
+25203005,"Curry, commercial, lentils (dhal)",3.3751341984447234e-4
+25203006,"Stir-fry, commercial, with tofu",4.5083439358195734e-4
+25203007,"Stir-fry, commercial, with tofu & noodles",4.5126922754407263e-4
+25203008,"Falafel, chickpea patty, deep fried",0
+25203009,"Legumes/lentils with rice/noodles, commercial",1.8599710476803274e-4
+25203010,"Rissole or patty, vegetable or lentil, commercial, cooked",0
+25203011,"Ready meal, legumes/lentils with rice/noodles",6.131538291039953e-4
+25203012,"Ready meal, plant based meat with rice/noodles",2.724253063555656e-4
+25203013,"Ready meal, tofu with rice/noodles",-1.2665836992249837e-4
+26202005,"Popcorn, sweet, flavoured, salted",0.0012777167854351886
+26202006,"Popcorn, added dried fruit & nuts",0.0013866635160209894
+26401001,"Fish skin, dried",0.002613828951756436
+26401009,"Snack mix, Bhuja",9.625964325459262e-4
+26401010,"Snack pack, savoury, wheat biscuit with cheese",0.004526231611940165
+26401011,"Snack pack, savoury, wheat biscuit with processed cheese spread",0.0037573756727375457
+26401012,"Savoury snack, legume, roasted",0.0010837567949852445
+26401013,"Savoury snack, with hemp seeds",0.002655539649388167
+27101002,"Sugar, cinnamon",7.212127659574469e-4
+27101013,"Icing mix, flavoured",7.350727575280632e-4
+27103001,"Sauce, sweet, caramel, homemade",0.003594529234120082
+27103002,"Topping, chocolate",0.004626196483103769
+27103003,"Topping, chocolate, hard",0.003050556481542547
+27103004,"Topping, non-chocolate flavours",0.002427364612946497
+27103005,"Topping, all flavours, intense sweetened",0.003146034470593158
+27201006,"Marmalade, ginger",7.57384710072617e-4
+27201007,"Paste, fruit",5.773441494750072e-4
+27201008,"Paste, quince",5.363146738327766e-4
+27202001,"Jam, all flavours, reduced sugar",4.268777917748189e-4
+27202002,"Jam, all flavours, no added sugar (100% fruit)",6.500263353466664e-4
+27202003,"Jam, all flavours, intense sweetened",4.268777917748189e-4
+27202004,"Marmalade, all flavours, reduced sugar",3.192152488020765e-4
+27202005,"Marmalade, all flavours, no added sugar (100% fruit)",5.055529959171701e-4
+27203001,"Lemon butter, homemade",0.0018363315391045974
+27203002,"Sauce, apple, commercial",3.355876253523511e-4
+27203003,"Sauce, sweet, mixed berry coulis",6.948546283919557e-4
+27204001,"Sauce, sweet, chocolate, homemade",0.004626196483103769
+27301002,"Jelly, sugar sweetened, all flavours, prepared",4.870885e-7
+27301003,"Jelly, sugar sweetened, all flavours, prepared, added fruit",2.1959127650152623e-4
+27301004,"Meringue, commercial",9.984733496700281e-4
+27301005,"Meringue, homemade",9.984733496700281e-4
+27301006,"Pavlova, commercial",8.339730934107515e-4
+27301007,"Pavlova, homemade",9.883072963194775e-4
+27301008,"Pavlova, topped with whipped cream",0.002248993368951274
+27301009,"Pavlova, topped with whipped cream & fresh fruit",0.0015449251815406412
+27302002,"Jelly, reduced sugar, all flavours, prepared",4.870885e-7
+27302004,"Jelly, intense sweetened, all flavours, prepared",4.870885e-7
+27302005,"Jelly, intense sweetened, all flavours, prepared, added fruit",1.976641159904874e-4
+27303001,"Gelato or sorbet, water-based, fruit flavoured",3.3443048525054996e-4
+27303002,"Ice confection, stick, water-based, all flavours",0
+27303003,"Ice confection, stick or tub, fruit flavoured",3.3443048525054996e-4
+27304001,"Icing, buttercream",0.003439309683321498
+27304002,"Icing, chocolate ganache, commercial",0.004257504108010436
+27304003,"Icing, chocolate ganache, homemade",0.004262480361612433
+27304004,"Icing, cream cheese, homemade",0.003102951408175013
+27304005,"Icing, cream style, commercial",0.0024507782301265955
+27304006,"Icing, sugar based, chocolate, cocoa powder, commercial",0.0013684996963210078
+27304007,"Icing, sugar based, chocolate, cocoa powder, homemade",0.0014030442169359026
+27304008,"Icing, sugar based, non-chocolate flavours, commercial",0.00182739999735938
+27304009,"Icing, sugar based, non-chocolate flavours, homemade",0.001385794306881847
+27304010,"Icing, biscuit filling, cream style, commercial",0.004090440813229218
+28101008,"Chocolate, dairy free",0.0038149432786074283
+28101009,"Confectionery, truffle",0.004248817359323413
+28102003,"Bar, nougat & nut centre, chocolate-coated",0.003334789867049375
+28102004,"Bar, nougat, caramel & peanut centre, milk chocolate-coated",0.0029914584030314123
+28102005,"Bar, wafer & fudge or hazelnut, milk chocolate-coated",0.0037440849591811147
+28102006,"Bar, wafer or biscuit, caramel & peanut, milk chocolate-coated",0.002536451159423078
+28102007,"Chocolate, dark, with dried fruit & nuts",0.003717930976592057
+28102008,"Chocolate, dark, with nuts",0.0036847362004194906
+28102009,"Chocolate, milk, with dried fruit & nuts",0.0035632293211998235
+28102010,"Chocolate, milk, with hazelnut paste",0.003340950343097117
+28102011,"Chocolate, milk, with nuts",0.0034308126423346786
+28102012,"Confectionery, chocolate & peanut centre, sugar-coated",0.003443719670841824
+28102013,"Confectionery, hazelnut & wafer, milk chocolate-coated",0.0026925737538032054
+28102014,"Confectionery, peanut brittle",0.0010690951967793523
+28102015,"Confectionery, rocky road",0.002799695259925082
+28102016,"Confectionery, nut, chocolate-coated",0.003613528792249388
+28102017,"Confectionery, dried fruit & nut, chocolate-coated",0.0029829875364966525
+28103004,"Bar, turkish delight centre, milk chocolate-coated",0.0018177384447742658
+28103006,"Bar, wafer or biscuit & caramel, milk chocolate-coated",0.0033180973663919527
+28103007,"Confectionery, berry, chocolate-coated",0.0031125949745343037
+28103008,"Chickpea, dried, chocolate coated",0.003914142609472676
+28103011,"Chocolate, dark, with dried fruit",0.0034377704579546427
+28103012,"Chocolate, dark, with additions (lollies/biscuits/nuts)",0.0036712052257533894
+28103013,"Chocolate, liqueur-filled",0.0036893572214256793
+28103015,"Chocolate, milk, with additions (lollies/biscuits/nuts)",0.0037213552533759656
+28103016,"Chocolate, white, with additions (lollies/biscuits/nuts)",0.0037285318226511497
+28103017,"Chocolates, assorted",0.0035078075304609165
+28103018,"Confectionery, coffee bean, chocolate-coated",0.00651847919307554
+28103021,"Confectionery, marshmallow, chocolate & coconut-coated (snowball)",0.0021678985416707353
+28103022,"Confectionery, ginger, chocolate-coated",0.0021559447952906392
+28103023,"Confectionery, licorice, chocolate-coated",0.001726451599054834
+28103024,"Confectionery, sultana, chocolate-coated",0.0032993899969546822
+28201002,"Confectionery, white Christmas, homemade",0.0037392126745315014
+28201004,"Bar, apricot, snack or confectionery style",0.0012874685926876597
+28201005,"Fruit, crystallised",6.655019234613738e-4
+28202001,"Bar, muesli or snack, with caramel & sesame seeds",8.036830025227283e-4
+28202002,"Confectionery, coconut ice, homemade",0.0020416866172399896
+28202003,"Halvah (Halva), plain",7.954359788662003e-4
+28202004,"Marzipan, almond paste",0.0011948352856472363
+28202005,"Nougat, honey & nuts, traditional",0.001488436025730894
+28202006,"Confectionary, almond, chocolate-coated",0.001606825668894623
+28301003,"Bar, muesli or snack, with chocolate chips or coating",0
+28301005,"Bar, muesli or snack, dried fruit & nuts, with chocolate or yoghurt",0
+28301011,"Bar, snack, made from breakfast cereal",0
+28301012,"Bar, snack, made from chocolate fortified breakfast cereal",0
+28302002,"Snack ball, fruit &/or nut based",0
+28302003,"Snack ball, fruit &/or nut based, added protein",0
+28302004,"Snack ball, bar or biscuit, sweet, with hemp",0
+28305001,"Bar, high protein, with cereal",0
+28401003,"Confectionery, cake decoration, sugar based (hundreds & thousands)",6.690070475782387e-4
+28401004,"Confectionery, jelly, prepared with coconut milk",9.587403849895615e-4
+28401005,"Fudge, all flavours",0.002770315926432839
+28401006,"Ginger, crystallised",7.745036555761817e-4
+28401007,"Honeycomb, plain",0.0012135666067332163
+28401021,"Marshmallow, plain or flavoured",6.05341760346193e-4
+28401023,"Turkish delight, plain",4.6387662246166706e-4
+28403001,"Confectionery, chocolate crackle",0.0029042037837784733
+28403002,"Confectionery, honey joy",0.002479906468365072
+28403003,"Confectionery, yoghurt, button",0.002566053784353556
+28403004,"Nougat, plain",7.031470583452422e-4
+29204003,"Wine cooler, wine & fruit juice blend, all flavours",7.987200938642524e-4
+29501002,"Liqueur, non cream based",2.158875441840064e-4
+29502001,"Cocktail, cream or milk based",9.222995255993575e-4
+29502002,"Cocktail, fruit juice based",2.892976761982645e-4
+29502003,"Cocktail, soft drink based",2.0047010506689047e-4
+29502004,"Cocktail, ready to drink",5.245032966193835e-4
+29502005,"Cocktail, ready to drink, coffee based",1.0509087432003452e-4
+29503001,"Mixed drink, ready to drink, spirit & cola soft drink",1.8487517441598034e-4
+29503002,"Mixed drink, commercial, pre-mixed, spirit & energy drink",1.8584632583741557e-4
+29504001,"Mixed drink, ready to drink, spirit & non-cola soft drink",1.8562479662781114e-4
+29504002,"Mixed drink, ready to drink, spirit & juice",3.3831478450808256e-4
+29504003,"Mixed drink, ready to drink, spirit & soda",1.1083290842575573e-4
+29504004,"Mixed drink, ready to drink, spirit & tonic",1.8914585593641264e-4
+29504005,"Mixed drink, ready to drink, spirit & diet soft drink",1.1104723203260496e-4
+29505003,"Mulled wine",7.939009726922095e-4
+29605001,"Cocktail, ready to drink, de-alcoholised",1.3714125882272103e-4
+29606001,"Mixed drink, ready to drink, spirit & soft drink, de-alcoholised",1.8351556242597096e-4
+30102001,"Meal replacement drink, coffee flavour, made with water",4.870885e-7
+30102002,"Meal replacement drink, coffee flavour, made with cow's milk",0.0011579371192965886
+30102003,"Meal replacement drink, coffee flavour, made with dairy milk alternative",1.3094203728484822e-4
+30102004,"Meal replacement drink, coffee flavour, added fibre, made with water",4.870885e-7
+30102005,"Meal replacement drink, coffee flavour, added fibre, made with cow's milk",0.0011579371192965886
+30102006,"Meal replacement drink, coffee flavour, added fibre, made with dairy milk alternative",1.309420372848482e-4
+30102007,"Meal replacement drink, non-coffee flavours, made with water",4.870885e-7
+30102008,"Meal replacement drink, non-coffee flavours, made with cow's milk",0.0011579371192965886
+30102009,"Meal replacement drink, non-coffee flavours, made with dairy milk alternative",1.3094203728484822e-4
+30102010,"Meal replacement drink, non-coffee flavours, added fibre, made with water",4.870885e-7
+30102011,"Meal replacement drink, non-coffee flavours, added fibre, made with cow's milk",0.0011579371192965886
+30102012,"Meal replacement drink, non-coffee flavours, added fibre, made with dairy milk alternative",1.3094203728484822e-4
+30102013,"Meal replacement drink, reduced sugar, made with water",4.870885e-7
+30102014,"Meal replacement drink, reduced sugar, made with cow's milk",0.0011579371192965886
+30102015,"Meal replacement drink, reduced sugar, made with dairy milk alternative",1.3094203728484822e-4
+30102016,"Meal replacement drink, dairy free, made with water",4.870885e-7
+30102017,"Meal replacement drink, dairy free, made with cow's milk",0.0011579371192965886
+30102018,"Meal replacement drink, dairy free, made with dairy milk alternative",1.3094203728484822e-4
+30102019,"Very low energy diet drink (Optifast), coffee flavour, made with water",4.870885e-7
+30102020,"Very low energy diet drink (Optifast), coffee flavour, made with cow's milk",0.0011579371192965886
+30102021,"Very low energy diet drink (Optifast), coffee flavour, made with dairy milk alternative",1.3094203728484822e-4
+30102022,"Very low energy diet drink (Optifast), non-coffee flavours, made with water",4.870885e-7
+30102023,"Very low energy diet drink (Optifast), non-coffee flavours, made with cow's milk",0.0011579371192965886
+30102024,"Very low energy diet drink (Optifast), non-coffee flavours, made with dairy milk alternative",1.3094203728484822e-4
+30102025,"Very low energy diet drink, coffee flavour, added fibre, made with water",4.870885e-7
+30102026,"Very low energy diet drink, coffee flavour, added fibre, made with cow's milk",0.0011579371192965886
+30102027,"Very low energy diet drink, coffee flavour, added fibre, made with dairy milk alternative",1.3094203728484822e-4
+30102028,"Very low energy diet drink, non-coffee flavours, added fibre, made with water",4.870885e-7
+30102029,"Very low energy diet drink, non-coffee flavours, added fibre, made with cow's milk",0.0011579371192965886
+30102030,"Very low energy diet drink, non-coffee flavours, added fibre, made with dairy milk alternative",1.3094203728484822e-4
+30102031,"Soup, diet, with meat, added vitamins & minerals, made from instant dry mix, with water",4.870885e-7
+30102032,"Soup, diet, with vegetables, added vitamins & minerals, prepared from instant dry mix, with water",4.870885e-7
+30104001,"Amino acid or creatine drink, made with water",4.870885e-7
+30104002,"Amino acid or creatine drink, made with cow's milk",0.0011579371192965886
+30104003,"Amino acid or creatine drink, made with dairy milk alternative",1.309420372848482e-4
+30104004,"Protein drink, whey based, >70% protein, added vitamins & minerals, prepared with water",4.870885e-7
+30104005,"Protein drink, whey based, >70% protein, added vitamins & minerals, prepared with cow's milk",0.0011579371192965886
+30104006,"Protein drink, whey based, >70% protein, added vitamins & minerals, prepared with dairy milk alternative",1.3094203728484822e-4
+30104007,"Protein drink, whey based, >70% protein, prepared with water",4.870885e-7
+30104008,"Protein drink, whey based, >70% protein, prepared with cow's milk",0.0011579371192965886
+30104009,"Protein drink, whey based, >70% protein, prepared with dairy milk alternative",1.3094203728484822e-4
+30104010,"Protein drink, whey based, >70% protein, added caffeine, vitamins & minerals, prepared with water",4.870885e-7
+30104011,"Protein drink, whey based, >70% protein, added caffeine, vitamins & minerals, prepared with cow's milk",0.0011579371192965886
+30104012,"Protein drink, whey based, >70% protein, added caffeine, vitamins & minerals, prepared with dairy milk alternative",1.309420372848482e-4
+30104013,"Protein drink, whey based, >70% protein, added caffeine, prepared with water",4.870885e-7
+30104014,"Protein drink, whey based, >70% protein, added caffeine, prepared with cow's milk",0.0011579371192965886
+30104015,"Protein drink, whey based, >70% protein, added caffeine, prepared with dairy milk alternative",1.3094203728484822e-4
+30104016,"Protein drink, whey based, 45% protein, prepared with water",4.870885e-7
+30104017,"Protein drink, whey based, 45% protein, prepared with cow's milk",0.0011579371192965886
+30104018,"Protein drink, whey based, 45% protein, prepared with dairy milk alternative",1.3094203728484822e-4
+30104019,"Protein drink, whey based, 45% protein, added vitamins & minerals, prepared with water",4.870885e-7
+30104020,"Protein drink, whey based, 45% protein, added vitamins & minerals, prepared with cow's milk",0.0011579371192965886
+30104021,"Protein drink, whey based, 45% protein, added vitamins & minerals, prepared with dairy milk alternative",1.3094203728484822e-4
+30104022,"Protein drink, whey based, 30% protein, added vitamins & minerals, prepared with water",4.870885e-7
+30104023,"Protein drink, whey based, 30% protein, added vitamins & minerals, prepared with cow's milk",0.0011579371192965886
+30104024,"Protein drink, whey based, 30% protein, added vitamins & minerals, prepared with dairy milk alternative",1.3094203728484822e-4
+30104025,"Protein drink, whey based, 25% protein, prepared with water",4.870885e-7
+30104026,"Protein drink, whey based, 25% protein, prepared with cow's milk",0.0011579371192965886
+30104027,"Protein drink, whey based, 25% protein, prepared with dairy milk alternative",1.3094203728484822e-4
+30104028,"Protein drink, plant based, >60% protein, prepared with water",4.870885e-7
+30104029,"Protein drink, plant based, >60% protein, prepared with cow's milk",0.0011579371192965886
+30104030,"Protein drink, plant based, >60% protein, prepared with dairy milk alternative",1.3094203728484822e-4
+30104031,"Protein drink, plant based, >60% protein, added vitamins & minerals, prepared with water",4.870885e-7
+30104032,"Protein drink, plant based, >60% protein, added vitamins & minerals, prepared with cow's milk",0.0011579371192965886
+30104033,"Protein drink, plant based, >60% protein, added vitamins & minerals, prepared with dairy milk alternative",1.309420372848482e-4
+30104034,"Protein drink, plant based, 40-60% protein, prepared with water",4.870885e-7
+30104035,"Protein drink, plant based, 40-60% protein, prepared with cow's milk",0.0011579371192965886
+30104036,"Protein drink, plant based, 40-60% protein, prepared with dairy milk alternative",1.3094203728484822e-4
+30104037,"Protein drink, plant based, 40-60% protein, added vitamins & minerals, prepared with water",4.870885e-7
+30104038,"Protein drink, plant based, 40-60% protein, added vitamins & minerals, prepared with cow's milk",0.0011579371192965886
+30104039,"Protein drink, plant based, 40-60% protein, added vitamins & minerals, prepared with dairy milk alternative",1.309420372848482e-4
+30104040,"Protein drink, plant based, <40% protein, prepared with water",4.870885e-7
+30104041,"Protein drink, plant based, <40% protein, prepared with cow's milk",0.0011579371192965886
+30104042,"Protein drink, plant based, <40% protein, prepared with dairy milk alternative",1.3094203728484822e-4
+30104043,"Protein drink, plant based, <40% protein, added vitamins & minerals, prepared with water",4.870885e-7
+30104044,"Protein drink, plant based, <40% protein, added vitamins & minerals, prepared with cow's milk",0.0011579371192965886
+30104045,"Protein drink, plant based, <40% protein, added vitamins & minerals, prepared with dairy milk alternative",1.3094203728484822e-4
+30106001,"Oral supplement drink, chocolate flavour, added vitamins & minerals (Sustagen Everyday), prepared with water",4.870885e-7
+30106002,"Oral supplement drink, chocolate flavour, added vitamins & minerals (Sustagen Everyday), prepared with cow's milk",0.0011579371192965886
+30106003,"Oral supplement drink, chocolate flavour, added vitamins & minerals (Sustagen Everyday), prepared with dairy milk alternative",1.3094203728484822e-4
+30106004,"Oral supplement drink, vanilla flavour, added vitamins & minerals (Sustagen Everyday), prepared with water",4.870885e-7
+30106005,"Oral supplement drink, vanilla flavour, added vitamins & minerals (Sustagen Everyday), prepared with cow's milk",0.0011579371192965886
+30106006,"Oral supplement drink, vanilla flavour, added vitamins & minerals (Sustagen Everyday), prepared with dairy milk alternative",1.3094203728484822e-4
+30106007,"Oral supplement drink, chocolate flavour, added vitamins & minerals (Sustagen Hospital), prepared with water",4.870885e-7
+30106008,"Oral supplement drink, chocolate flavour, added vitamins & minerals (Sustagen Hospital), prepared with cow's milk",0.0011579371192965886
+30106009,"Oral supplement drink, chocolate flavour, added vitamins & minerals (Sustagen Hospital), prepared with dairy milk alternative",1.3094203728484822e-4
+30106010,"Oral supplement drink, vanilla flavour, added vitamins & minerals (Sustagen Hospital), prepared with water",4.870885e-7
+30106011,"Oral supplement drink, vanilla flavour, added vitamins & minerals (Sustagen Hospital), prepared with cow's milk",0.0011579371192965886
+30106012,"Oral supplement drink, vanilla flavour, added vitamins & minerals (Sustagen Hospital), prepared with dairy milk alternative",1.3094203728484822e-4
+30106013,"Oral supplement drink, vanilla flavour, children's, added vitamins & minerals (Sustagen Kid Essentials), prepared with water",4.870885e-7
+30106014,"Oral supplement drink, vanilla flavour, children's, added vitamins & minerals (Sustagen Kid Essentials), prepared with cow's milk",0.0011579371192965886
+30106015,"Oral supplement drink, vanilla flavour, children's, added vitamins & minerals (Sustagen Kid Essentials), prepared with dairy milk alternative",1.3094203728484822e-4
+30106016,"Oral supplement drink, vanilla flavour, added vitamins & minerals (Ensure), prepared with water",4.870885e-7
+30106017,"Oral supplement drink, vanilla flavour, added vitamins & minerals (Ensure), prepared with cow's milk",0.0011579371192965886
+30106018,"Oral supplement drink, vanilla flavour, added vitamins & minerals (Ensure), prepared with dairy milk alternative",1.3094203728484822e-4
+30106019,"Medical or special purpose drink, added vitamins & minerals, prepared with water",4.870885e-7
+30106020,"Medical or special purpose drink, added vitamins & minerals, prepared with cow's milk",0.0011579371192965886
+30106021,"Medical or special purpose drink, added vitamins & minerals, prepared with dairy milk alternative",1.3094203728484822e-4
+31102004,"Spread, yeast, cheesybite",0.003908994327465345
+31304001,"Stock, liquid, all flavours, prepared",6.327273725104736e-5
+31304002,"Stock, liquid, all flavours, reduced salt, prepared",6.327273725104736e-5
+31304003,"Stock, liquid, all flavours, homemade",6.327273725104736e-5
+32201002,"Infant cereal, rice, added vitamin C & Fe, made with water",4.870885e-7
+32201004,"Infant cereal, mixed grains, added vitamins & minerals, made with water",4.870885e-7
+32201006,"Infant cereal, flavoured, added vitamins & minerals, made with water",4.870885e-7
+32201007,"Infant cereal, flavoured, purchased ready to eat",2.561453901067047e-4
+32205001,"Infant food, fruit, vegetable & grain, puree or stewed",7.908217431094762e-5
+32205002,"Infant food, pasta dish",8.709307801903714e-4
+32205003,"Infant food, rice dish",8.056012108160145e-5
+32301001,"Infant food, meat & vegetable, puree or mash",8.222841950107905e-4
+32301002,"Infant food, meat, vegetable & fruit, puree or mash",9.445336405308883e-5
+32301003,"Infant food, meat, vegetable & grain, puree or mash",4.2075591871405793e-4
+32302001,"Infant food, fruit & vegetable, puree or stewed",4.2272902028643784e-4
+32302002,"Infant food, vegetables, puree or mash",2.181590242590601e-4
+32303001,"Infant food, fruit, puree or stewed",4.259808121283584e-4
+32304001,"Infant custard or yoghurt, dairy, commercial",0
+32304002,"Infant custard or yoghurt, dairy, no added sugar, commercial",0

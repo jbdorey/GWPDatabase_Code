@@ -75,15 +75,13 @@ newDB_all <- readxl::read_xlsx(path = "dataR/AUSNUT 2023 - GWP mapping.xlsx",
   # non-numeric, deleted (n = 1). 
    dplyr::rename(GWP_pg = GWP_Value_per_Gram) %>%
     # Make a new column to label recipes
-  dplyr::mutate(Derivation= dplyr::if_else(is.na(GWP_pg),
-                                           "Recipe", "Ingredient")) %>% 
-  # Remove those that aren't ready to be run yet 
-  dplyr::filter(!Matched %in% c("COOKED", "UNSURE", "NO MATCH", "YES")) %>%
+  dplyr::mutate(Derivation = dplyr::if_else(is.na(GWP_pg),
+                                           "Recipe", "Ingredient")) %>%
   dplyr::select(!tidyselect::starts_with("..."))
-  # For the sake of the functions, remove all of the non-recipe rows
-newDB <- newDB_all %>%    
-    # ONLY select the rows that are recipes
-  dplyr::filter(Derivation == "Recipe")
+  # Filter this database to then run through the functions, while leaving "all" unfiltered to find GWP
+newDB_filtered <- newDB_all %>% 
+  # Remove those that aren't ready to be run yet 
+  dplyr::filter(!Matched %in% c("COOKED", "UNSURE", "NO MATCH", "YES")) 
 
   ##### 1.2 Recipes ####
   # Read in the recipes database from ABS website
@@ -114,7 +112,7 @@ recipeDB <- readxl::read_xlsx(path = "dataR/AUSNUT 2023 - GWP mapping.xlsx",
   dplyr::select(!tidyselect::starts_with("...")) %>% 
   # Rename the ingredient GWP with weight change
   dplyr::rename(GWP_wwc_Recipe = `Ingredient_GWP_per_gram_including_nested_recipes_with_weight_change`) %>% 
-  dplyr::left_join(., y = newDB_all %>%
+  dplyr::left_join(., y = newDB_filtered %>%
                      dplyr::select(AUSNUT_2023_Survey_ID, GWP_pg) %>%
                      dplyr::filter(complete.cases(GWP_pg)),
                    by = c("Ingredient_survey_ID" = "AUSNUT_2023_Survey_ID"))
@@ -123,13 +121,16 @@ recipeDB <- readxl::read_xlsx(path = "dataR/AUSNUT 2023 - GWP mapping.xlsx",
   ##### 2.1 Prepare data ####
 # For this example, lets take one AUSNUT_2023_Survey_ID at a time and try to figure out the content 
   # Come back to "22202005"
-testSurvey <- newDB %>%
+testSurvey <- newDB_filtered %>%
+  # For the sake of the functions, remove all of the non-recipe rows
+  # ONLY select the rows that are recipes
+  dplyr::filter(Derivation == "Recipe") %>% 
   dplyr::group_by(dplyr::row_number()) %>%
   dplyr::group_split()
   
   ##### 2.2 Create functions ####
 ingredientSearcher <- function(
-    dataIn = testSurvey[[445]],
+    dataIn = testSurvey[[11]],
     recipeDB_in = recipeDB
 ){
   Overall_SurveyID <- dataIn$AUSNUT_2023_Survey_ID
@@ -162,6 +163,10 @@ ingredientSearcher <- function(
       # If the recipe provided is the end-of-the-line, then just return the input
     if(nrow(recipeFound) == 0){
       recipeFound <- nestedDataIn %>%
+        dplyr::mutate(totalWeight = Ingredient_Weight_g %>% sum(., na.rm = TRUE),
+                      proportionWeight = (Ingredient_Weight_g/totalWeight),
+                      correctedWeight = proportionWeight*productWeight,
+                      .before = Ingredient_Weight_g)  %>%
         dplyr::mutate(final = "YES", 
                       .before = 1) 
       # Add in the required columns, if they are missing
@@ -229,8 +234,9 @@ completedIngredients <- completedIngredients %>%
   dplyr::relocate(Overall_FoodName, .after = 1) %>%
     # OVERWRITE the correctedWeight data with the Ingredient_Weight_g coumn
   dplyr::mutate(Ingredient_Weight_g = correctedWeight) %>% 
-  dplyr::select(!tidyselect::any_of(c("final", "dplyr::row_number()",# "correctedWeight", 
-                                      "totalWeight","proportionWeight"))) %>%
+  dplyr::select(!tidyselect::any_of(c("final", "dplyr::row_number()", "correctedWeight", 
+                                      "totalWeight","proportionWeight"
+                                      ))) %>%
   # Add a warning column for failed foods
   dplyr::mutate(recipeFoundTest = recipeFoundTest)
          }else{ 
@@ -257,26 +263,51 @@ return(completedIngredients)
   ##### 2.3 Run function ####
   # Extract all of the ingredients into a dingle object called "extractedData"
 extractedData <- parallel::mclapply(
-  X = testSurvey[200:300],
+  X = testSurvey,
   FUN = ingredientSearcher,
     # ON PC you will need to set mc.cores to = 1
   mc.cores = 14) %>% 
   dplyr::bind_rows()
-  
-  tibbleTEST <- lapply(X = extractedData, FUN = is_tibble)
-extractedTEMP <- extractedData[unlist(tibbleTEST)] %>%
-  dplyr::bind_rows()
-
-##### 2.4 Calculate values ####
-extractedTEMP <- extractedTEMP %>%
-  dplyr::mutate(GWP)
-
-# Find the problem ones 
-problemthings
-
 
 # Save this version of the data as a .csv fiel to start
 readr::write_excel_csv(extractedData, "outputsR/2.3_extractedData.csv")
+  
+
+##### 2.4 Calculate values ####
+  # Calculate the GWP per ingredient
+GWP_ingredient <- extractedData %>%
+  dplyr::select(
+      # Select a subset of columns, the below pairs are associated with each other
+    OVERALL_Survey_ID, Overall_FoodName, 
+    Survey_ID, Food_name, 
+    Ingredient_survey_ID, Ingredient_food_name,
+    Ingredient_Weight_g, recipeFoundTest) %>%
+  dplyr::left_join(
+    newDB_all %>% 
+      dplyr::select(AUSNUT_2023_Survey_ID, GWP_pg),
+    by = c("Ingredient_survey_ID" = "AUSNUT_2023_Survey_ID")
+  ) %>%
+  dplyr::group_by(OVERALL_Survey_ID) %>%
+    # Calculate the overall proportion weight for each ingredient in the OVERALL recipe
+  dplyr::mutate(ingrW_noNA = dplyr::if_else(is.na(GWP_pg), NA_integer_, Ingredient_Weight_g)) %>%
+  dplyr::mutate(OVERALL_propWeight_noNA = ingrW_noNA/sum(ingrW_noNA, na.rm = TRUE)) %>%
+    # Calculate the gwp and weight
+  dplyr::mutate(GWP_ingredient = OVERALL_propWeight_noNA * GWP_pg)
+  
+# Calcualte the total GWP per recipe
+GWP_recipe <- GWP_ingredient %>%
+    # This is STILL GROUPED by OVERALL_Survey_ID!
+  dplyr::mutate(recipeGWP = sum(GWP_ingredient, na.rm = TRUE)) %>%
+  dplyr::distinct(OVERALL_Survey_ID, Overall_FoodName, recipeGWP)
+
+# Save this version of the data as a .csv fiel to start
+readr::write_excel_csv(GWP_recipe, "outputsR/2.4_GWP_recipe.csv")
+
+
+
+
+
+
 
 
 #### 3.0 Statistics ####
