@@ -15,7 +15,7 @@
   # James' path
 RootPath <- "/Users/jamesdorey/Desktop/Uni/My_papers/GWP_foods/GWPDatabase_Code"
   # Cass' path
-RootPath <- normalizePath("C:/Users/cassandran/Documents/GitHub/NutDatabase_Code")
+RootPath <- normalizePath("C:/Users/elizan/OneDrive - University of Wollongong/Elizabeth/GWP-AUSNUT database/GWPDatabase_Code-main")
 
 # Set the working directory
 setwd(RootPath)
