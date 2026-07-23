@@ -130,7 +130,7 @@ testSurvey <- newDB_filtered %>%
   
   ##### 2.2 Create functions ####
 ingredientSearcher <- function(
-    dataIn = testSurvey[[11]],
+    dataIn = testSurvey[[1095]],
     recipeDB_in = recipeDB
 ){
   Overall_SurveyID <- dataIn$AUSNUT_2023_Survey_ID
@@ -148,8 +148,9 @@ ingredientSearcher <- function(
     
   
     # Make  function to keep searching until it runs out of nested recipes
-  nestedSearcher <- function(nestedDataIn = surveyID_db[[3]]){
-    # Take the over-arching weight of the initial product
+  nestedSearcher <- function(nestedDataIn = surveyID_db[[1]]){
+
+    # Take the over-arching weight of the initial product and MULTIPLY it by the weight change
     productWeight <- nestedDataIn$Ingredient_Weight_g
     # Search for recipes
     recipeFound <- recipeDB_in %>% 
@@ -158,6 +159,8 @@ ingredientSearcher <- function(
       dplyr::mutate(totalWeight = Ingredient_Weight_g %>% sum(., na.rm = TRUE),
                     proportionWeight = (Ingredient_Weight_g/totalWeight),
                     correctedWeight = proportionWeight*productWeight,
+                    # Get the weight change
+                    weightChange = (1/(1-(-(Total_weight_change)/100))),
                     .before = Ingredient_Weight_g)  %>%
       dplyr::mutate(final = "NO", .before = 1)
       # If the recipe provided is the end-of-the-line, then just return the input
@@ -166,6 +169,8 @@ ingredientSearcher <- function(
         dplyr::mutate(totalWeight = Ingredient_Weight_g %>% sum(., na.rm = TRUE),
                       proportionWeight = (Ingredient_Weight_g/totalWeight),
                       correctedWeight = proportionWeight*productWeight,
+                      # Get the weight change
+                      weightChange = (1/(1-(-(Total_weight_change)/100))),
                       .before = Ingredient_Weight_g)  %>%
         dplyr::mutate(final = "YES", 
                       .before = 1) 
@@ -269,6 +274,8 @@ extractedData <- parallel::mclapply(
   mc.cores = 14) %>% 
   dplyr::bind_rows()
 
+# look at 18103048
+
 # Save this version of the data as a .csv fiel to start
 readr::write_excel_csv(extractedData, "outputsR/2.3_extractedData.csv")
   
@@ -281,7 +288,7 @@ GWP_ingredient <- extractedData %>%
     OVERALL_Survey_ID, Overall_FoodName, 
     Survey_ID, Food_name, 
     Ingredient_survey_ID, Ingredient_food_name,
-    Ingredient_Weight_g, recipeFoundTest) %>%
+    Ingredient_Weight_g, recipeFoundTest, Total_weight_change) %>%
   dplyr::left_join(
     newDB_all %>% 
       dplyr::select(AUSNUT_2023_Survey_ID, GWP_pg),
