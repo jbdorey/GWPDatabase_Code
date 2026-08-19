@@ -130,7 +130,7 @@ testSurvey <- newDB_filtered %>%
   
   ##### 2.2 Create functions ####
 ingredientSearcher <- function(
-    dataIn = testSurvey[[1095]],
+    dataIn = testSurvey[[451]], # Mince [[1095]]
     recipeDB_in = recipeDB
 ){
   Overall_SurveyID <- dataIn$AUSNUT_2023_Survey_ID
@@ -152,10 +152,32 @@ ingredientSearcher <- function(
 
     # Take the over-arching weight of the initial product and MULTIPLY it by the weight change
     productWeight <- nestedDataIn$Ingredient_Weight_g
+    totalWeightChange <- nestedDataIn$Total_weight_change
+    if("priorZero" %in% colnames(nestedDataIn)){
+      priorZeroTEST <- nestedDataIn$priorZero  
+    }else{
+      priorZeroTEST <- FALSE
+    }
+    
     # Search for recipes
     recipeFound <- recipeDB_in %>% 
       # Take out the rows that match only the Survey_IDs for our first recipe
       dplyr::filter(Survey_ID == nestedDataIn$Ingredient_survey_ID) %>%
+      # Add in the priorZeroTEST from the level above
+      dplyr::mutate(priorZero = priorZeroTEST) %>% 
+      # Set priorZero initially
+      dplyr::mutate(priorZero = dplyr::if_else(Total_weight_change == 0 | priorZero == TRUE,
+                                               TRUE, FALSE)) %>% 
+        # Save the original weight change internally 
+      dplyr::mutate(Total_weight_change = dplyr::if_else(
+        priorZero == TRUE, 0,
+        Total_weight_change)) %>% 
+      # If the weight change is == zero, then pass in the recipe above's weight change
+      dplyr::mutate(Total_weight_change = dplyr::if_else(
+        Total_weight_change == 0,
+        totalWeightChange, 
+        (Total_weight_change*(1/(1-(-(totalWeightChange)/100))))
+         )) %>%
       dplyr::mutate(totalWeight = Ingredient_Weight_g %>% sum(., na.rm = TRUE),
                     proportionWeight = (Ingredient_Weight_g/totalWeight),
                     correctedWeight = proportionWeight*productWeight,
@@ -189,7 +211,7 @@ ingredientSearcher <- function(
     # and keep running that loop until we reach thefinal level of every single recipe
     # We are interested in collating all of the ingredients in "completedIngredients"
          # Set an inital "placeholder" loopList
-         incompleteIngredients <- surveyID_db
+         incompleteIngredients <- surveyID_db 
          # make an empty df called completedIngredients
          completedIngredients <- dplyr::tibble()
     # Run the while loop
@@ -278,7 +300,9 @@ extractedData <- parallel::mclapply(
 
 # Save this version of the data as a .csv fiel to start
 readr::write_excel_csv(extractedData, "outputsR/2.3_extractedData.csv")
-  
+if(!exists("extractedData")){
+  extractedData <- readr::read_csv("outputsR/2.3_extractedData.csv")
+}
 
 ##### 2.4 Calculate values ####
   # Calculate the GWP per ingredient
@@ -288,28 +312,34 @@ GWP_ingredient <- extractedData %>%
     OVERALL_Survey_ID, Overall_FoodName, 
     Survey_ID, Food_name, 
     Ingredient_survey_ID, Ingredient_food_name,
-    Ingredient_Weight_g, recipeFoundTest, Total_weight_change) %>%
+    Ingredient_Weight_g, recipeFoundTest, Total_weight_change,
+    weightChange) %>%
   dplyr::left_join(
     newDB_all %>% 
       dplyr::select(AUSNUT_2023_Survey_ID, GWP_pg),
     by = c("Ingredient_survey_ID" = "AUSNUT_2023_Survey_ID")
   ) %>%
+    # Apply the GWP weight change 
+  dplyr::mutate(GWP_pg_converted = GWP_pg * weightChange) %>%
   dplyr::group_by(OVERALL_Survey_ID) %>%
     # Calculate the overall proportion weight for each ingredient in the OVERALL recipe
   dplyr::mutate(ingrW_noNA = dplyr::if_else(is.na(GWP_pg), NA_integer_, Ingredient_Weight_g)) %>%
   dplyr::mutate(OVERALL_propWeight_noNA = ingrW_noNA/sum(ingrW_noNA, na.rm = TRUE)) %>%
     # Calculate the gwp and weight
-  dplyr::mutate(GWP_ingredient = OVERALL_propWeight_noNA * GWP_pg)
+  dplyr::mutate(GWP_ingredient = OVERALL_propWeight_noNA * GWP_pg_converted)
   
 # Calcualte the total GWP per recipe
 GWP_recipe <- GWP_ingredient %>%
     # This is STILL GROUPED by OVERALL_Survey_ID!
-  dplyr::mutate(recipeGWP = sum(GWP_ingredient, na.rm = TRUE)) %>%
+  dplyr::mutate(recipeGWP = sum(GWP_ingredient, na.rm = TRUE) %>% 
+                  format(scientific = FALSE)) %>%
   dplyr::distinct(OVERALL_Survey_ID, Overall_FoodName, recipeGWP)
 
 # Save this version of the data as a .csv fiel to start
 readr::write_excel_csv(GWP_recipe, "outputsR/2.4_GWP_recipe.csv")
-
+if(!exists("GWP_recipe")){
+  GWP_recipe <- readr::read_csv("outputsR/2.4_GWP_recipe.csv")
+}
 
 
 
