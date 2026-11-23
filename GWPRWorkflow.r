@@ -130,7 +130,7 @@ testSurvey <- newDB_filtered %>%
   
   ##### 2.2 Create functions ####
 ingredientSearcher <- function(
-    dataIn = testSurvey[[451]], # Mince [[1095]]
+    dataIn = testSurvey[[1095]], # Mince [[1095]]
     recipeDB_in = recipeDB
 ){
   Overall_SurveyID <- dataIn$AUSNUT_2023_Survey_ID
@@ -153,38 +153,62 @@ ingredientSearcher <- function(
     # Take the over-arching weight of the initial product and MULTIPLY it by the weight change
     productWeight <- nestedDataIn$Ingredient_Weight_g
     totalWeightChange <- nestedDataIn$Total_weight_change
-    if("priorZero" %in% colnames(nestedDataIn)){
-      priorZeroTEST <- nestedDataIn$priorZero  
-    }else{
-      priorZeroTEST <- FALSE
-    }
     
     # Search for recipes
     recipeFound <- recipeDB_in %>% 
       # Take out the rows that match only the Survey_IDs for our first recipe
-      dplyr::filter(Survey_ID == nestedDataIn$Ingredient_survey_ID) %>%
-      # Add in the priorZeroTEST from the level above
-      dplyr::mutate(priorZero = priorZeroTEST) %>% 
-      # Set priorZero initially
-      dplyr::mutate(priorZero = dplyr::if_else(Total_weight_change == 0 | priorZero == TRUE,
-                                               TRUE, FALSE)) %>% 
-        # Save the original weight change internally 
-      dplyr::mutate(Total_weight_change = dplyr::if_else(
-        priorZero == TRUE, 0,
-        Total_weight_change)) %>% 
+      dplyr::filter(Survey_ID == nestedDataIn$Ingredient_survey_ID) 
+    
+    if("weightChange" %in% colnames(nestedDataIn)){
+      priorWeightChange <- nestedDataIn$weightChange
+      # Count cumulative weight change
+      recipeFound <- recipeFound %>%
+        dplyr::mutate(cumulativeWeightChange = weightChange*priorWeightChange) 
+      }else{
+        priorWeightChange = 1
+          # Count cumulative weight change
+        recipeFound <- recipeFound %>%
+          dplyr::mutate(cumulativeWeightChange = 1*priorWeightChange) 
+        }
+      # if("priorZero" %in% colnames(nestedDataIn)){
+      #   priorZeroTEST <- nestedDataIn$priorZero  
+      # }else{
+      #   priorZeroTEST <- FALSE
+      # }
+    
+      
+    
+    recipeFound <- recipeFound %>%
+      # Add in prior weight change in required
+      dplyr::mutate(Ingredient_Weight_g = Ingredient_Weight_g*priorWeightChange) %>% 
+          #     # Add in the priorZeroTEST from the level above
+          #     dplyr::mutate(priorZero = priorZeroTEST) %>% 
+          #     # Set priorZero initially
+          #     dplyr::mutate(priorZero = dplyr::if_else(Total_weight_change == 0 | priorZero == TRUE,
+          #                                              TRUE, FALSE)) %>% 
+          #       # Save the original weight change internally 
+          #     dplyr::mutate(Total_weight_change = dplyr::if_else(
+          #       priorZero == TRUE, 0,
+          #       Total_weight_change)) %>% 
       # If the weight change is == zero, then pass in the recipe above's weight change
-      dplyr::mutate(Total_weight_change = dplyr::if_else(
-        Total_weight_change == 0,
-        totalWeightChange, 
-        (Total_weight_change*(1/(1-(-(totalWeightChange)/100))))
-         )) %>%
+          #   dplyr::mutate(Total_weight_change = dplyr::if_else(
+          #     Total_weight_change == 0,
+          #     totalWeightChange, 
+          #     (Total_weight_change*(1/(1-(-(totalWeightChange)/100))))
+          #      )) %>%
       dplyr::mutate(totalWeight = Ingredient_Weight_g %>% sum(., na.rm = TRUE),
                     proportionWeight = (Ingredient_Weight_g/totalWeight),
                     correctedWeight = proportionWeight*productWeight,
                     # Get the weight change
-                    weightChange = (1/(1-(-(Total_weight_change)/100))),
+                    weightChange = dplyr::if_else(
+                      Total_weight_change == 0,
+                      (1/(1-(-(totalWeightChange)/100))),
+                      (1/(1-(-(Total_weight_change*(1/(1-(-(totalWeightChange)/100))))/100)))
+                      ),
                     .before = Ingredient_Weight_g)  %>%
       dplyr::mutate(final = "NO", .before = 1)
+    
+
       # If the recipe provided is the end-of-the-line, then just return the input
     if(nrow(recipeFound) == 0){
       recipeFound <- nestedDataIn %>%
@@ -192,7 +216,11 @@ ingredientSearcher <- function(
                       proportionWeight = (Ingredient_Weight_g/totalWeight),
                       correctedWeight = proportionWeight*productWeight,
                       # Get the weight change
-                      weightChange = (1/(1-(-(Total_weight_change)/100))),
+                      weightChange = dplyr::if_else(
+                        Total_weight_change == 0,
+                        (1/(1-(-(totalWeightChange)/100))),
+                        (1/(1-(-(Total_weight_change*(1/(1-(-(totalWeightChange)/100))))/100)))
+                      ),
                       .before = Ingredient_Weight_g)  %>%
         dplyr::mutate(final = "YES", 
                       .before = 1) 
@@ -290,7 +318,7 @@ return(completedIngredients)
   ##### 2.3 Run function ####
   # Extract all of the ingredients into a dingle object called "extractedData"
 extractedData <- parallel::mclapply(
-  X = testSurvey,
+  X = testSurvey[1095],
   FUN = ingredientSearcher,
     # ON PC you will need to set mc.cores to = 1
   mc.cores = 14) %>% 
@@ -326,7 +354,7 @@ GWP_ingredient <- extractedData %>%
   dplyr::mutate(ingrW_noNA = dplyr::if_else(is.na(GWP_pg), NA_integer_, Ingredient_Weight_g)) %>%
   dplyr::mutate(OVERALL_propWeight_noNA = ingrW_noNA/sum(ingrW_noNA, na.rm = TRUE)) %>%
     # Calculate the gwp and weight
-  dplyr::mutate(GWP_ingredient = OVERALL_propWeight_noNA * GWP_pg_converted)
+  dplyr::mutate(GWP_ingredient = (OVERALL_propWeight_noNA * GWP_pg_converted))
   
 # Calcualte the total GWP per recipe
 GWP_recipe <- GWP_ingredient %>%
